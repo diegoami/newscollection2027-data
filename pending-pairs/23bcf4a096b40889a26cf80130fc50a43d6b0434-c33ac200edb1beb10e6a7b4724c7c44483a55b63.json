@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "23bcf4a096b40889a26cf80130fc50a43d6b0434",
+    "lede": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
+    "outlet": "engadget",
+    "published": "2026-11-28T17:45:00Z",
+    "title": "Apple Passwords vs. Google Password Manager: How are they different?",
+    "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/"
+  },
+  "b": {
+    "item_id": "c33ac200edb1beb10e6a7b4724c7c44483a55b63",
+    "lede": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-27T19:26:04Z",
+    "title": "pCloud confirms password manager hack after suspicious login alerts",
+    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+  },
+  "score": 0.595181
+}

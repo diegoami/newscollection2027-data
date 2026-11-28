@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "00f16364aca5121da606274afae98b8460e6b116",
+    "lede": "Microsoft has confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-25T09:02:57Z",
+    "title": "Microsoft confirms authentication issues after November updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/"
+  },
+  "b": {
+    "item_id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
+    "lede": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-28T17:45:59Z",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  "score": 0.57993
+}

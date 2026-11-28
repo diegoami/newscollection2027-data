@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
+    "lede": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-28T17:45:59Z",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  "b": {
+    "item_id": "70f66acc3de798b1e8aebeffe425a3fdc3d9e77e",
+    "lede": "1Password has disclosed a data breach after a an employee's corporate GitHub account was hacked and used to deploy malicious code to the company's backend services to steal customer data. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-25T21:33:33Z",
+    "title": "1Password customer data stolen after employee GitHub account breach",
+    "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
+  },
+  "score": 0.596027
+}

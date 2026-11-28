@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
+    "lede": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-28T17:45:59Z",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  "b": {
+    "item_id": "f20e7e07ea68eb3e40e98ff727a780e90116fa67",
+    "lede": "1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.",
+    "outlet": "engadget",
+    "published": "2026-11-26T20:00:00Z",
+    "title": "1Password says it was hacked but users' vaults are safe",
+    "url": "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/"
+  },
+  "score": 0.586292
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "004b3dd9024330ae2ae330aed1431d175629af74",
+    "lede": "Nvidia's Blackwell AI chips were installed in a Chinese data center linked to Alice Huang, a suspected spy. This is despite the high-performance AI server chips being under export controls.",
+    "outlet": "tomshardware",
+    "published": "2026-11-28T15:22:32Z",
+    "title": "Banned Nvidia Blackwell AI racks surface in China \u2014 data center tied to $14M loan and alleged spy Alice Huang",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+  },
+  "b": {
+    "item_id": "900294a73320389164bd67762e0f6d84b0ef2c23",
+    "lede": "Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology.",
+    "outlet": "engadget",
+    "published": "2026-11-27T19:45:23Z",
+    "title": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang",
+    "url": "https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/"
+  },
+  "score": 0.594522
+}
