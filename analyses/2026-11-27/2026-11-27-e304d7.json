@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-11-27-e304d7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-11-29T02:10:49Z",
+  "headline": "OpenAI countersues Apple, alleging trade secret theft and supplier pressure",
+  "summary": "OpenAI has countersued Apple, accusing it of stealing trade secrets and discouraging hardware suppliers from working on future OpenAI devices. The suit also alleges Apple is trying to compete unfairly by any means available. It follows Apple's earlier lawsuit, filed this summer, accusing OpenAI of poaching its employees.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI countersued Apple, accusing it of stealing trade secrets.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "4def842d2af057963fa4ce075af107dedfa84edd", "quote": "OpenAI countersues Apple and accuses it of stealing trade secrets"},
+        {"outlet": "theguardian", "item_id": "cbc33bf5ffa47112bb847100b3fcb89b9d8e1e6d", "quote": "OpenAI countersues Apple for allegedly stealing trade secrets"},
+        {"outlet": "bbc-technology", "item_id": "c0ec0bccd2ac208e4326855e80d16aabff2f3c24", "quote": "OpenAI counter-sues Apple over alleged theft of trade secrets"},
+        {"outlet": "techcrunch", "item_id": "5abb7c7837008daeead9e7f9decca3caaa8e768d", "quote": "OpenAI has fired back with a countersuit of its own"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The suit also alleges Apple discouraged hardware suppliers from working on future OpenAI devices.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "cbc33bf5ffa47112bb847100b3fcb89b9d8e1e6d", "quote": "and discouraging hardware suppliers from working on future OpenAI devices"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The suit suggests Apple is trying to compete unfairly by any means available.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "4def842d2af057963fa4ce075af107dedfa84edd", "quote": "compete unfairly by any means available"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The countersuit follows Apple's earlier lawsuit, filed this summer, accusing OpenAI of poaching its employees.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "cbc33bf5ffa47112bb847100b3fcb89b9d8e1e6d", "quote": "comes after Apple sued OpenAI for allegedly poaching employees"},
+        {"outlet": "techcrunch", "item_id": "5abb7c7837008daeead9e7f9decca3caaa8e768d", "quote": "After Apple sued OpenAI this summer"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

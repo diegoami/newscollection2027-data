@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-11-27-96ffc8",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-11-29T02:10:49Z",
+  "headline": "Banned Nvidia AI chips found at Chinese data center linked to Alice Huang",
+  "summary": "Restricted Nvidia Blackwell AI chips, subject to export controls, were found installed at a Chinese data center linked to Alice Huang, a suspected spy, and reportedly tied to a $14M loan. Bloomberg traced the lineage of one GB300 server rack at the facility to Gigabyte Technology.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Restricted Nvidia chips were found installed at a Chinese data center linked to Alice Huang, a suspected spy, reportedly tied to a $14M loan.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "900294a73320389164bd67762e0f6d84b0ef2c23", "quote": "Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang"},
+        {"outlet": "tomshardware", "item_id": "004b3dd9024330ae2ae330aed1431d175629af74", "quote": "data center tied to $14M loan and alleged spy Alice Huang"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Bloomberg traced the lineage of one GB300 server rack at the facility to Gigabyte Technology.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "900294a73320389164bd67762e0f6d84b0ef2c23", "quote": "Bloomberg traced the lineage of one GB300 server rack to Gigabyte Technology."}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The chips are high-performance AI server chips that are under export controls.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "004b3dd9024330ae2ae330aed1431d175629af74", "quote": "This is despite the high-performance AI server chips being under export controls."}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

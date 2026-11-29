@@ -49,8 +49,16 @@
       "published": "2026-11-26T11:01:32Z",
       "title": "SpaceX gets FCC approval to deploy 1 million satellites for its AI orbital data center",
       "url": "https://www.engadget.com/2329071/spacex-gets-fcc-approval-to-deploy-1-million-satellites-for-its-ai-orbital-data-center/"
+    },
+    {
+      "item_id": "22d1000c05f842385cdd0d34b04584472311782f",
+      "lede": "The approval requires SpaceX to launch its first satellite by 2033 and complete the constellation by 2040, even as the company targets an initial launch date of 2027.",
+      "outlet": "tomshardware",
+      "published": "2026-11-28T13:00:00Z",
+      "title": "FCC approves Elon Musk\u2019s 1-million-satellite 'Starmind' orbital data center plan",
+      "url": "https://www.tomshardware.com/tech-industry/space/fcc-approves-elon-musks-1-million-satellite-starmind-orbital-data-center-plan-first-747-sized-compute-unit-due-by-2033-despite-kessler-syndrome-fears"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }
