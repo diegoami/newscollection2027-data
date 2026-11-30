@@ -1,39 +1,126 @@
 {
   "cluster_id": "2026-11-27-896226",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-11-29T02:10:49Z",
-  "headline": "DWP cyber incident takes pensions and benefits systems offline",
-  "summary": "A cyber incident forced the UK's Department for Work and Pensions to take down pensions and benefits services, with officials assuring claimants that regular payments would not be affected. The UK's former chief technology officer said the incident was probably an attack, though the government has not confirmed that. Some systems remained offline a day after the outage began.",
+  "generated_at": "2026-11-30T02:10:27Z",
+  "headline": "DWP cyber incident knocks out pensions and benefits systems, now confirmed as attack",
+  "summary": "A cyber incident forced the Department for Work and Pensions to take pensions and benefits systems offline, with officials initially assuring pensioners their payments would not be affected. The UK's former chief technology officer said the incident was probably an attack before DWP confirmed it had suffered a cyber-attack. A government minister later warned that cyber-attacks on other UK departments could become more frequent, declining to say whether Russia was involved.",
   "claims": [
     {
       "id": "c1",
-      "statement": "DWP took pensions and benefits services offline after a 'cyber incident'.",
+      "statement": "A cyber incident forced the Department for Work and Pensions to take pensions and benefits systems offline.",
       "sources": [
-        {"outlet": "theregister", "item_id": "902d6957376bbec600da1aa287baf9da33c16289", "quote": "yank services offline following 'cyber incident'"},
-        {"outlet": "theguardian", "item_id": "827e09c0f850db6ba5fd819e72633bc30fa6e3a1", "quote": "knocks almost all pensions and benefits systems offline"},
-        {"outlet": "bbc-technology", "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e", "quote": "Pensions and benefits services still down after 'cyber incident'"},
-        {"outlet": "theguardian", "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140", "quote": "took down pensions and benefits portal on Thursday"}
+        {
+          "outlet": "theregister",
+          "item_id": "902d6957376bbec600da1aa287baf9da33c16289",
+          "quote": "yank services offline following 'cyber incident'"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "827e09c0f850db6ba5fd819e72633bc30fa6e3a1",
+          "quote": "knocks almost all pensions and benefits systems offline"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e",
+          "quote": "Pensions and benefits services still down after 'cyber incident'"
+        }
       ]
     },
     {
       "id": "c2",
-      "statement": "Officials said regular pension and benefit payments would not be affected.",
+      "statement": "DWP said pensioners' payments would not be affected by the outage.",
       "sources": [
-        {"outlet": "theregister", "item_id": "902d6957376bbec600da1aa287baf9da33c16289", "quote": "Pensioners assured their funds will arrive as normal"},
-        {"outlet": "theguardian", "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140", "quote": "said regular payments will not be affected"}
+        {
+          "outlet": "theregister",
+          "item_id": "902d6957376bbec600da1aa287baf9da33c16289",
+          "quote": "Pensioners assured their funds will arrive as normal"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140",
+          "quote": "regular payments will not be affected"
+        }
       ]
     },
     {
       "id": "c3",
-      "statement": "The UK's former chief technology officer said the incident was probably an attack, which the government has not confirmed.",
+      "statement": "The UK's former chief technology officer said the incident was probably a cyber-attack.",
       "sources": [
-        {"outlet": "bbc-technology", "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e", "quote": "former chief technology officer says the Department for Work and Pensions may have been hit by hackers"},
-        {"outlet": "theguardian", "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140", "quote": "A serious cyber incident that forced ministers to take down online benefits and pension services was “probably an attack”"}
+        {
+          "outlet": "bbc-technology",
+          "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e",
+          "quote": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140",
+          "quote": "cyber incident ‘probably an attack’"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The Department for Work and Pensions confirmed it had been the target of a cyber-attack.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "dc33b80aa151c1594d65531cb61ea0612128c947",
+          "quote": "Department for Work and Pensions confirms cyber-attack on its systems"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "4ff9975caf216e5d80de65f2139cb56759eb9325",
+          "quote": "Department for Work and Pensions confirms cyber-attack on its systems"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "A government minister warned that cyber-attacks on UK departments could become more frequent.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4ff9975caf216e5d80de65f2139cb56759eb9325",
+          "quote": "Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "The minister declined to say whether Russia was behind the attack.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4ff9975caf216e5d80de65f2139cb56759eb9325",
+          "quote": "Lucy Powell refuses to speculate on whether Russia may be behind attack"
+        }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "Early reports said the cause was unconfirmed, while a later report says DWP confirmed a cyber-attack.",
+      "claim_ids": [
+        "c3",
+        "c4"
+      ],
+      "quotes": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e",
+          "quote": "the government has not confirmed that"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "dc33b80aa151c1594d65531cb61ea0612128c947",
+          "quote": "has confirmed it was the subject of a cyber-attack"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }
