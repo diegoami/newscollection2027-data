@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a77f363508fa8baa1d652b866edd2378bf5c5ad1",
+    "lede": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-11-29T20:02:26Z",
+    "title": "RuneScape breached, dev says change your password ASAP",
+    "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+  },
+  "b": {
+    "item_id": "c33ac200edb1beb10e6a7b4724c7c44483a55b63",
+    "lede": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-27T19:26:04Z",
+    "title": "pCloud confirms password manager hack after suspicious login alerts",
+    "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+  },
+  "score": 0.640013
+}
