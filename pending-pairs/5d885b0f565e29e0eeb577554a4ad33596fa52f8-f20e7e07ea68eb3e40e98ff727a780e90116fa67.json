@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5d885b0f565e29e0eeb577554a4ad33596fa52f8",
+    "lede": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T08:53:56Z",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+  },
+  "b": {
+    "item_id": "f20e7e07ea68eb3e40e98ff727a780e90116fa67",
+    "lede": "1Password assures customers that their logins and other sensitive information were not compromised in a recent data breach.",
+    "outlet": "engadget",
+    "published": "2026-11-26T20:00:00Z",
+    "title": "1Password says it was hacked but users' vaults are safe",
+    "url": "https://www.engadget.com/2329013/1password-hacked-but-users-vaults-are-safe/"
+  },
+  "score": 0.570396
+}
