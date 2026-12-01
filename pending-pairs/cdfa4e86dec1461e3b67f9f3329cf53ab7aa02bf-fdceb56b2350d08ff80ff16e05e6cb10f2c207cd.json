@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "cdfa4e86dec1461e3b67f9f3329cf53ab7aa02bf",
+    "lede": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T23:16:29Z",
+    "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+  },
+  "b": {
+    "item_id": "fdceb56b2350d08ff80ff16e05e6cb10f2c207cd",
+    "lede": "The update moves Calendar's main buttons and expands what Siri AI can do with it.",
+    "outlet": "engadget",
+    "published": "2026-11-30T21:00:00Z",
+    "title": "Apple Calendar users are getting two new features with iOS 27.3",
+    "url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/"
+  },
+  "score": 0.586534
+}

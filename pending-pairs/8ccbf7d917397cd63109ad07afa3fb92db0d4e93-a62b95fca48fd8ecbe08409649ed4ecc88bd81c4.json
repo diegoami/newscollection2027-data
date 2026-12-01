@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8ccbf7d917397cd63109ad07afa3fb92db0d4e93",
+    "lede": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic\u2019s encryption breakthrough and how will it affect data security? Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers. The revelation came as the $1.3tn (\u00a31tn) company behind",
+    "outlet": "theguardian",
+    "published": "2026-12-01T00:00:21Z",
+    "title": "Anthropic says it has cracked form of advanced data protection encryption",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+  },
+  "b": {
+    "item_id": "a62b95fca48fd8ecbe08409649ed4ecc88bd81c4",
+    "lede": "Despite doomsday rumors, Anthropic\u2019s forthcoming research appears to affect the systems that could power post-quantum cryptography\u2014not the encryption that\u2019s widely used today.",
+    "outlet": "wired",
+    "published": "2026-11-30T18:02:03Z",
+    "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+  },
+  "score": 0.675802
+}

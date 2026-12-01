@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
+    "lede": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-28T17:45:59Z",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  "b": {
+    "item_id": "54d68ac6d42f0f4a614b937a02584e8cee73a67f",
+    "lede": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T21:26:26Z",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+  },
+  "score": 0.668718
+}

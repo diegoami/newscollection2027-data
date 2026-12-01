@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a62b95fca48fd8ecbe08409649ed4ecc88bd81c4",
+    "lede": "Despite doomsday rumors, Anthropic\u2019s forthcoming research appears to affect the systems that could power post-quantum cryptography\u2014not the encryption that\u2019s widely used today.",
+    "outlet": "wired",
+    "published": "2026-11-30T18:02:03Z",
+    "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+  },
+  "b": {
+    "item_id": "aee7a0c119df9bdc1356abb844aa209066a91e67",
+    "lede": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-11-30T23:06:28Z",
+    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+  },
+  "score": 0.574902
+}

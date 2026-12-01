@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "259243c742ec04c69f1278cd6e81d64241dcaf1d",
+    "lede": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-28T17:45:59Z",
+    "title": "College Board confirms data breach after unauthorized password changes",
+    "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
+  "b": {
+    "item_id": "c744b6814780f5cfe081b8898aa1bd54335709e5",
+    "lede": "Jagex temporarily took login servers offline after it detected unauthorized access to some systems.",
+    "outlet": "engadget",
+    "published": "2026-11-30T19:03:23Z",
+    "title": "RuneScape developer tells players to change their passwords after a data breach",
+    "url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/"
+  },
+  "score": 0.574418
+}

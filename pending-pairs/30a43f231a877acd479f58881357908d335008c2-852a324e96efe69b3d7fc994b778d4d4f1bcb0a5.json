@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "30a43f231a877acd479f58881357908d335008c2",
+    "lede": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-27T10:10:15Z",
+    "title": "Drupal warns of new site takeover flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5",
+    "lede": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T16:20:14Z",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  "score": 0.571519
+}
