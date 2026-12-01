@@ -1,110 +1,80 @@
 {
   "cluster_id": "2026-11-28-db311c",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-11-30T02:10:27Z",
-  "headline": "Iran reportedly used Starlink to attack US forces in the Middle East",
-  "summary": "Multiple outlets report that Iran used SpaceX's Starlink satellite system to assist strikes against U.S. forces in the Middle East, according to The Washington Post. Tom's Hardware ties the Starlink use to a Kuwaiti port strike that killed six U.S. service members, while other reports describe broader strikes on American bases. Elon Musk was reportedly angered, and SpaceX has since imposed stricter identity verification to curb unauthorized use of its satellites.",
+  "generated_at": "2026-12-01T02:10:31Z",
+  "headline": "Iran reportedly used Starlink in attacks on US forces; SpaceX denies it",
+  "summary": "Multiple outlets reported that Iran used SpaceX's Starlink to help carry out drone strikes on US forces, with one report describing an attack on a Kuwaiti port that killed six service members and saying Elon Musk was angered on learning of it. A later report said SpaceX denied that Starlink was used by Iran's military against the US.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Iran reportedly used Starlink to aid military operations against U.S. forces.",
+      "statement": "Iran reportedly used SpaceX's Starlink to help carry out drone attacks against US forces.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "7bceaa832e2dadab9a820be3e12ac5ce357b00b4",
-          "quote": "Iran reportedly used Starlink in military operations against U.S."
-        },
-        {
-          "outlet": "tomshardware",
-          "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb",
-          "quote": "Iran reportedly used Starlink to attack U.S. forces with drones"
-        },
-        {
-          "outlet": "theverge",
-          "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481",
-          "quote": "Iran reportedly used Starlink in war with US"
-        },
-        {
-          "outlet": "engadget",
-          "item_id": "3a7e390d9a1e52f520f0b3f404d439db5a089c5a",
-          "quote": "Starlink was reportedly used in Iran's drone attacks against the US"
-        }
+        {"outlet": "techcrunch", "item_id": "7bceaa832e2dadab9a820be3e12ac5ce357b00b4", "quote": "Iran reportedly used Starlink in military operations against U.S."},
+        {"outlet": "tomshardware", "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb", "quote": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East"},
+        {"outlet": "theverge", "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481", "quote": "Iran reportedly used Starlink in war with US"},
+        {"outlet": "engadget", "item_id": "3a7e390d9a1e52f520f0b3f404d439db5a089c5a", "quote": "Starlink was reportedly used in Iran's drone attacks against the US"}
       ]
     },
     {
       "id": "c2",
-      "statement": "A drone strike on a Kuwaiti port that used Starlink killed six U.S. military service members.",
+      "statement": "The Starlink-enabled attack was a drone strike on a Kuwaiti port that killed six U.S. service members.",
       "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb",
-          "quote": "A drone strike on a Kuwaiti port that killed six U.S. military service members"
-        }
+        {"outlet": "tomshardware", "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb", "quote": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack."}
       ]
     },
     {
       "id": "c3",
-      "statement": "The Washington Post reported that Iran used Starlink to aid strikes on American military bases during the war with the US.",
+      "statement": "Elon Musk was reportedly angered on learning that Starlink had been misused.",
       "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481",
-          "quote": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases"
-        }
+        {"outlet": "techcrunch", "item_id": "7bceaa832e2dadab9a820be3e12ac5ce357b00b4", "quote": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."},
+        {"outlet": "theverge", "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481", "quote": "enraged"}
       ]
     },
     {
       "id": "c4",
-      "statement": "Elon Musk was reportedly angered by the unauthorized Starlink use, and SpaceX tightened identity verification.",
+      "statement": "SpaceX denies that Iran's military used Starlink against U.S. forces.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "7bceaa832e2dadab9a820be3e12ac5ce357b00b4",
-          "quote": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
-        },
-        {
-          "outlet": "theverge",
-          "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481",
-          "quote": "SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system"
-        }
+        {"outlet": "techcrunch", "item_id": "e3e992f8d6863b0b4c9d4a1550ea912861ad0938", "quote": "SpaceX denies that Starlink was used by Iranian military against U.S."}
       ]
     },
     {
       "id": "c5",
-      "statement": "A report describes two new instances of unauthorized Starlink usage for wartime purposes.",
+      "statement": "The Washington Post reported that Iran used Starlink satellites to aid strikes on American military bases during the early days of the war with the US.",
       "sources": [
-        {
-          "outlet": "engadget",
-          "item_id": "3a7e390d9a1e52f520f0b3f404d439db5a089c5a",
-          "quote": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes."
-        }
+        {"outlet": "theverge", "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481", "quote": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East"}
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "A report identified two new instances of unauthorized Starlink use for wartime purposes.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "3a7e390d9a1e52f520f0b3f404d439db5a089c5a", "quote": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes."}
       ]
     }
   ],
   "discrepancies": [
     {
-      "kind": "omission",
-      "severity": "medium",
-      "explanation": "Only Tom's Hardware's text ties the Starlink use to a specific Kuwaiti port strike killing six service members; other outlets describe broader multi-base strikes without that detail.",
-      "claim_ids": [
-        "c2",
-        "c3"
-      ],
+      "kind": "contradiction",
+      "severity": "high",
+      "claim_ids": ["c1", "c4"],
+      "explanation": "TechCrunch first reported the Starlink use but a day later reported SpaceX's denial that Iran's military used it.",
       "quotes": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb",
-          "quote": "A drone strike on a Kuwaiti port that killed six U.S. military service members"
-        },
-        {
-          "outlet": "theverge",
-          "item_id": "9e2509034c6670c5a2f0f264f25d22c96b45a481",
-          "quote": "Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US"
-        }
+        {"outlet": "tomshardware", "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb", "quote": "Iran reportedly used Starlink to attack U.S. forces with drones in the Middle East"},
+        {"outlet": "techcrunch", "item_id": "e3e992f8d6863b0b4c9d4a1550ea912861ad0938", "quote": "SpaceX denies that Starlink was used by Iranian military against U.S."}
+      ]
+    },
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": ["c2"],
+      "explanation": "Only Tom's Hardware's text names the Kuwaiti port drone strike and the six U.S. deaths; the other outlets' titles and ledes do not mention them.",
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "8140284aa7afd386804174ce3c7435e444df1bcb", "quote": "A drone strike on a Kuwaiti port that killed six U.S. military service members reportedly used Starlink to enable the attack."},
+        {"outlet": "engadget", "item_id": "3a7e390d9a1e52f520f0b3f404d439db5a089c5a", "quote": "Starlink was reportedly used in Iran's drone attacks against the US"}
       ]
     }
   ],
-  "agreement": "partial"
+  "agreement": "conflicting"
 }

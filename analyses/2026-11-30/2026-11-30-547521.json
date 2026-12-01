@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-11-30-547521",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-01T02:10:31Z",
+  "headline": "Nvidia's Jensen Huang to face congressional questioning over China ties",
+  "summary": "Nvidia CEO Jensen Huang, recently reinstated, is set to face questioning from US lawmakers this week. The Guardian reports the hearing follows his alleged ties to a woman suspected of being a Chinese intelligence asset, and also covers chip smuggling to China; BBC's text does not mention the affair, describing instead a closed-door grilling by Congress over three unspecified questions.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Jensen Huang, Nvidia's recently reinstated CEO, is set to face questioning from US lawmakers this week.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "90880279be81d4e95a2782f0befce48a371d16ef", "quote": "will be grilled by US lawmakers behind closed doors"},
+        {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Jensen Huang , the recently reinstated CEO of Nvidia , is set to face questions from lawmakers this week"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The questioning concerns Huang's alleged ties to a woman suspected of being a Chinese intelligence asset.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "his ties to a woman who is suspected of being a Chinese intelligence asset"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The questioning also concerns chip smuggling to China.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Nvidia CEO to answer questions from three House panels about chip smuggling to China"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "medium",
+      "claim_ids": ["c2"],
+      "explanation": "The Guardian centers the hearing on Huang's alleged ties to a suspected Chinese spy, a detail entirely absent from BBC's title and lede.",
+      "quotes": [
+        {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy"},
+        {"outlet": "bbc-technology", "item_id": "90880279be81d4e95a2782f0befce48a371d16ef", "quote": "Three questions facing Nvidia's Jensen Huang as he appears before Congress"}
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": ["c1"],
+      "explanation": "BBC describes the questioning as happening behind closed doors, while the Guardian's text does not mention any closed-door format.",
+      "quotes": [
+        {"outlet": "bbc-technology", "item_id": "90880279be81d4e95a2782f0befce48a371d16ef", "quote": "will be grilled by US lawmakers behind closed doors"},
+        {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Nvidia CEO to answer questions from three House panels about chip smuggling to China"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

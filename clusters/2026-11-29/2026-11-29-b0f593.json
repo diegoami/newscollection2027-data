@@ -1,0 +1,24 @@
+{
+  "anchor": "a77f363508fa8baa1d652b866edd2378bf5c5ad1",
+  "id": "2026-11-29-b0f593",
+  "items": [
+    {
+      "item_id": "a77f363508fa8baa1d652b866edd2378bf5c5ad1",
+      "lede": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-11-29T20:02:26Z",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+    },
+    {
+      "item_id": "a16c980f95350e8f727f413c9b1ed797ffc5ddc8",
+      "lede": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-11-30T10:10:14Z",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

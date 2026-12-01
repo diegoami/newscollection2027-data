@@ -33,8 +33,16 @@
       "published": "2026-11-29T19:24:12Z",
       "title": "Starlink was reportedly used in Iran's drone attacks against the US",
       "url": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/"
+    },
+    {
+      "item_id": "e3e992f8d6863b0b4c9d4a1550ea912861ad0938",
+      "lede": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "outlet": "techcrunch",
+      "published": "2026-11-29T19:46:59Z",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }
