@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "bb161343e76599c7e136ca1240eb8be2fbfefe82",
+    "lede": "Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T11:56:28Z",
+    "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/"
+  },
+  "b": {
+    "item_id": "ffb1310ae17ec04df7bed98e810c28c3903d71a7",
+    "lede": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T15:01:11Z",
+    "title": "Why the Service Desk Must Rethink Identity Verification",
+    "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/"
+  },
+  "score": 0.623466
+}

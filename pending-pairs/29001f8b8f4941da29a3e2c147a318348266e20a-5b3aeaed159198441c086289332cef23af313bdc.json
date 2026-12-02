@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "29001f8b8f4941da29a3e2c147a318348266e20a",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T10:47:28Z",
+    "title": "CISA warns of hackers using AI tools to target federal agencies",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+  },
+  "b": {
+    "item_id": "5b3aeaed159198441c086289332cef23af313bdc",
+    "lede": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
+    "outlet": "theregister",
+    "published": "2026-12-01T19:15:38Z",
+    "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+    "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+  },
+  "score": 0.669437
+}

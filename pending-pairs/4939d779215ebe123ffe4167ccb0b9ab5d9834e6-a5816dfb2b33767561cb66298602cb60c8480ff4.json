@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+    "lede": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T19:59:41Z",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+  },
+  "b": {
+    "item_id": "a5816dfb2b33767561cb66298602cb60c8480ff4",
+    "lede": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+    "outlet": "techcrunch",
+    "published": "2026-12-01T15:18:24Z",
+    "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+    "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+  },
+  "score": 0.582564
+}

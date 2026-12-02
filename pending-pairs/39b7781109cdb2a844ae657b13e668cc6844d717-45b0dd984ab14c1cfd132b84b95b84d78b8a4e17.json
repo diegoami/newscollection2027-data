@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "39b7781109cdb2a844ae657b13e668cc6844d717",
+    "lede": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST\u2019s post-quantum standards",
+    "outlet": "theregister",
+    "published": "2026-12-01T04:19:46Z",
+    "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
+    "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+  },
+  "b": {
+    "item_id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
+    "lede": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T17:50:15Z",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+  },
+  "score": 0.600696
+}

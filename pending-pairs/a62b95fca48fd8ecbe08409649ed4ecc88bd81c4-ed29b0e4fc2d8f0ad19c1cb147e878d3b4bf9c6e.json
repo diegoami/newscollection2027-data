@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a62b95fca48fd8ecbe08409649ed4ecc88bd81c4",
+    "lede": "Despite doomsday rumors, Anthropic\u2019s forthcoming research appears to affect the systems that could power post-quantum cryptography\u2014not the encryption that\u2019s widely used today.",
+    "outlet": "wired",
+    "published": "2026-11-30T18:02:03Z",
+    "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+  },
+  "b": {
+    "item_id": "ed29b0e4fc2d8f0ad19c1cb147e878d3b4bf9c6e",
+    "lede": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-01T08:40:34Z",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko"
+  },
+  "score": 0.631112
+}

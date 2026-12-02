@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5e53e110c5966edd28812242ecfedfe6b68c673a",
+    "lede": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-01T21:07:43Z",
+    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  "b": {
+    "item_id": "8ccbf7d917397cd63109ad07afa3fb92db0d4e93",
+    "lede": "AI fears grow as maker of Claude chatbot also delays next model to reduce safety threat What is Anthropic\u2019s encryption breakthrough and how will it affect data security? Anthropic has said it has discovered a way to break a powerful form of encryption designed to be secure against future quantum computers. The revelation came as the $1.3tn (\u00a31tn) company behind",
+    "outlet": "theguardian",
+    "published": "2026-12-01T00:00:21Z",
+    "title": "Anthropic says it has cracked form of advanced data protection encryption",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+  },
+  "score": 0.628847
+}

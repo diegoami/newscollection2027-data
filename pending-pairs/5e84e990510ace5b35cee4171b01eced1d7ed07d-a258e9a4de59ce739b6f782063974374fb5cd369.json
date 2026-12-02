@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5e84e990510ace5b35cee4171b01eced1d7ed07d",
+    "lede": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T18:07:57Z",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+  },
+  "b": {
+    "item_id": "a258e9a4de59ce739b6f782063974374fb5cd369",
+    "lede": "The Global Affairs Canada platform handles permissions for military goods and tech.",
+    "outlet": "engadget",
+    "published": "2026-12-01T19:53:51Z",
+    "title": "Hackers breached a Canadian government permit system",
+    "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/"
+  },
+  "score": 0.605285
+}

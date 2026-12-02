@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5e84e990510ace5b35cee4171b01eced1d7ed07d",
+    "lede": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T18:07:57Z",
+    "title": "Canada says AI-driven attack breached its export permit system",
+    "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+  },
+  "b": {
+    "item_id": "79e5efff7a0beb615aa71dfaaef624b686559119",
+    "lede": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+    "outlet": "theregister",
+    "published": "2026-12-01T17:23:00Z",
+    "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+    "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+  },
+  "score": 0.660844
+}
