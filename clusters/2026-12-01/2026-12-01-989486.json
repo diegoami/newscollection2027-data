@@ -1,0 +1,24 @@
+{
+  "anchor": "e2421c8331e16600688f3cedc393d8c1785eb0b3",
+  "id": "2026-12-01-989486",
+  "items": [
+    {
+      "item_id": "e2421c8331e16600688f3cedc393d8c1785eb0b3",
+      "lede": "A new App Store listing reveals Meta\u2019s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "outlet": "techcrunch",
+      "published": "2026-12-01T17:15:28Z",
+      "title": "Meta\u2019s next social app, IRL, is designed to get people offline",
+      "url": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"
+    },
+    {
+      "item_id": "4da2a88a78162c2dc0ebb7e7baa7071cccd9cb3b",
+      "lede": "Meta is working on a new app called IRL that's designed to help you find local events you might be interested in and ones that are popular with your friends, as spotted by Matt Navarra. It will be available on iOS and on Android, and it already has an App Store listing that includes an [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-01T20:18:03Z",
+      "title": "Meta is launching a new app to help you find local events",
+      "url": "https://www.theverge.com/tech/1048365/meta-irl-local-events-app"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

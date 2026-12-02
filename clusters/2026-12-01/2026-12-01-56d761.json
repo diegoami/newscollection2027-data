@@ -1,0 +1,24 @@
+{
+  "anchor": "f39a9aa894ea78db26f7dc1ff1983f869aafde49",
+  "id": "2026-12-01-56d761",
+  "items": [
+    {
+      "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49",
+      "lede": "Xerox is replacing printer service labels in the UK after QR codes linked to an expired legacy domain now displaying adult content. The company says certain devices are affected and is advising customers not to use the QR codes while replacement labels are rolled out. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-01T07:00:00Z",
+      "title": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "url": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
+    },
+    {
+      "item_id": "eabe023e19c1d2f24a03019769842cb45aee4bae",
+      "lede": "Xerox is making new QR code stickers for the affected devices in the UK.",
+      "outlet": "arstechnica",
+      "published": "2026-12-01T21:10:04Z",
+      "title": "Xerox printers\u2019 QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

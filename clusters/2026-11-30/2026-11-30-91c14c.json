@@ -1,0 +1,24 @@
+{
+  "anchor": "cdfa4e86dec1461e3b67f9f3329cf53ab7aa02bf",
+  "id": "2026-11-30-91c14c",
+  "items": [
+    {
+      "item_id": "cdfa4e86dec1461e3b67f9f3329cf53ab7aa02bf",
+      "lede": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-11-30T23:16:29Z",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    },
+    {
+      "item_id": "d97f815d75617e2c687bb94ebc082bbbf38794f6",
+      "lede": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "outlet": "techcrunch",
+      "published": "2026-12-01T16:15:38Z",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

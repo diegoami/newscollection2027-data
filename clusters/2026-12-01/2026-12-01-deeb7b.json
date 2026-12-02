@@ -1,0 +1,24 @@
+{
+  "anchor": "8e804a8e6566d2c35f23e6458afb2d2445198312",
+  "id": "2026-12-01-deeb7b",
+  "items": [
+    {
+      "item_id": "8e804a8e6566d2c35f23e6458afb2d2445198312",
+      "lede": "Getting GPUs into orbit may be the easy part",
+      "outlet": "theregister",
+      "published": "2026-12-01T21:02:49Z",
+      "title": "Nvidia signs on to Elon Musk\u2019s space datacenter pipe dream",
+      "url": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789"
+    },
+    {
+      "item_id": "4bf7fccf283ba4cbd1cc84d49006776b15217891",
+      "lede": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "outlet": "techcrunch",
+      "published": "2026-12-01T21:31:12Z",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

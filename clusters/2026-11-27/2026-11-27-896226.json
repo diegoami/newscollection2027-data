@@ -49,8 +49,56 @@
       "published": "2026-11-29T15:47:03Z",
       "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
       "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+    },
+    {
+      "item_id": "a40c7b740ff7947c12b599232f832e2bbe682b60",
+      "lede": "Department tells welfare claimants to remain vigilant, with online benefits systems offline for a fourth day Tell us: have you been affected by the DWP hack? Millions of welfare claimants have been placed on alert for fraudsters after a major hack left the government\u2019s online benefits systems partly out of action for a fourth day. The Department for Work and",
+      "outlet": "theguardian",
+      "published": "2026-11-30T14:38:01Z",
+      "title": "Benefits recipients warned about fraud risk amid DWP hack",
+      "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack"
+    },
+    {
+      "item_id": "2bd4e64f226df92ccb140346fbf86f78be2f6074",
+      "lede": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "outlet": "techcrunch",
+      "published": "2026-11-30T17:28:24Z",
+      "title": "UK says cyberattack on pensions department was \u2018AI-enabled\u2019",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    },
+    {
+      "item_id": "8863031d4d4b749af016567233228bf9f63559c1",
+      "lede": "Online pensions and benefits systems are still offline following an attack which began on Thursday.",
+      "outlet": "bbc-technology",
+      "published": "2026-11-30T18:23:03Z",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o"
+    },
+    {
+      "item_id": "dee0d1bce5823375072ec72939367a54fdcba4f5",
+      "lede": "PM says UK\u2019s G20 presidency should be \u2018a line in the sand\u2019, as Anthropic delays its next model for security checks AI is reaching a tipping point where it could soon create \u201csignificant harm\u201d, the prime minister has warned, after his own advisers predicted the technology was about to outstrip human control. Andy Burnham\u2019s comments came as it emerged a",
+      "outlet": "theguardian",
+      "published": "2026-11-30T19:44:56Z",
+      "title": "Burnham calls for global action on AI to avoid \u2018significant harm\u2019",
+      "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"
+    },
+    {
+      "item_id": "6c72931ffbd1b38c0fde750f03ba665fc5abfcb3",
+      "lede": "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions\u2019 IT systems was enabled by AI. Burnham said it was time to draw a 'line in the sand' to ensure humans stay in control of the fast-advancing technology DWP hack was enabled by AI, Andy Burnham tells MPs Continue reading...",
+      "outlet": "theguardian",
+      "published": "2026-11-30T20:42:21Z",
+      "title": "UK's Burnham confirms AI enabled hack on government - video",
+      "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video"
+    },
+    {
+      "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+      "lede": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-01T19:59:41Z",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }

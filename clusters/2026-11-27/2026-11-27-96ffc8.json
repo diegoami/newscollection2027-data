@@ -17,8 +17,16 @@
       "published": "2026-11-28T15:22:32Z",
       "title": "Banned Nvidia Blackwell AI racks surface in China \u2014 data center tied to $14M loan and alleged spy Alice Huang",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+    },
+    {
+      "item_id": "5ef5a78ad390792b5df6624ac5ddf450e33c034d",
+      "lede": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "outlet": "techcrunch",
+      "published": "2026-11-30T15:45:19Z",
+      "title": "Taiwan\u2019s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

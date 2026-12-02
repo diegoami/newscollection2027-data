@@ -1,0 +1,24 @@
+{
+  "anchor": "b0129ef9f06a982528ce35d83267be45e1a60b22",
+  "id": "2026-12-01-254b43",
+  "items": [
+    {
+      "item_id": "b0129ef9f06a982528ce35d83267be45e1a60b22",
+      "lede": "New features are rolling out on Android starting today.",
+      "outlet": "arstechnica",
+      "published": "2026-12-01T19:00:41Z",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "url": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
+    },
+    {
+      "item_id": "74e2499716beca7ad9ebfd38ebb03e92a679afbf",
+      "lede": "The latest Android 17 updates include lock-screen and Gemini controls for hearing aids.",
+      "outlet": "engadget",
+      "published": "2026-12-01T19:08:38Z",
+      "title": "December's Android Drop brings Tap to Share and ASL transcription to more devices",
+      "url": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

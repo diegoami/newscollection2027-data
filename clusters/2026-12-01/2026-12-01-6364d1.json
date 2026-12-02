@@ -1,0 +1,56 @@
+{
+  "anchor": "1cc2c03e628335f8948aeb57288be9be5c9132c2",
+  "id": "2026-12-01-6364d1",
+  "items": [
+    {
+      "item_id": "1cc2c03e628335f8948aeb57288be9be5c9132c2",
+      "lede": "Intrusion into the country\u2019s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said",
+      "outlet": "theguardian",
+      "published": "2026-12-01T03:19:08Z",
+      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+    },
+    {
+      "item_id": "a5816dfb2b33767561cb66298602cb60c8480ff4",
+      "lede": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "outlet": "techcrunch",
+      "published": "2026-12-01T15:18:24Z",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+    },
+    {
+      "item_id": "79e5efff7a0beb615aa71dfaaef624b686559119",
+      "lede": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+      "outlet": "theregister",
+      "published": "2026-12-01T17:23:00Z",
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677"
+    },
+    {
+      "item_id": "5e84e990510ace5b35cee4171b01eced1d7ed07d",
+      "lede": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-01T18:07:57Z",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    },
+    {
+      "item_id": "90bc1c8e21180beb84d4eb8632e092aee32103d5",
+      "lede": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-01T19:35:47Z",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o"
+    },
+    {
+      "item_id": "a258e9a4de59ce739b6f782063974374fb5cd369",
+      "lede": "The Global Affairs Canada platform handles permissions for military goods and tech.",
+      "outlet": "engadget",
+      "published": "2026-12-01T19:53:51Z",
+      "title": "Hackers breached a Canadian government permit system",
+      "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

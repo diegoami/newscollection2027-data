@@ -1,0 +1,80 @@
+{
+  "agent_seconds": 981.601,
+  "counts": {
+    "analyses_total": 858,
+    "analyses_written": 24,
+    "clusters": 879,
+    "judgments": 12714,
+    "pending": 0,
+    "rejected": 103,
+    "unjudged_pairs": 0
+  },
+  "date": "2026-12-02",
+  "duration_seconds": 1024.496,
+  "finished_at": "2026-12-02T02:23:53Z",
+  "note": "Jev judged 121/184 pairs; judge-pairs skill answered the remaining 63. analyze-clusters skill handled all 24 pending clusters (one 2-outlet number discrepancy fixed after first validation pass).",
+  "started_at": "2026-12-02T02:06:48Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "sync pull",
+      "ok": true,
+      "seconds": 0.31
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 37.281
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 0.587
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 2.593
+    },
+    {
+      "name": "cluster",
+      "ok": true,
+      "seconds": 0.687
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.023
+    },
+    {
+      "name": "validate",
+      "ok": false,
+      "seconds": 0.53
+    },
+    {
+      "name": "validate",
+      "ok": true,
+      "seconds": 0.064
+    },
+    {
+      "name": "validate",
+      "ok": true,
+      "seconds": 0.058
+    },
+    {
+      "name": "validate",
+      "ok": true,
+      "seconds": 0.05
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.024
+    },
+    {
+      "name": "build",
+      "ok": true,
+      "seconds": 0.688
+    }
+  ]
+}
