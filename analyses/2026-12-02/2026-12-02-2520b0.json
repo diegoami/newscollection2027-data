@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-02-2520b0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Bernie Sanders declares AI a 'national emergency' in Senate speech",
+  "summary": "Senator Bernie Sanders declared AI a 'national emergency' on the Senate floor, urging a pause on advanced AI systems and calling on Congress to prevent a 'catastrophe for humanity.' TechCrunch notes the speech came as Nvidia CEO Jensen Huang was testifying before legislators on Capitol Hill.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Senator Bernie Sanders declared AI a 'national emergency' on the Senate floor.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "007cdd337c0ddc264d88ef7ea1172e53b1ceef68",
+          "quote": "Bernie Sanders declares AI ‘national emergency’ in US Senate speech"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "757b7357537d45c80efab141124a6b2244120c91",
+          "quote": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Sanders urged a pause on advanced AI systems and called on Congress to 'prevent a catastrophe for humanity'.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "007cdd337c0ddc264d88ef7ea1172e53b1ceef68",
+          "quote": "Independent senator urges pause on advanced AI systems"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "757b7357537d45c80efab141124a6b2244120c91",
+          "quote": "calls upon Congress to ‘prevent a catastrophe for humanity’"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The speech came as Nvidia CEO Jensen Huang was testifying before legislators on Capitol Hill.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "757b7357537d45c80efab141124a6b2244120c91",
+          "quote": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

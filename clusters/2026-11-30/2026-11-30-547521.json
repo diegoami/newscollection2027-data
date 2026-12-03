@@ -67,22 +67,78 @@
       "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
     },
     {
-      "item_id": "159c89a4a56c721b96f200b6156a2960034472ee",
-      "lede": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "outlet": "bbc-technology",
-      "published": "2026-12-01T21:10:26Z",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
-    },
-    {
       "item_id": "57e2c86606a56e00029421cdadca2800325fa54b",
       "lede": "Nvidia's newly reinstated CEO Jensen Huang began a blockbuster week on Capitol Hill in chaos. As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his [\u2026]",
       "outlet": "theverge",
       "published": "2026-12-01T22:53:54Z",
       "title": "Jensen Huang\u2019s congressional gauntlet is just getting started",
       "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+    },
+    {
+      "item_id": "c14b4587e0ce9a1ea52ae0bbb989fb906af0709d",
+      "lede": "Allegations Nvidia\u2019s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, testified before US lawmakers over allegations that his firm\u2019s advanced computing chips were diverted to China in violation of US law. The grilling follows revelations that Huang may have been the target",
+      "outlet": "theguardian",
+      "published": "2026-12-02T00:50:46Z",
+      "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips \u2013 and why it still needs them",
+      "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"
+    },
+    {
+      "item_id": "159c89a4a56c721b96f200b6156a2960034472ee",
+      "lede": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-02T04:40:45Z",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o"
+    },
+    {
+      "item_id": "51c1104a07e3c12c37f1ac75b4cb9e7cb6250525",
+      "lede": "NVIDIA CEO Jensen Huang has admitted to legislators in Washington that NVIDIA chips were diverted to China.",
+      "outlet": "engadget",
+      "published": "2026-12-02T10:44:40Z",
+      "title": "Jensen Huang admits NVIDIA AI chips were shipped to China",
+      "url": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/"
+    },
+    {
+      "item_id": "638ae89c31e3763697bc28552e599c72781d1bd5",
+      "lede": "Today, Jensen Huang appeared before the White House select committee to discuss the ongoing saga regarding alleged chip smuggling, the Alice Huang affair. Huang said in a lengthy five-page statement that \"America must win the global AI competition,\" and continued to share his opinions on how the U.S. might be able to get there.",
+      "outlet": "tomshardware",
+      "published": "2026-12-02T11:30:00Z",
+      "title": "Jensen Huang\u2019s five-page statement sheds light on Nvidia\u2019s next steps in the AI race",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/jensen-huangs-five-page-statement-sheds-light-on-nvidias-next-steps-in-the-ai-race-securing-a-future-for-open-weight-ai-and-keeping-cuda-relevant"
+    },
+    {
+      "item_id": "c8caada8bd960484a756796220e8eda98bb387f4",
+      "lede": "The Nvidia CEO finally admitted to having some knowledge of chip diversion but still denied knowing about a lot of things regarding his trillion-dollar company.",
+      "outlet": "tomshardware",
+      "published": "2026-12-02T12:53:04Z",
+      "title": "Jensen Huang accused of \u2018willful blindness\u2019 over testimony given in committee hearings, admitted chips were diverted to China",
+      "url": "https://www.tomshardware.com/tech-industry/policy/jensen-huang-accused-of-willful-blindness-over-testimony-given-in-committee-hearings-admitted-chips-were-diverted-to-china-lawmakers-complain-nvidia-ceo-couldnt-recall-key-details-about-megaspeed-affair-with-alice-huang"
+    },
+    {
+      "item_id": "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+      "lede": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-02T16:12:07Z",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+    },
+    {
+      "item_id": "28c6317fa2443555dd60f154113a1721790ec18d",
+      "lede": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "outlet": "techcrunch",
+      "published": "2026-12-02T16:55:23Z",
+      "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+    },
+    {
+      "item_id": "1ad3f4c6e6556d69627d1d859b6940093d1875c7",
+      "lede": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-02T18:23:07Z",
+      "title": "Jensen Huang\u2019s 11-hour crash course on how to lose friends and alienate Congress",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }

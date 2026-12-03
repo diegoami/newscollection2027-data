@@ -1,0 +1,24 @@
+{
+  "anchor": "02e8d8dcb2d3cf3de5f3f3757ad0e0309c2893a8",
+  "id": "2026-12-01-a3c0b0",
+  "items": [
+    {
+      "item_id": "02e8d8dcb2d3cf3de5f3f3757ad0e0309c2893a8",
+      "lede": "Expert taken aback by speed at which challenge, which took humans five months to compile, was overcome OpenAI\u2019s frontier model has cracked the most difficult cyber-challenge ever set by the UK\u2019s AI Security Institute (AISI), taking just over five hours to solve a problem that took a team of human experts five months to set. In the latest leap forward",
+      "outlet": "theguardian",
+      "published": "2026-12-01T18:07:21Z",
+      "title": "OpenAI frontier model cracks UK\u2019s most sophisticated cyber-test in five hours",
+      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+    },
+    {
+      "item_id": "41453f80e78a5b5e2519d584b384a44edb167d89",
+      "lede": "AISI expected its test to hold \"for a lot longer.\"",
+      "outlet": "engadget",
+      "published": "2026-12-02T17:28:50Z",
+      "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+      "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

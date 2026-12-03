@@ -1,0 +1,62 @@
+{
+  "cluster_id": "2026-12-01-a3c0b0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "OpenAI model solves UK's hardest cybersecurity test in five hours",
+  "summary": "An OpenAI model solved the UK AI Security Institute's hardest cybersecurity test in just over five hours, a challenge that took a team of human experts five months to create. Engadget identifies the model as GPT-6.2 Astra and reports AISI expected the test to hold for much longer.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "An OpenAI model solved AISI's hardest cybersecurity test in just over five hours.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "02e8d8dcb2d3cf3de5f3f3757ad0e0309c2893a8",
+          "quote": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "41453f80e78a5b5e2519d584b384a44edb167d89",
+          "quote": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The challenge took a team of human experts five months to set.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "02e8d8dcb2d3cf3de5f3f3757ad0e0309c2893a8",
+          "quote": "which took humans five months to compile"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Engadget identifies the model as GPT-6.2 Astra.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "41453f80e78a5b5e2519d584b384a44edb167d89",
+          "quote": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "AISI expected the test to hold much longer than it did.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "41453f80e78a5b5e2519d584b384a44edb167d89",
+          "quote": "AISI expected its test to hold \"for a lot longer.\""
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

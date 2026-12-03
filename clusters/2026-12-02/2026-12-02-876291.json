@@ -1,0 +1,24 @@
+{
+  "anchor": "1386aadd75d8fa8ae9930fe4d004a9f7a889725d",
+  "id": "2026-12-02-876291",
+  "items": [
+    {
+      "item_id": "1386aadd75d8fa8ae9930fe4d004a9f7a889725d",
+      "lede": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-02T19:01:43Z",
+      "title": "Google says its new Gemini 4 voice model is faster \u2014 and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    },
+    {
+      "item_id": "291160505e8d71b949ded7c6cd165abbd7c1d5ad",
+      "lede": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "outlet": "arstechnica",
+      "published": "2026-12-02T19:21:36Z",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

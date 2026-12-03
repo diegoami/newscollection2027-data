@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-02-027b96",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Spotify Wrapped 2026 adds an 'Audio Twin' matchmaking feature",
+  "summary": "Spotify Wrapped 2026 introduces an 'Audio Twin' feature that matches users with others who share similar musical tastes. TechCrunch reports this year's Wrapped also adds artist trading cards and a 'Time Machine' look back at listening history.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Spotify Wrapped 2026 introduces an 'Audio Twin' feature matching users with similar musical tastes.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "25217e2275ed5da8c8046699acda4e8f18a16c9e",
+          "quote": "Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "2aa3fb7a95a0ed721cb0f61a61ea8973a97dde59",
+          "quote": "Spotify Wrapped 2026 will reveal an 'Audio Twin' that shares your musical tastes"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "This year's Wrapped also adds artist trading cards and a 'Time Machine' look back at listening history.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "25217e2275ed5da8c8046699acda4e8f18a16c9e",
+          "quote": "This year's Wrapped adds artist trading cards, musical matchmaking, a look back at your listening history, and more ways to compare tastes."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,1 +1,56 @@
-{"cluster_id": "2026-12-01-3a5910", "cluster_version": 1, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-02T02:30:00Z", "headline": "Amazon releases open-weight Ergo AI model as US alternative", "summary": "Amazon released its first open-weight AI model, called Ergo, pitched as a homegrown US alternative to Chinese and proprietary AI labs. The company said the model is intended to protect enterprises from sharing their prompts and data with proprietary model makers.", "claims": [{"id": "c1", "statement": "Amazon released its first open-weight AI model, called Ergo.", "sources": [{"outlet": "wired", "item_id": "a9c23dd0a01060fb6235a1e13f5f8db1f1f060c4", "quote": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"}, {"outlet": "techcrunch", "item_id": "34c5bbb61c7db5c5d91f91a54c230c76b8dca705", "quote": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"}]}, {"id": "c2", "statement": "Ergo is pitched as a US-made alternative to Chinese and proprietary AI models.", "sources": [{"outlet": "wired", "item_id": "a9c23dd0a01060fb6235a1e13f5f8db1f1f060c4", "quote": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs."}, {"outlet": "techcrunch", "item_id": "34c5bbb61c7db5c5d91f91a54c230c76b8dca705", "quote": "intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."}]}], "discrepancies": [], "agreement": "full"}
+{
+  "cluster_id": "2026-12-01-3a5910",
+  "cluster_version": 2,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Amazon releases Ergo, a new open-weight AI model aimed at China",
+  "summary": "Amazon released Ergo, its first internally developed open-weight AI model. Wired reports Amazon calls it the 'most capable' open-weight model to date and positions it as a US alternative to Chinese and proprietary labs, while TechCrunch reports it is designed to keep enterprise prompts and data from being shared with proprietary model makers.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Amazon released Ergo, its first open-weight AI model.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "34c5bbb61c7db5c5d91f91a54c230c76b8dca705",
+          "quote": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "53d312ec546e9925b787b41c44e4dac24c88f00b",
+          "quote": "Amazon is back in the LLM race with open-weights Ergo"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Amazon describes Ergo as the 'most capable' open-weight model to date, positioned as a US alternative to China and proprietary labs.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "a9c23dd0a01060fb6235a1e13f5f8db1f1f060c4",
+          "quote": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "a9c23dd0a01060fb6235a1e13f5f8db1f1f060c4",
+          "quote": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Ergo is intended to protect enterprise data and prompts from being shared with proprietary model makers.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "34c5bbb61c7db5c5d91f91a54c230c76b8dca705",
+          "quote": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

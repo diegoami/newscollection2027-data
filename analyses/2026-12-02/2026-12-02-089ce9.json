@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-02-089ce9",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "OpenAI rolls out Dots personal agents to ChatGPT Plus users",
+  "summary": "OpenAI rolled out its Dots personal agent feature to ChatGPT Plus subscribers. Engadget reports Pro and Plus users can also start using a redesigned mobile app, and TechCrunch reports the app's design now includes a dedicated tab for Dots.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI rolled out its Dots personal agent feature to ChatGPT Plus subscribers.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "38a4502eca98b7602fe9db43f51a78b995acf4ab",
+          "quote": "OpenAI brings its Dots personal agents to users of its $20 per month Plus tier"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "073df83ef782505713c5868aaef191bbbe371b3b",
+          "quote": "OpenAI rolls out Dots agent to ChatGPT Plus"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "OpenAI also updated the ChatGPT mobile app's design, adding a tab for Dots.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "073df83ef782505713c5868aaef191bbbe371b3b",
+          "quote": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "38a4502eca98b7602fe9db43f51a78b995acf4ab",
+          "quote": "Pro and Plus users can also start using the company's redesigned mobile app."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

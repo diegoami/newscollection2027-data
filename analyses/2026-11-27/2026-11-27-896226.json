@@ -1,1 +1,150 @@
-{"cluster_id": "2026-11-27-896226", "cluster_version": 3, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-02T02:30:00Z", "headline": "UK confirms AI-enabled cyberattack that took down pensions and benefits systems", "summary": "DWP's pensions and benefits systems went offline after a cyber incident in late November. The outage progressed from an unconfirmed hack to a confirmed, AI-enabled cyber-attack, prompting fraud warnings for claimants, a minister's warning about future attacks, and the prime minister's call for global AI safeguards.", "claims": [{"id": "c1", "statement": "A cyber incident forced the UK's Department for Work and Pensions to take pensions and benefits services offline.", "sources": [{"outlet": "theregister", "item_id": "902d6957376bbec600da1aa287baf9da33c16289", "quote": "British social security system techies yank services offline following 'cyber incident'"}, {"outlet": "theguardian", "item_id": "827e09c0f850db6ba5fd819e72633bc30fa6e3a1", "quote": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline"}, {"outlet": "bbc-technology", "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e", "quote": "Pensions and benefits services still down after 'cyber incident'"}]}, {"id": "c2", "statement": "The government had not initially confirmed whether hackers were behind the incident.", "sources": [{"outlet": "bbc-technology", "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e", "quote": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."}]}, {"id": "c3", "statement": "The UK's former chief technology officer said the incident was probably an attack.", "sources": [{"outlet": "theguardian", "item_id": "2fa7919f9904adc6b37ff7340493c40b9e756140", "quote": "DWP cyber incident ‘probably an attack’, says former UK chief technology officer"}]}, {"id": "c4", "statement": "DWP later confirmed it had been the target of a cyber-attack.", "sources": [{"outlet": "theguardian", "item_id": "dc33b80aa151c1594d65531cb61ea0612128c947", "quote": "Department for Work and Pensions confirms cyber-attack on its systems"}]}, {"id": "c5", "statement": "A senior minister warned that cyber-attacks on UK government departments could become more frequent.", "sources": [{"outlet": "theguardian", "item_id": "4ff9975caf216e5d80de65f2139cb56759eb9325", "quote": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout"}]}, {"id": "c6", "statement": "Welfare claimants were warned to watch for fraud while benefits systems remained offline.", "sources": [{"outlet": "theguardian", "item_id": "a40c7b740ff7947c12b599232f832e2bbe682b60", "quote": "Benefits recipients warned about fraud risk amid DWP hack"}]}, {"id": "c7", "statement": "The UK government said the cyberattack on the pensions department was AI-enabled.", "sources": [{"outlet": "techcrunch", "item_id": "2bd4e64f226df92ccb140346fbf86f78be2f6074", "quote": "UK says cyberattack on pensions department was ‘AI-enabled’"}, {"outlet": "bbc-technology", "item_id": "8863031d4d4b749af016567233228bf9f63559c1", "quote": "DWP cyber attack likely carried out using AI, says Burnham"}, {"outlet": "theguardian", "item_id": "6c72931ffbd1b38c0fde750f03ba665fc5abfcb3", "quote": "The UK's prime minister Andy Burnham confirmed on Monday that a hack on the Department for Work and Pensions’ IT systems was enabled by AI."}, {"outlet": "bleepingcomputer", "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6", "quote": "UK probes suspected AI-powered cyberattack on pensions department"}]}, {"id": "c8", "statement": "Prime Minister Andy Burnham called for global action on AI to avoid significant harm.", "sources": [{"outlet": "theguardian", "item_id": "dee0d1bce5823375072ec72939367a54fdcba4f5", "quote": "Burnham calls for global action on AI to avoid ‘significant harm’"}]}, {"id": "c9", "statement": "Pensioners were assured their payments would still arrive as normal despite the outage.", "sources": [{"outlet": "theregister", "item_id": "902d6957376bbec600da1aa287baf9da33c16289", "quote": "Pensioners assured their funds will arrive as normal"}]}], "discrepancies": [], "agreement": "full"}
+{
+  "cluster_id": "2026-11-27-896226",
+  "cluster_version": 4,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "DWP cyberattack knocks out benefits systems; Burnham calls it AI-enabled",
+  "summary": "A cyber incident forced the UK's Department for Work and Pensions to take pensions and benefits systems offline in late November. DWP later confirmed it was a cyber-attack, and Prime Minister Andy Burnham told lawmakers it was AI-enabled, prompting fraud warnings for claimants and his call for global AI safeguards. Universal Credit access was restored six days after the attack began.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "DWP took its pensions and benefits systems offline following a cyber incident.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "902d6957376bbec600da1aa287baf9da33c16289",
+          "quote": "British social security system techies yank services offline following 'cyber incident'"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "827e09c0f850db6ba5fd819e72633bc30fa6e3a1",
+          "quote": "DWP ‘cyber incident’ knocks almost all pensions and benefits systems offline"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "DWP officially confirmed the incident was a cyber-attack.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "dc33b80aa151c1594d65531cb61ea0612128c947",
+          "quote": "Department for Work and Pensions confirms cyber-attack on its systems"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "UK officials said the attack was AI-enabled or likely used AI tools.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2bd4e64f226df92ccb140346fbf86f78be2f6074",
+          "quote": "UK says cyberattack on pensions department was ‘AI-enabled’"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "8863031d4d4b749af016567233228bf9f63559c1",
+          "quote": "DWP cyber attack likely carried out using AI, says Burnham"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "6c72931ffbd1b38c0fde750f03ba665fc5abfcb3",
+          "quote": "a hack on the Department for Work and Pensions’ IT systems was enabled by AI"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+          "quote": "a cyberattack that likely relied on artificial intelligence tools"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Burnham called for global action on AI risk, framing it as a 'line in the sand'.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "dee0d1bce5823375072ec72939367a54fdcba4f5",
+          "quote": "Burnham calls for global action on AI to avoid ‘significant harm’"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "b567bc210d0c72568e51d7a33facba1e9e5d0c15",
+          "quote": "the moment had come to “draw a line in the sand” over AI risks"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Officials warned benefits recipients about fraud and scam risks during the outage.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a40c7b740ff7947c12b599232f832e2bbe682b60",
+          "quote": "Benefits recipients warned about fraud risk amid DWP hack"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "4ff9975caf216e5d80de65f2139cb56759eb9325",
+          "quote": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Universal Credit service was restored six days after the attack began.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "6fba7f1cd16cb936b7968113b73501fd79ddd131",
+          "quote": "Universal Credit back online six days after cyber attack hit DWP"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "attribution",
+      "severity": "medium",
+      "claim_ids": [
+        "c2"
+      ],
+      "explanation": "Early coverage said the cause was unconfirmed while a later report said DWP had confirmed a cyber-attack.",
+      "quotes": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "1018590a0f0ad5573dc27db633e5f99e3288922e",
+          "quote": "the government has not confirmed that"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "dc33b80aa151c1594d65531cb61ea0612128c947",
+          "quote": "Department for Work and Pensions confirms cyber-attack on its systems"
+        }
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c3"
+      ],
+      "explanation": "Outlets differ on how certain Burnham's AI claim is: one headline calls it confirmed, another calls it only likely.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "6c72931ffbd1b38c0fde750f03ba665fc5abfcb3",
+          "quote": "UK's Burnham confirms AI enabled hack on government - video"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "8863031d4d4b749af016567233228bf9f63559c1",
+          "quote": "DWP cyber attack likely carried out using AI, says Burnham"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-02-199dc2",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "iPhone Duo hinge issue leads to replacement screen shortage",
+  "summary": "Some iPhone Duo buyers reported inner-screen cracks linked to a hinge problem, and Apple acknowledged the issue, recommending affected users seek a replacement. TechCrunch reports replacement parts for cracked screens are now in short supply at retail stores, though the Duo continues to sell well in the foldables market.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Some iPhone Duo buyers reported inner-screen cracks linked to a hinge problem, and Apple acknowledged the issue.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "68921bea606db8843b818108974e88324e46e958",
+          "quote": "The iPhone Duo might have more hinge issues"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "68921bea606db8843b818108974e88324e46e958",
+          "quote": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Replacement parts for cracked screens are now in short supply at retail stores.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "9dcf29b20c657784cd7a7dc7eac620feb771aad4",
+          "quote": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "9dcf29b20c657784cd7a7dc7eac620feb771aad4",
+          "quote": "a reported shortage of replacement parts for phones with cracked screens is the latest hiccup"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Despite the issues, the iPhone Duo continues to sell well in the foldables market.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "9dcf29b20c657784cd7a7dc7eac620feb771aad4",
+          "quote": "Still, the Duo is a huge seller, and continues to gain traction in the foldables market."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

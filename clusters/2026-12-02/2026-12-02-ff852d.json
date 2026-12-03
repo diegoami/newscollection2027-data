@@ -1,0 +1,24 @@
+{
+  "anchor": "1cb488291f0b291431f11309c1f86fe8cb29bcb6",
+  "id": "2026-12-02-ff852d",
+  "items": [
+    {
+      "item_id": "1cb488291f0b291431f11309c1f86fe8cb29bcb6",
+      "lede": "State spent years digging through Amazon's trash to prevent pollution.",
+      "outlet": "arstechnica",
+      "published": "2026-12-02T16:32:33Z",
+      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/"
+    },
+    {
+      "item_id": "54ed458ee6e61e008ebec3d5121b3d4250f9fe43",
+      "lede": "The company was accused of improperly disposing of hazardous and medical waste.",
+      "outlet": "engadget",
+      "published": "2026-12-02T21:29:51Z",
+      "title": "Amazon will pay $20 million to settle California lawsuit over trash",
+      "url": "https://www.engadget.com/2334256/amazon-will-pay-20-million-to-settle-california-lawsuit-over-trash/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

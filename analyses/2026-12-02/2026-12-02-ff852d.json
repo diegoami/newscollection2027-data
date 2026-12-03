@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-02-ff852d",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Amazon to pay $20 million over California hazardous waste dumping",
+  "summary": "Amazon agreed to pay $20 million to settle a California lawsuit over improperly disposing of hazardous and medical waste. Ars Technica reports the state spent years investigating Amazon's trash, and Amazon also agreed to stop dumping hazardous waste in the state.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Amazon agreed to pay $20 million to settle a California lawsuit over improper hazardous waste disposal.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "1cb488291f0b291431f11309c1f86fe8cb29bcb6",
+          "quote": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "54ed458ee6e61e008ebec3d5121b3d4250f9fe43",
+          "quote": "Amazon will pay $20 million to settle California lawsuit over trash"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Amazon also agreed to stop dumping hazardous waste in the state.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "1cb488291f0b291431f11309c1f86fe8cb29bcb6",
+          "quote": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Amazon was accused of improperly disposing of hazardous and medical waste.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "54ed458ee6e61e008ebec3d5121b3d4250f9fe43",
+          "quote": "The company was accused of improperly disposing of hazardous and medical waste."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-01-91a8fe",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Parents sue Google over push to put Gemini AI in schools",
+  "summary": "Parents filed a class-action lawsuit against Google over its push to embed AI tools in schools. The Guardian reports the suit, filed by parents across eight states, seeks no financial damages, calls for an investigation, and aims to 'eliminate' Gemini AI from schools. Engadget describes it as the latest protest against Google baking AI into its tools.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Parents filed a class-action lawsuit against Google over AI in schools.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "803d377ad47d829cef65e8c4d40c558d60fe530c",
+          "quote": "Google's push for AI in schools sparks class action suit from parents"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "d51513731d1f8e3384c5bbfd203786d25fb168c8",
+          "quote": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The suit was filed by parents across eight states, seeks no financial damages, and calls for an investigation.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "d51513731d1f8e3384c5bbfd203786d25fb168c8",
+          "quote": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Engadget describes the suit as the latest protest against Google embedding AI into its tools.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "803d377ad47d829cef65e8c4d40c558d60fe530c",
+          "quote": "It's the latest protest against the company baking AI features into its search tools."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

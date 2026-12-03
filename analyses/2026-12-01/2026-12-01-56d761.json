@@ -1,1 +1,45 @@
-{"cluster_id": "2026-12-01-56d761", "cluster_version": 1, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-02T02:30:00Z", "headline": "Xerox replaces printer QR codes after domain began showing adult content", "summary": "Xerox is replacing QR code labels on affected UK printers after codes linked to an expired legacy domain began displaying adult content. The company advised customers not to use the affected QR codes while replacement labels are rolled out.", "claims": [{"id": "c1", "statement": "Xerox is replacing QR code labels on UK printers after the linked domain began showing adult content.", "sources": [{"outlet": "bleepingcomputer", "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49", "quote": "Xerox replacing UK printer QR labels after old domain serves porn"}, {"outlet": "arstechnica", "item_id": "eabe023e19c1d2f24a03019769842cb45aee4bae", "quote": "Xerox is making new QR code stickers for the affected devices in the UK."}]}, {"id": "c2", "statement": "The issue stemmed from an expired legacy domain that the QR codes pointed to.", "sources": [{"outlet": "bleepingcomputer", "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49", "quote": "after QR codes linked to an expired legacy domain now displaying adult content."}]}, {"id": "c3", "statement": "Xerox advised customers not to use the affected QR codes while replacements are rolled out.", "sources": [{"outlet": "bleepingcomputer", "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49", "quote": "is advising customers not to use the QR codes while replacement labels are rolled out."}]}], "discrepancies": [], "agreement": "full"}
+{
+  "cluster_id": "2026-12-01-56d761",
+  "cluster_version": 2,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Xerox replaces printer QR labels after expired domain hosts adult site",
+  "summary": "QR code stickers on some Xerox printers in the UK pointed to a legacy domain that expired and was bought by a new, anonymous owner who turned it into an adult website. Xerox says certain devices are affected and is rolling out replacement labels while advising customers not to use the existing QR codes.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Xerox is replacing QR code labels on affected UK printers after the linked domain began showing adult content.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49",
+          "quote": "Xerox replacing UK printer QR labels after old domain serves porn"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "eabe023e19c1d2f24a03019769842cb45aee4bae",
+          "quote": "Xerox is making new QR code stickers for the affected devices in the UK"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The domain the QR codes pointed to had expired and was bought by a new, anonymous owner who turned it into an adult site.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "ee0ad4978fd9b72f7e3f5fd07a2c117801b61dda",
+          "quote": "An anonymous owner bought a domain previously owned by a Xerox entity and turned it into an adult website."
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "f39a9aa894ea78db26f7dc1ff1983f869aafde49",
+          "quote": "QR codes linked to an expired legacy domain now displaying adult content"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

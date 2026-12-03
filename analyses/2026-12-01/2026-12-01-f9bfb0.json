@@ -1,0 +1,50 @@
+{
+  "cluster_id": "2026-12-01-f9bfb0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Earth crosses roughly 2°C of warming, a new climate milestone",
+  "summary": "Global average temperatures have crossed about 2 degrees Celsius above preindustrial levels, a widely watched climate threshold. One outlet reported a full week spent above that mark for the first time, while another described the past month's average temperature reaching the same 2°C milestone.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Global temperatures have crossed roughly 2°C above preindustrial levels, a new warming milestone.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+          "quote": "Earth just spent a full week above 2° C of warming for the first time"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "18bec4f5e676cdc086b073fbb512edde12826315",
+          "quote": "was 2 degrees Celsius above the preindustrial era this past month"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "medium",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "Outlets differ on the timeframe of the 2°C milestone: one says a full week exceeded it, the other says the past month's average reached it.",
+      "quotes": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+          "quote": "a full week above 2° C of warming"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "18bec4f5e676cdc086b073fbb512edde12826315",
+          "quote": "was 2 degrees Celsius above the preindustrial era this past month"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

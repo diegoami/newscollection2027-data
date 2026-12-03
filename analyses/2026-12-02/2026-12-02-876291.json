@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-02-876291",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Google launches faster Gemini 4 Live voice AI model",
+  "summary": "Google launched Gemini 4 Live, a voice AI model the company says responds three times faster than the previous generation and adds a 'proactive video' option for developers. Ars Technica reports Google also revealed Gemini 4 Live Translate alongside it.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Google launched Gemini 4 Live, a faster voice AI model.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1386aadd75d8fa8ae9930fe4d004a9f7a889725d",
+          "quote": "Google says its new Gemini 4 voice model is faster — and can speak before you do"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "291160505e8d71b949ded7c6cd165abbd7c1d5ad",
+          "quote": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Google says Gemini 4 Live responds three times faster than the previous generation and adds a 'proactive video' option for developers.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1386aadd75d8fa8ae9930fe4d004a9f7a889725d",
+          "quote": "can respond three times faster than the previous generation"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Google also revealed Gemini 4 Live Translate alongside Gemini 4 Live.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "291160505e8d71b949ded7c6cd165abbd7c1d5ad",
+          "quote": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

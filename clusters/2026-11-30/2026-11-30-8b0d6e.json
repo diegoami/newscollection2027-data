@@ -57,8 +57,16 @@
       "published": "2026-12-01T21:07:43Z",
       "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+    },
+    {
+      "item_id": "89e461bb482b4d1c0965fdd9eef7952f24350e35",
+      "lede": "One of the company\u2019s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company\u2019s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay",
+      "outlet": "theguardian",
+      "published": "2026-12-02T15:00:34Z",
+      "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+      "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

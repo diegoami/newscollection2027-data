@@ -1,1 +1,198 @@
-{"cluster_id": "2026-11-30-547521", "cluster_version": 2, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-02T02:30:00Z", "headline": "Jensen Huang testifies to Congress over Alice Huang ties and chip exports", "summary": "Nvidia CEO Jensen Huang testified behind closed doors before congressional committees this week over his relationship with Alice Huang, a suspected Chinese intelligence asset, and Nvidia's AI chip exports to China. He said he does not believe he gave her sensitive information and denied involvement in chip smuggling. Outlets differ on whether two or three committees questioned him.", "claims": [{"id": "c1", "statement": "Jensen Huang was scheduled to testify before Congress this week over his ties to Alice Huang and Nvidia's China chip exports.", "sources": [{"outlet": "theverge", "item_id": "5e8e56494bfe8152f7f4823284adc18de3795afb", "quote": "Jensen Huang scheduled to testify before Congress this week"}, {"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy"}]}, {"id": "c2", "statement": "The hearings were held behind closed doors.", "sources": [{"outlet": "bbc-technology", "item_id": "90880279be81d4e95a2782f0befce48a371d16ef", "quote": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors."}, {"outlet": "wired", "item_id": "0bb6830066310f76b60ebfc4054db139cb51c41b", "quote": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company."}]}, {"id": "c3", "statement": "Lawmakers questioned Huang about chip smuggling to China and his relationship with Alice Huang, a suspected Chinese intelligence asset.", "sources": [{"outlet": "theguardian", "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299", "quote": "Nvidia CEO to answer questions from three House panels about chip smuggling to China"}, {"outlet": "theguardian", "item_id": "507d53730fecbbf22a9f40ac9f6b3262cf441927", "quote": "House leaders question Jensen Huang over affair with alleged Chinese spy"}]}, {"id": "c4", "statement": "Huang said he does not believe he gave confidential or sensitive information to Alice Huang.", "sources": [{"outlet": "arstechnica", "item_id": "56d18f290f92b6cabedb5961b1f506de0a7fae08", "quote": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"}, {"outlet": "bbc-technology", "item_id": "159c89a4a56c721b96f200b6156a2960034472ee", "quote": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"}, {"outlet": "theguardian", "item_id": "507d53730fecbbf22a9f40ac9f6b3262cf441927", "quote": "he is expected to say that he does not believe he gave confidential or sensitive information to the woman he had a relationship with"}]}, {"id": "c5", "statement": "Huang denied involvement in chip smuggling and defended Nvidia's China chip sales strategy.", "sources": [{"outlet": "tomshardware", "item_id": "878f77ce3cad0076d552dba4c1a67a31f0e06557", "quote": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling"}, {"outlet": "techcrunch", "item_id": "91808a9b191a5835278bcdd473487a36c579e508", "quote": "Huang defends China chip strategy, denies national security violations"}]}, {"id": "c6", "statement": "Huang's week on Capitol Hill began amid a swarm of reporters asking about export-control compliance and national security.", "sources": [{"outlet": "theverge", "item_id": "57e2c86606a56e00029421cdadca2800325fa54b", "quote": "As he entered the Rayburn House Office Building, he was quickly swarmed by reporters lining the hall and waiting for his arrival, shouting questions about the company's compliance with AI chip export controls and national security concerns connected to his"}]}], "discrepancies": [{"kind": "number", "severity": "high", "explanation": "Outlets differ on how many congressional committees questioned Huang: one reports three House committees, another two.", "quotes": [{"outlet": "theverge", "item_id": "5e8e56494bfe8152f7f4823284adc18de3795afb", "quote": "members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down"}, {"outlet": "bbc-technology", "item_id": "159c89a4a56c721b96f200b6156a2960034472ee", "quote": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill."}], "claim_ids": ["c1", "c3"]}], "agreement": "conflicting"}
+{
+  "cluster_id": "2026-11-30-547521",
+  "cluster_version": 3,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Jensen Huang testifies before Congress, admits Nvidia chips reached China",
+  "summary": "Nvidia CEO Jensen Huang testified before several congressional committees this week over his company's AI chip sales to China and his relationship with a woman suspected of being a Chinese intelligence asset. Huang said he does not believe he gave her sensitive information, but acknowledged Nvidia chips were diverted to China while denying smuggling involvement. Republicans called the roughly 11-to-12-hour testimony evasive, and Huang also submitted a five-page written statement to lawmakers.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Huang testified before congressional committees this week over the chip-China affair and his relationship with Alice Huang.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "5e8e56494bfe8152f7f4823284adc18de3795afb",
+          "quote": "Jensen Huang scheduled to testify before Congress this week"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "90880279be81d4e95a2782f0befce48a371d16ef",
+          "quote": "grilled by US lawmakers behind closed doors"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "0c19818496f7d6f545a6e3adae4b1dac216ed299",
+          "quote": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "0bb6830066310f76b60ebfc4054db139cb51c41b",
+          "quote": "House investigators will have their first chance to grill Nvidia’s CEO"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Huang said he does not believe he gave confidential or sensitive information to Alice Huang.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "56d18f290f92b6cabedb5961b1f506de0a7fae08",
+          "quote": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "159c89a4a56c721b96f200b6156a2960034472ee",
+          "quote": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "507d53730fecbbf22a9f40ac9f6b3262cf441927",
+          "quote": "he does not believe he gave confidential or sensitive information to the woman he had a relationship with"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Huang admitted Nvidia AI chips were diverted or shipped to China.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "51c1104a07e3c12c37f1ac75b4cb9e7cb6250525",
+          "quote": "Jensen Huang admits NVIDIA AI chips were shipped to China"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "28c6317fa2443555dd60f154113a1721790ec18d",
+          "quote": "Huang admitted to chip diversion to China"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "c8caada8bd960484a756796220e8eda98bb387f4",
+          "quote": "admitted to having some knowledge of chip diversion"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Huang denied violating export-control laws or being involved in chip smuggling.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "91808a9b191a5835278bcdd473487a36c579e508",
+          "quote": "denying export control violations"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "878f77ce3cad0076d552dba4c1a67a31f0e06557",
+          "quote": "Jensen Huang says he didn’t know Alice Huang was a spy, denies involvement in chip smuggling"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Republicans characterized Huang's testimony as evasive and showing 'wilful blindness'.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+          "quote": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "c8caada8bd960484a756796220e8eda98bb387f4",
+          "quote": "Jensen Huang accused of ‘willful blindness’ over testimony given in committee hearings, admitted chips were diverted to China"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "The closed-door testimony lasted roughly 11 to 12 hours.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+          "quote": "questioned by lawmakers for about 12 hours"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "28c6317fa2443555dd60f154113a1721790ec18d",
+          "quote": "12-hour closed-door testimony"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "1ad3f4c6e6556d69627d1d859b6940093d1875c7",
+          "quote": "11 hours in a room on Capitol Hill"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "Huang testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "28c6317fa2443555dd60f154113a1721790ec18d",
+          "quote": "JD Vance had pressured Nvidia's board to reinstate him"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "statement": "Huang submitted a five-page written statement to the committee.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "638ae89c31e3763697bc28552e599c72781d1bd5",
+          "quote": "Jensen Huang’s five-page statement sheds light on Nvidia’s next steps in the AI race"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "medium",
+      "claim_ids": [
+        "c6"
+      ],
+      "explanation": "Outlets give slightly different lengths for the same closed-door testimony: about 12 hours versus 11 hours.",
+      "quotes": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+          "quote": "questioned by lawmakers for about 12 hours"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "1ad3f4c6e6556d69627d1d859b6940093d1875c7",
+          "quote": "11 hours in a room on Capitol Hill"
+        }
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c3",
+        "c5"
+      ],
+      "explanation": "Outlets differ in tone: one reports Republicans calling Huang evasive, another frames his statement as a straightforward admission.",
+      "quotes": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "b7ccf5ce94ff6977e5833ede5d75a5de8d0b3261",
+          "quote": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "51c1104a07e3c12c37f1ac75b4cb9e7cb6250525",
+          "quote": "Jensen Huang admits NVIDIA AI chips were shipped to China"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

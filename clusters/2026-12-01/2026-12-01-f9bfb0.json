@@ -1,0 +1,24 @@
+{
+  "anchor": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+  "id": "2026-12-01-f9bfb0",
+  "items": [
+    {
+      "item_id": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+      "lede": "A warming planet crosses a troubling new temperature milestone.",
+      "outlet": "arstechnica",
+      "published": "2026-12-01T14:15:12Z",
+      "title": "Earth just spent a full week above 2\u00b0 C of warming for the first time",
+      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+    },
+    {
+      "item_id": "18bec4f5e676cdc086b073fbb512edde12826315",
+      "lede": "The average world temperature was 2 degrees Celsius above the preindustrial era this past month.",
+      "outlet": "engadget",
+      "published": "2026-12-02T16:54:28Z",
+      "title": "We just crossed an ominous global warming threshold",
+      "url": "https://www.engadget.com/2333658/we-just-crossed-an-ominous-global-warming-threshold/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

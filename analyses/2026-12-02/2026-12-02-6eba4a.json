@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-02-6eba4a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Google upgrades Android's Advanced Protection to fight scams",
+  "summary": "Google announced Android security and privacy upgrades meant to protect users against online scams, suspicious calls, and social engineering attacks. ZDNet reports the December Android 17 update specifically enhances the Advanced Protection feature.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Google announced Android security and privacy upgrades to protect against scams and social engineering.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "5876b16a3c95e13c64ce0d81007859510ec3a828",
+          "quote": "Google upgrades Android security and scam protection features"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The December Android 17 update enhances the Advanced Protection feature.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "abe51a55862658b68569f94e515d0b3c13298b55",
+          "quote": "With the December Android 17 update, Google enhanced its Advanced Protection feature to better safeguard your device against scammers and other threats."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

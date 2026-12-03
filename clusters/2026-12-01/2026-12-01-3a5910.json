@@ -17,8 +17,16 @@
       "published": "2026-12-01T17:45:00Z",
       "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise \u2018exhaust\u2019",
       "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+      "item_id": "53d312ec546e9925b787b41c44e4dac24c88f00b",
+      "lede": "Cogito ergo zero sum game",
+      "outlet": "theregister",
+      "published": "2026-12-02T00:19:27Z",
+      "title": "Amazon is back in the LLM race with open-weights Ergo",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

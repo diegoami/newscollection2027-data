@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-02-b62dcd",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-03T02:20:18Z",
+  "headline": "Meta to penalize accounts that don't label realistic AI content",
+  "summary": "Instagram will require an AI disclosure on realistic AI-generated content that could be mistaken for an authentic photo. Engadget reports creators who don't disclose AI use will have their reach reduced on Facebook and Instagram.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Instagram will require AI disclosure labels on realistic AI-generated content.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "757639fcc2116ba288ad5c8ffdb0229d8b3e4212",
+          "quote": "Instagram cracks down on undisclosed realistic AI-generated content"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "757639fcc2116ba288ad5c8ffdb0229d8b3e4212",
+          "quote": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Accounts that fail to disclose AI use will have their reach reduced on Facebook and Instagram.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "eb44272b7a85229ff1025f1e3e37f36f8e573a4f",
+          "quote": "Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
