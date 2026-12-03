@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "83fd611255bfe4e48c02fc6f54b2c98ab40f8307",
+    "lede": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead\u2014free of corporate control.",
+    "outlet": "wired",
+    "published": "2026-12-02T11:00:00Z",
+    "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+  },
+  "b": {
+    "item_id": "9120781a14c58da1587a01fe18010dfc48cbf840",
+    "lede": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T15:01:11Z",
+    "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+  },
+  "score": 0.609591
+}

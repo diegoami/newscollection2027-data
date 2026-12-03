@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4dbdfaaab6ef7f346a9f2a3776c2ade83c3902a5",
+    "lede": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "outlet": "techcrunch",
+    "published": "2026-12-02T19:29:16Z",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  "b": {
+    "item_id": "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5",
+    "lede": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T16:20:14Z",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  "score": 0.573533
+}

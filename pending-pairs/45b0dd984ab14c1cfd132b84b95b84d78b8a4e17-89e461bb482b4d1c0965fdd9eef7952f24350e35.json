@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
+    "lede": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T17:50:15Z",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+  },
+  "b": {
+    "item_id": "89e461bb482b4d1c0965fdd9eef7952f24350e35",
+    "lede": "One of the company\u2019s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company\u2019s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay",
+    "outlet": "theguardian",
+    "published": "2026-12-02T15:00:34Z",
+    "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+  },
+  "score": 0.633967
+}

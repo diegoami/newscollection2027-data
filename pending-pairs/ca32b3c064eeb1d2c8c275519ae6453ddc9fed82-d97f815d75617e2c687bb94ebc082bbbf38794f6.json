@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "ca32b3c064eeb1d2c8c275519ae6453ddc9fed82",
+    "lede": "Protection intact despite startup errors, while enterprise customers must contact Microsoft for a file corruption workaround",
+    "outlet": "theregister",
+    "published": "2026-12-02T11:08:00Z",
+    "title": "Windows updates trigger false firewall alarms and garble Autodesk downloads",
+    "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924"
+  },
+  "b": {
+    "item_id": "d97f815d75617e2c687bb94ebc082bbbf38794f6",
+    "lede": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+    "outlet": "techcrunch",
+    "published": "2026-12-01T16:15:38Z",
+    "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+    "url": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/"
+  },
+  "score": 0.605678
+}
