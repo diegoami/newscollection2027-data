@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05b2285dfdce93b4d76c12c9f0b6b859010fe655",
+    "lede": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T10:50:25Z",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+  },
+  "b": {
+    "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+    "lede": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T13:05:24Z",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  "score": 0.590319
+}

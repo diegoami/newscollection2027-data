@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "038094963f6a14dd18a99e181e5fe823ce88460b",
+    "lede": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-04T10:09:32Z",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+  },
+  "b": {
+    "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+    "lede": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: \u201cDo not ignore this.\u201d The statement followed a notice from the US National Security Agency (NSA)",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:23:58Z",
+    "title": "\u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  },
+  "score": 0.577415
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5",
+    "lede": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T16:20:14Z",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  "b": {
+    "item_id": "924e41f241bd22b9012fe6e10afe15bf11dc6531",
+    "lede": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T07:37:14Z",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  "score": 0.589708
+}

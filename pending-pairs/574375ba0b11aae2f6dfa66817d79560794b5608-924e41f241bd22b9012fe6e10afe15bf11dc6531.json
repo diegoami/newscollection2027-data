@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "574375ba0b11aae2f6dfa66817d79560794b5608",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T13:08:08Z",
+    "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+  },
+  "b": {
+    "item_id": "924e41f241bd22b9012fe6e10afe15bf11dc6531",
+    "lede": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T07:37:14Z",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  "score": 0.583257
+}

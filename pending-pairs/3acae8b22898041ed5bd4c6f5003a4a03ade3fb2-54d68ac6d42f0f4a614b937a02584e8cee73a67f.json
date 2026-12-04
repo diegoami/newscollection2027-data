@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
+    "lede": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-04T13:57:34Z",
+    "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+  },
+  "b": {
+    "item_id": "54d68ac6d42f0f4a614b937a02584e8cee73a67f",
+    "lede": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T21:26:26Z",
+    "title": "Turnitin confirms student data exposed in education platform breach",
+    "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/"
+  },
+  "score": 0.628641
+}

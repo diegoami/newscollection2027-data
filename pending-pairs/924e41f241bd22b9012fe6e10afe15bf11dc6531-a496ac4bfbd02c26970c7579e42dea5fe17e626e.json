@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "924e41f241bd22b9012fe6e10afe15bf11dc6531",
+    "lede": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T07:37:14Z",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "a496ac4bfbd02c26970c7579e42dea5fe17e626e",
+    "lede": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-02T19:30:57Z",
+    "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+  },
+  "score": 0.60578
+}

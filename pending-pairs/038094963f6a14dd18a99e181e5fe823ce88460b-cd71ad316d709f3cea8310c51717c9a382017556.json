@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "038094963f6a14dd18a99e181e5fe823ce88460b",
+    "lede": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-04T10:09:32Z",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y12262y5no"
+  },
+  "b": {
+    "item_id": "cd71ad316d709f3cea8310c51717c9a382017556",
+    "lede": "US intelligence agencies and tech giants urgently called for switch to advanced encryption, rattling investors \u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption Bitcoin slumped nearly 14% on Thursday, dragging the global crypto market\u2019s value below $2tn, after an unusual call from US technology companies for stronger cryptography fueled concerns over an industry",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:52:27Z",
+    "title": "Bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/bitcoin-market-value-drops-lowest-level-two-years-encryption-warnings"
+  },
+  "score": 0.682801
+}
