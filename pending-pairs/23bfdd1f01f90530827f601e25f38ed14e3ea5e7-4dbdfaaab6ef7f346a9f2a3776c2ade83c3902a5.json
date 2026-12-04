@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "23bfdd1f01f90530827f601e25f38ed14e3ea5e7",
+    "lede": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T15:00:10Z",
+    "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+    "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/"
+  },
+  "b": {
+    "item_id": "4dbdfaaab6ef7f346a9f2a3776c2ade83c3902a5",
+    "lede": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+    "outlet": "techcrunch",
+    "published": "2026-12-02T19:29:16Z",
+    "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+    "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+  },
+  "score": 0.636826
+}

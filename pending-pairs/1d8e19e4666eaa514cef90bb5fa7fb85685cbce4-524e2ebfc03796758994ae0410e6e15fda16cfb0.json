@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d8e19e4666eaa514cef90bb5fa7fb85685cbce4",
+    "lede": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T14:15:23Z",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+  },
+  "b": {
+    "item_id": "524e2ebfc03796758994ae0410e6e15fda16cfb0",
+    "lede": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T21:56:42Z",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+  },
+  "score": 0.682638
+}

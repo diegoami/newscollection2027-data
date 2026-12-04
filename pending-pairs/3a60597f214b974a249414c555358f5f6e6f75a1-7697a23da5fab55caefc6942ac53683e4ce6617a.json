@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a60597f214b974a249414c555358f5f6e6f75a1",
+    "lede": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+    "outlet": "arstechnica",
+    "published": "2026-12-04T20:09:20Z",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+  },
+  "b": {
+    "item_id": "7697a23da5fab55caefc6942ac53683e4ce6617a",
+    "lede": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T18:09:49Z",
+    "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+    "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+  },
+  "score": 0.633788
+}
