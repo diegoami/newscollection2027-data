@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
+    "lede": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T17:50:15Z",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+  },
+  "b": {
+    "item_id": "76f3bfb42f72754dffe183673e061856022a3592",
+    "lede": "Cries of encryption-devouring AI wolves that turned out to be sheep \u2014 a retrospective on the Anthropic paper that was rumored to break RSA",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T13:00:00Z",
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
+  },
+  "score": 0.707127
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+    "lede": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: \u201cDo not ignore this.\u201d The statement followed a notice from the US National Security Agency (NSA)",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:23:58Z",
+    "title": "\u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  },
+  "b": {
+    "item_id": "67ba908493e00d3399004eab3f4f065073dc9950",
+    "lede": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-03T14:55:41Z",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+  },
+  "score": 0.685705
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5d885b0f565e29e0eeb577554a4ad33596fa52f8",
+    "lede": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T08:53:56Z",
+    "title": "easyDNS data breach exposes customer personal info, AWS keys",
+    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.621203
+}

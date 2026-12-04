@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+    "lede": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: \u201cDo not ignore this.\u201d The statement followed a notice from the US National Security Agency (NSA)",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:23:58Z",
+    "title": "\u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  },
+  "b": {
+    "item_id": "45b0dd984ab14c1cfd132b84b95b84d78b8a4e17",
+    "lede": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T17:50:15Z",
+    "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/"
+  },
+  "score": 0.59635
+}

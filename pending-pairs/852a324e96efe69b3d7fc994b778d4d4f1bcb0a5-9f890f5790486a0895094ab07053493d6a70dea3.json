@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5",
+    "lede": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T16:20:14Z",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  "b": {
+    "item_id": "9f890f5790486a0895094ab07053493d6a70dea3",
+    "lede": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T21:04:26Z",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  "score": 0.614513
+}

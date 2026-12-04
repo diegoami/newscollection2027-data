@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5e53e110c5966edd28812242ecfedfe6b68c673a",
+    "lede": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-01T21:07:43Z",
+    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  "b": {
+    "item_id": "e93bdeeff39170f3e80a9e88bfec506ff7fce4c6",
+    "lede": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption\u2014even if the cryptographic apocalypse isn\u2019t quite here yet.",
+    "outlet": "wired",
+    "published": "2026-12-03T12:00:00Z",
+    "title": "\u2018Do Not Ignore This\u2019: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+  },
+  "score": 0.594974
+}

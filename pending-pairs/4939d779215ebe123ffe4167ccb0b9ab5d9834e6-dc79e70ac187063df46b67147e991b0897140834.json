@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+    "lede": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T19:59:41Z",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+  },
+  "b": {
+    "item_id": "dc79e70ac187063df46b67147e991b0897140834",
+    "lede": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+    "outlet": "theregister",
+    "published": "2026-12-03T11:46:00Z",
+    "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+    "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"
+  },
+  "score": 0.58018
+}

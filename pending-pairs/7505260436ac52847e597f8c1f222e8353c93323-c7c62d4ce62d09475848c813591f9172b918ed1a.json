@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "7505260436ac52847e597f8c1f222e8353c93323",
+    "lede": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-02T21:06:22Z",
+    "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.57055
+}

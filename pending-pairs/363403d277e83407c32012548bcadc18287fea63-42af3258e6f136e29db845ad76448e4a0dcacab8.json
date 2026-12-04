@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "363403d277e83407c32012548bcadc18287fea63",
+    "lede": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T07:25:58Z",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+  },
+  "b": {
+    "item_id": "42af3258e6f136e29db845ad76448e4a0dcacab8",
+    "lede": "October's preview update exposes VBS incompatibility, leaving affected systems stuck at boot or repeatedly restarting",
+    "outlet": "theregister",
+    "published": "2026-12-03T12:29:00Z",
+    "title": "Old disc-burning driver sends Windows 11 PCs into a spin",
+    "url": "https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197"
+  },
+  "score": 0.58637
+}

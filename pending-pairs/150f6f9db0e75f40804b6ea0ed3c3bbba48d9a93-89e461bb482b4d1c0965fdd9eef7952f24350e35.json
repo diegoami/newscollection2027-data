@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+    "lede": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: \u201cDo not ignore this.\u201d The statement followed a notice from the US National Security Agency (NSA)",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:23:58Z",
+    "title": "\u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  },
+  "b": {
+    "item_id": "89e461bb482b4d1c0965fdd9eef7952f24350e35",
+    "lede": "One of the company\u2019s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company\u2019s artificial intelligence models had cracked an advanced form of encryption , the process that protects sensitive online data and provides the foundation for a secure internet. The AI firm stated on Monday that it would delay",
+    "outlet": "theguardian",
+    "published": "2026-12-02T15:00:34Z",
+    "title": "Anthropic announced its AI had cracked encryption. Here\u2019s why not to panic",
+    "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai"
+  },
+  "score": 0.600168
+}

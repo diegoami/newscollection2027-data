@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "39b7781109cdb2a844ae657b13e668cc6844d717",
+    "lede": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST\u2019s post-quantum standards",
+    "outlet": "theregister",
+    "published": "2026-12-01T04:19:46Z",
+    "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
+    "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+  },
+  "b": {
+    "item_id": "e93bdeeff39170f3e80a9e88bfec506ff7fce4c6",
+    "lede": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption\u2014even if the cryptographic apocalypse isn\u2019t quite here yet.",
+    "outlet": "wired",
+    "published": "2026-12-03T12:00:00Z",
+    "title": "\u2018Do Not Ignore This\u2019: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+  },
+  "score": 0.579916
+}

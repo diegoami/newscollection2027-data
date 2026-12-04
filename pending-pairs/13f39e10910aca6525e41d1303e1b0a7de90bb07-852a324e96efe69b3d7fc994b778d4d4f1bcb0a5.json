@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "13f39e10910aca6525e41d1303e1b0a7de90bb07",
+    "lede": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T19:21:39Z",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  "b": {
+    "item_id": "852a324e96efe69b3d7fc994b778d4d4f1bcb0a5",
+    "lede": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-11-30T16:20:14Z",
+    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+  },
+  "score": 0.600001
+}

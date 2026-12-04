@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "57a9850fb89b46f6bb63a23029af2bbdab217a90",
+    "lede": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-02T19:28:48Z",
+    "title": "Foxconn confirms security breach after hackers demand $15 million",
+    "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+  },
+  "b": {
+    "item_id": "ad4268a66b6ac9d39e9bf5969f33be8c378cb995",
+    "lede": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
+    "outlet": "theregister",
+    "published": "2026-12-03T14:01:00Z",
+    "title": "Foxconn confirms cyberattack as extortion crew demands $15M",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
+  },
+  "score": 0.632511
+}

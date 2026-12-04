@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "118c25337b30a3e4b02774697d3dbe28bcee52c2",
+    "lede": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T15:00:25Z",
+    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+    "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software"
+  },
+  "b": {
+    "item_id": "42af3258e6f136e29db845ad76448e4a0dcacab8",
+    "lede": "October's preview update exposes VBS incompatibility, leaving affected systems stuck at boot or repeatedly restarting",
+    "outlet": "theregister",
+    "published": "2026-12-03T12:29:00Z",
+    "title": "Old disc-burning driver sends Windows 11 PCs into a spin",
+    "url": "https://www.theregister.com/os-platforms/2026/12/03/old-disc-burning-driver-sends-windows-11-pcs-into-a-spin/5314197"
+  },
+  "score": 0.654014
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1574aa8c14c3ec5cd00556d995e59c5a084b52e6",
+    "lede": "Preparing for quantum-safe encryption means securing today's systems.",
+    "outlet": "arstechnica",
+    "published": "2026-12-03T22:46:16Z",
+    "title": "The NSA's six steps to prepare for post-quantum cryptography",
+    "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
+  },
+  "b": {
+    "item_id": "60e1c15d254672036552357a98d883897f8740c5",
+    "lede": "AI-assisted cryptanalysis adds another reason to worry",
+    "outlet": "theregister",
+    "published": "2026-12-02T21:59:00Z",
+    "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+    "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+  },
+  "score": 0.635609
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0042b773395af905aef4fb6593102d877cd64ac3",
+    "lede": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T11:33:14Z",
+    "title": "UK announces ransomware payment ban for public sector orgs",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+  },
+  "b": {
+    "item_id": "115d1915b4cc7838d2b221825cff0f37dca43643",
+    "lede": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-03T00:52:38Z",
+    "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+    "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+  },
+  "score": 0.669722
+}

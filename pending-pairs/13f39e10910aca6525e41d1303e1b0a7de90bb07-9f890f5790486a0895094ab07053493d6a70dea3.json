@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "13f39e10910aca6525e41d1303e1b0a7de90bb07",
+    "lede": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T19:21:39Z",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  "b": {
+    "item_id": "9f890f5790486a0895094ab07053493d6a70dea3",
+    "lede": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T21:04:26Z",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  "score": 0.605308
+}

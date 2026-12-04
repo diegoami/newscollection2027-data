@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6fba7f1cd16cb936b7968113b73501fd79ddd131",
+    "lede": "Millions of people lost access to online services following the cyber attack.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-02T13:10:16Z",
+    "title": "Universal Credit back online six days after cyber attack hit DWP",
+    "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o"
+  },
+  "b": {
+    "item_id": "dc79e70ac187063df46b67147e991b0897140834",
+    "lede": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+    "outlet": "theregister",
+    "published": "2026-12-03T11:46:00Z",
+    "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+    "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"
+  },
+  "score": 0.589714
+}

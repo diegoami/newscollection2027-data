@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "67ba908493e00d3399004eab3f4f065073dc9950",
+    "lede": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-03T14:55:41Z",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.616123
+}

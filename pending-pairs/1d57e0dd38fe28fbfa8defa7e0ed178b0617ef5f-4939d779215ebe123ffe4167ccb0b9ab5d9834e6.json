@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d57e0dd38fe28fbfa8defa7e0ed178b0617ef5f",
+    "lede": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T09:08:34Z",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+  },
+  "b": {
+    "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
+    "lede": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-01T19:59:41Z",
+    "title": "UK probes suspected AI-powered cyberattack on pensions department",
+    "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+  },
+  "score": 0.603667
+}

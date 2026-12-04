@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a62b95fca48fd8ecbe08409649ed4ecc88bd81c4",
+    "lede": "Despite doomsday rumors, Anthropic\u2019s forthcoming research appears to affect the systems that could power post-quantum cryptography\u2014not the encryption that\u2019s widely used today.",
+    "outlet": "wired",
+    "published": "2026-11-30T18:02:03Z",
+    "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+    "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+  },
+  "b": {
+    "item_id": "e93bdeeff39170f3e80a9e88bfec506ff7fce4c6",
+    "lede": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption\u2014even if the cryptographic apocalypse isn\u2019t quite here yet.",
+    "outlet": "wired",
+    "published": "2026-12-03T12:00:00Z",
+    "title": "\u2018Do Not Ignore This\u2019: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+  },
+  "score": 0.663509
+}

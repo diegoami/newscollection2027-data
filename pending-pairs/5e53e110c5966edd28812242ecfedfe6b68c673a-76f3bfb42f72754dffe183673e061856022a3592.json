@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5e53e110c5966edd28812242ecfedfe6b68c673a",
+    "lede": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-01T21:07:43Z",
+    "title": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+  },
+  "b": {
+    "item_id": "76f3bfb42f72754dffe183673e061856022a3592",
+    "lede": "Cries of encryption-devouring AI wolves that turned out to be sheep \u2014 a retrospective on the Anthropic paper that was rumored to break RSA",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T13:00:00Z",
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
+  },
+  "score": 0.595222
+}

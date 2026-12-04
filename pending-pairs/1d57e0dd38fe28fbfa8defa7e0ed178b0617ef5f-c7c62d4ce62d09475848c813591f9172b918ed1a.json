@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d57e0dd38fe28fbfa8defa7e0ed178b0617ef5f",
+    "lede": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T09:08:34Z",
+    "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.615901
+}

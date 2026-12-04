@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9f890f5790486a0895094ab07053493d6a70dea3",
+    "lede": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T21:04:26Z",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  "b": {
+    "item_id": "a496ac4bfbd02c26970c7579e42dea5fe17e626e",
+    "lede": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-02T19:30:57Z",
+    "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+  },
+  "score": 0.577931
+}

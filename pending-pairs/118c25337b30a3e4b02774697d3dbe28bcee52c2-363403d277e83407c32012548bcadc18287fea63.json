@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "118c25337b30a3e4b02774697d3dbe28bcee52c2",
+    "lede": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T15:00:25Z",
+    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+    "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software"
+  },
+  "b": {
+    "item_id": "363403d277e83407c32012548bcadc18287fea63",
+    "lede": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T07:25:58Z",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+  },
+  "score": 0.718538
+}

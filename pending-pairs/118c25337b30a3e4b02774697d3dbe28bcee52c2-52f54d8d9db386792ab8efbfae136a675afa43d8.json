@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "118c25337b30a3e4b02774697d3dbe28bcee52c2",
+    "lede": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions.",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T15:00:25Z",
+    "title": "Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft",
+    "url": "https://www.tomshardware.com/software/windows/windows-11-lockouts-being-caused-by-legacy-optical-disc-driver-says-microsoft-recent-updates-clash-with-a-driver-used-by-old-adobe-roxio-corel-and-sonic-software"
+  },
+  "b": {
+    "item_id": "52f54d8d9db386792ab8efbfae136a675afa43d8",
+    "lede": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T10:20:08Z",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+  },
+  "score": 0.649605
+}

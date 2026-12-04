@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+    "lede": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have urged organisations to implement advanced encryption across their systems as soon as possible, with one leading industry figure warning: \u201cDo not ignore this.\u201d The statement followed a notice from the US National Security Agency (NSA)",
+    "outlet": "theguardian",
+    "published": "2026-12-03T16:23:58Z",
+    "title": "\u2018No longer a drill\u2019: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  },
+  "b": {
+    "item_id": "aee7a0c119df9bdc1356abb844aa209066a91e67",
+    "lede": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-11-30T23:06:28Z",
+    "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+  },
+  "score": 0.622418
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "363403d277e83407c32012548bcadc18287fea63",
+    "lede": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T07:25:58Z",
+    "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/"
+  },
+  "b": {
+    "item_id": "52f54d8d9db386792ab8efbfae136a675afa43d8",
+    "lede": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T10:20:08Z",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+  },
+  "score": 0.709335
+}

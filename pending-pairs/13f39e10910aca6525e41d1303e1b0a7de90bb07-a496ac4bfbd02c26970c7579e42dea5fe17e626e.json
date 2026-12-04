@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "13f39e10910aca6525e41d1303e1b0a7de90bb07",
+    "lede": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T19:21:39Z",
+    "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+  },
+  "b": {
+    "item_id": "a496ac4bfbd02c26970c7579e42dea5fe17e626e",
+    "lede": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-02T19:30:57Z",
+    "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/"
+  },
+  "score": 0.611687
+}

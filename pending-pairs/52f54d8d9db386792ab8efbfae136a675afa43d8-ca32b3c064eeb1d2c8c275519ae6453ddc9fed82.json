@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "52f54d8d9db386792ab8efbfae136a675afa43d8",
+    "lede": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T10:20:08Z",
+    "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/"
+  },
+  "b": {
+    "item_id": "ca32b3c064eeb1d2c8c275519ae6453ddc9fed82",
+    "lede": "Protection intact despite startup errors, while enterprise customers must contact Microsoft for a file corruption workaround",
+    "outlet": "theregister",
+    "published": "2026-12-02T11:08:00Z",
+    "title": "Windows updates trigger false firewall alarms and garble Autodesk downloads",
+    "url": "https://www.theregister.com/os-platforms/2026/12/02/windows-updates-trigger-false-firewall-alarms-and-garble-autodesk-downloads/5313924"
+  },
+  "score": 0.606769
+}
