@@ -1,0 +1,40 @@
+{
+  "agent_seconds": 19.603,
+  "counts": {
+    "analyses_total": 871,
+    "analyses_written": 0,
+    "clusters": 892,
+    "judgments": 12823,
+    "pending": 0,
+    "rejected": 103,
+    "unjudged_pairs": 0
+  },
+  "date": "2026-12-04",
+  "duration_seconds": 22.522,
+  "finished_at": "2026-12-04T02:06:46Z",
+  "note": "",
+  "started_at": "2026-12-04T02:06:23Z",
+  "status": "empty",
+  "steps": [
+    {
+      "name": "sync pull",
+      "ok": true,
+      "seconds": 0.344
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 1.925
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 0.574
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.076
+    }
+  ]
+}
