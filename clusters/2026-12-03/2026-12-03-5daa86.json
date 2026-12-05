@@ -1,0 +1,24 @@
+{
+  "anchor": "c41e1c3165cba50606c54eb8013e3126209ff5cb",
+  "id": "2026-12-03-5daa86",
+  "items": [
+    {
+      "item_id": "c41e1c3165cba50606c54eb8013e3126209ff5cb",
+      "lede": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots\u2019 \u201cemotional mode\u201d when acting as a companion. The government has poured large resources into the country\u2019s robotics sector, which",
+      "outlet": "theguardian",
+      "published": "2026-12-03T15:37:09Z",
+      "title": "China proposes \u2018emotions kill switch\u2019 for robot companions",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions"
+    },
+    {
+      "item_id": "f8eb2b55ebd4bfdba84a57dfce23c9204332cdba",
+      "lede": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+      "outlet": "bbc-technology",
+      "published": "2026-12-03T18:53:03Z",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,24 @@
+{
+  "anchor": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+  "id": "2026-12-04-01c809",
+  "items": [
+    {
+      "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+      "lede": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-04T13:05:24Z",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+    },
+    {
+      "item_id": "466eabbfb019094d445216535a61165e03628a4a",
+      "lede": "If you use OpenEMR, update to the latest fixed version ASAP",
+      "outlet": "theregister",
+      "published": "2026-12-04T21:50:23Z",
+      "title": "Attackers batter open source medical record system a day after bugs disclosed",
+      "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

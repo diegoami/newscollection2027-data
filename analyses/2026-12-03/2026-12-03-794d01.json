@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-03-794d01",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "UK to ban public sector ransomware payments, require attack reporting",
+  "summary": "The UK announced public sector organizations and critical national infrastructure operators will be banned from paying ransomware ransoms, with fines for those that pay. The rules will also require mandatory ransomware attack reporting for medium-sized and large businesses.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The UK will ban public sector bodies and critical national infrastructure operators from paying ransomware ransoms, with fines for violators.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "115d1915b4cc7838d2b221825cff0f37dca43643",
+          "quote": "Hospitals, schools and power plants to be banned from paying hacker ransoms"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "0042b773395af905aef4fb6593102d877cd64ac3",
+          "quote": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The rules will also require mandatory ransomware attack reporting for medium-sized and large businesses.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "9472d10c195f1fb62c2b2abc8ddfa33c58d59795",
+          "quote": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

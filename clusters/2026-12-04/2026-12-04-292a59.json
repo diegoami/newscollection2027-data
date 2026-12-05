@@ -1,0 +1,40 @@
+{
+  "anchor": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+  "id": "2026-12-04-292a59",
+  "items": [
+    {
+      "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+      "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-04T01:08:48Z",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "item_id": "6a6b96ec6255c1d138c565ac8e2dcfa1ee12d71c",
+      "lede": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+      "outlet": "engadget",
+      "published": "2026-12-04T09:20:18Z",
+      "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+      "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+    },
+    {
+      "item_id": "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
+      "lede": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-04T13:57:34Z",
+      "title": "DoorDash systems were hacked using \u2018automated AI tools\u2019",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+    },
+    {
+      "item_id": "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832",
+      "lede": "Delivery giant turns the same technology against intruders, but won't say how many people were affected",
+      "outlet": "theregister",
+      "published": "2026-12-04T14:46:00Z",
+      "title": "AI-wielding crooks help themselves to DoorDash user data",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

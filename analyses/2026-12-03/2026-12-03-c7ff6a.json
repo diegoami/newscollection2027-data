@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-c7ff6a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "EU accuses Meta of failing to stop scam ads, threatens big fine",
+  "summary": "The European Commission accused Meta of failing to crack down on scam ads that exposed Facebook and Instagram users to severe financial losses, warning the company could face a fine of up to 6% of its worldwide annual turnover.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The European Commission accused Meta of failing to protect Facebook and Instagram users from scam ads, warning of a fine of up to 6% of its global annual turnover.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "98eaccad4c38008f78784db11abafb252a265f02",
+          "quote": "EU accuses Meta of failing to protect users of its sites from scam ads"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "f1026d54089f90edae5d7cfb9417234ad2bb8d61",
+          "quote": "could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,80 @@
+{
+  "analysis": {
+    "agreement": "partial",
+    "backend": "claude_code",
+    "claims": [
+      {
+        "id": "c1",
+        "sources": [
+          {
+            "item_id": "66f7c9842036f386b18e7c8041e2f0bf6c476c3f",
+            "outlet": "theverge",
+            "quote": "Twitch\u2019s CEO is stepping down"
+          },
+          {
+            "item_id": "99a19755c330797b05fa8fc3060005be35db28f3",
+            "outlet": "techcrunch",
+            "quote": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm"
+          }
+        ],
+        "statement": "Twitch CEO Dan Clancy announced he is stepping down."
+      },
+      {
+        "id": "c2",
+        "sources": [
+          {
+            "item_id": "66f7c9842036f386b18e7c8041e2f0bf6c476c3f",
+            "outlet": "theverge",
+            "quote": "The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over"
+          }
+        ],
+        "statement": "Clancy will remain CEO until a successor is found; none has been named."
+      },
+      {
+        "id": "c3",
+        "sources": [
+          {
+            "item_id": "99a19755c330797b05fa8fc3060005be35db28f3",
+            "outlet": "techcrunch",
+            "quote": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+          }
+        ],
+        "statement": "Clancy joined Twitch in 2019 and became CEO in 2023, succeeding co-founder Emmett Shear."
+      }
+    ],
+    "cluster_id": "2026-12-02-83e2f7",
+    "cluster_version": 1,
+    "discrepancies": [
+      {
+        "claim_ids": [
+          "c1",
+          "c3"
+        ],
+        "explanation": "Outlets differ on Clancy's tenure as CEO: one says four years in the role, the other says he became CEO in 2023, about three years earlier.",
+        "kind": "number",
+        "quotes": [
+          {
+            "item_id": "66f7c9842036f386b18e7c8041e2f0bf6c476c3f",
+            "outlet": "theverge",
+            "quote": "Twitch CEO Dan Clancy is stepping down after four years in the role"
+          },
+          {
+            "item_id": "99a19755c330797b05fa8fc3060005be35db28f3",
+            "outlet": "techcrunch",
+            "quote": "Clancy joined the platform in 2019 and became CEO in 2023"
+          }
+        ],
+        "severity": "medium"
+      }
+    ],
+    "generated_at": "2026-12-03T02:20:18Z",
+    "headline": "Twitch CEO Dan Clancy announces he is stepping down",
+    "model": "claude-sonnet-5",
+    "summary": "Twitch CEO Dan Clancy announced he is stepping down and will remain in the role until a successor is found, with no successor yet named. TechCrunch reports Clancy joined the platform in 2019 and became CEO in 2023, succeeding co-founder Emmett Shear, while The Verge describes his departure as coming after four years in the role."
+  },
+  "cluster_id": "2026-12-02-83e2f7",
+  "problems": [
+    "cluster: analysis is for version 1, cluster is at version 2"
+  ],
+  "rejected_at": "2026-12-05T02:22:32Z"
+}

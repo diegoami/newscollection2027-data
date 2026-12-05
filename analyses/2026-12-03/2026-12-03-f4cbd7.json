@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-f4cbd7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Reviewers praise Motorola Signature 27's flagship hardware",
+  "summary": "Reviewers praised the Motorola Signature 27 for packing next-generation hardware ahead of rivals, calling it a top-spec candybar flagship. Wired described it as impressive but expensive.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Reviewers praised the Motorola Signature 27's flagship hardware, with Wired noting it is impressive but expensive.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "adbcfc88591e2d0b9e3eda350272ad22bb2e8b73",
+          "quote": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year."
+        },
+        {
+          "outlet": "wired",
+          "item_id": "e9d35d6e6ad34521f7ef7ffd36770cf1fd5269f7",
+          "quote": "Motorola’s first top-spec candybar flagship in years is impressive but expensive."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

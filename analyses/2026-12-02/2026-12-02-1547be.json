@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-02-1547be",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Lego to sell its SMART Brick as a standalone $30 product",
+  "summary": "Lego will start selling its SMART Brick, previously available only bundled inside dedicated sets, as a standalone product for $30. A $40 All-in-One Activator set, not tied to Lego's existing Star Wars and Pokemon collaborations, is also planned.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Lego will sell its SMART Brick, previously available only bundled in sets, as a standalone $30 product.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "584c2488c7a6ba9c3681d437626d80cc196041e1",
+          "quote": "Lego is finally letting people buy extra Smart Bricks for $30 each"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "88da6c319d2b1973c57ab0096f7c8bddc22af438",
+          "quote": "Lego is finally selling the SMART Brick alone for $30"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

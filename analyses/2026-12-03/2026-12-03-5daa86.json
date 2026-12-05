@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-5daa86",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "China proposes ethics rules and 'kill switch' for companion robots",
+  "summary": "China proposed new ethical standards for humanoid robots, including a kill switch for robots' 'emotional mode,' aimed at stopping users from becoming emotionally dependent on or falling in love with companion robots amid heavy government investment in the robotics sector.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "China proposed new ethical rules for humanoid robots, including a kill switch for an 'emotional mode,' aimed at preventing users from becoming emotionally dependent on or falling in love with companion robots.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "c41e1c3165cba50606c54eb8013e3126209ff5cb",
+          "quote": "China proposes ‘emotions kill switch’ for robot companions"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "f8eb2b55ebd4bfdba84a57dfce23c9204332cdba",
+          "quote": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\"."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

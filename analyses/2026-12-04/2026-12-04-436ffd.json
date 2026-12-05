@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-04-436ffd",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Ex-NASA contractor admits stealing $40,000 rover wheel for Facebook sale",
+  "summary": "A former NASA contractor, Christopher Garcia, pleaded guilty to stealing a NASA lunar rover wheel worth over $40,000 and trying to sell it on Facebook. He had listed the wheel for about $2,000, and the plea could carry up to ten years in prison.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Former NASA contractor Christopher Garcia pleaded guilty to stealing a NASA lunar rover wheel worth over $40,000 and trying to sell it on Facebook.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "47b82b52be2ed8cdc46101c82c927bb760295d1a",
+          "quote": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "f9db1fd17a205954ea095d0e532c48a2e015afca",
+          "quote": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "He had listed the wheel for about $2,000 on Facebook, and could face up to ten years in prison.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "f9db1fd17a205954ea095d0e532c48a2e015afca",
+          "quote": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

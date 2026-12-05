@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-02-f212c9",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Foxconn confirms breach as WhiteArmor demands $15 million ransom",
+  "summary": "Foxconn confirmed a security breach after extortion group WhiteArmor claimed to have stolen 55 GB of sensitive data from the company and demanded a $15 million ransom. The Apple supplier says it is business as usual despite the attack.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Foxconn confirmed a breach after extortion group WhiteArmor claimed to have stolen 55 GB of data and demanded a $15 million ransom.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "57a9850fb89b46f6bb63a23029af2bbdab217a90",
+          "quote": "Foxconn confirms security breach after hackers demand $15 million"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "ad4268a66b6ac9d39e9bf5969f33be8c378cb995",
+          "quote": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

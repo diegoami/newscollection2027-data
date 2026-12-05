@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-04-292a59",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "DoorDash discloses AI-powered data breach, withholds victim count",
+  "summary": "DoorDash disclosed a data breach after attackers used automated AI tools to access its systems and steal customer address and contact information. The company said it turned similar AI technology against the intruders, but has not disclosed how many users were affected.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "DoorDash disclosed a data breach after attackers used automated AI tools to access its systems and steal customer data, including address and contact information.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+          "quote": "DoorDash discloses data breach caused by AI-powered cyberattack"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
+          "quote": "DoorDash systems were hacked using ‘automated AI tools’"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "DoorDash said it used AI technology of its own against the intruders, but has not disclosed how many users were affected.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832",
+          "quote": "Delivery giant turns the same technology against intruders, but won't say how many people were affected"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

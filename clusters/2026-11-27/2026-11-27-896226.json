@@ -91,6 +91,22 @@
       "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video"
     },
     {
+      "item_id": "8806bdd02e78229d4494f122b89bd23eef532a0c",
+      "lede": "Government orders three security reviews but offers no timeline for restoring online services",
+      "outlet": "theregister",
+      "published": "2026-12-01T11:00:00Z",
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+    },
+    {
+      "item_id": "cc940c5ad744e291d3ea6265eb3d717f406d54cd",
+      "lede": "Security institute warns automated research could outpace oversight following attack on welfare systems",
+      "outlet": "theregister",
+      "published": "2026-12-01T13:14:00Z",
+      "title": "UK prime minister urges global safeguards against losing control of AI",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631"
+    },
+    {
       "item_id": "4939d779215ebe123ffe4167ccb0b9ab5d9834e6",
       "lede": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
       "outlet": "bleepingcomputer",
@@ -113,8 +129,24 @@
       "published": "2026-12-02T13:10:16Z",
       "title": "Universal Credit back online six days after cyber attack hit DWP",
       "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o"
+    },
+    {
+      "item_id": "dc79e70ac187063df46b67147e991b0897140834",
+      "lede": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+      "outlet": "theregister",
+      "published": "2026-12-03T11:46:00Z",
+      "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+      "url": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203"
+    },
+    {
+      "item_id": "e95f45a35f235595638940b6c6ba6d959d50a610",
+      "lede": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed",
+      "outlet": "theguardian",
+      "published": "2026-12-03T15:39:50Z",
+      "title": "Is the UK government prepared for an AI attack? \u2013 podcast",
+      "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast"
     }
   ],
   "status": "analyzed",
-  "version": 4
+  "version": 5
 }

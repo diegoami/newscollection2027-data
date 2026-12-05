@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-02-8542eb",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Windows updates break Autodesk sync and trigger firewall alarms",
+  "summary": "Recent Windows 11 security updates are causing problems for Autodesk users, including cloud sync errors and false firewall alarms that garble downloads. Microsoft says protections remain intact despite the startup errors, and enterprise customers must contact it for a file-corruption workaround.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Recent Windows 11 updates are breaking Autodesk functionality, including cloud sync errors and false firewall alarms, with Microsoft pointing enterprise customers to a workaround.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "ca32b3c064eeb1d2c8c275519ae6453ddc9fed82",
+          "quote": "Windows updates trigger false firewall alarms and garble Autodesk downloads"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "52f54d8d9db386792ab8efbfae136a675afa43d8",
+          "quote": "Microsoft: November Windows updates break Autodesk cloud sync"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

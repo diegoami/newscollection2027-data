@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-7aa253",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "YouTube TV raises base plan price by $7 to $90 a month",
+  "summary": "YouTube TV's base plan price is rising by $7 to $90 per month. The Google-owned service last raised the monthly price about two years earlier, when it went from $72.99 to $82.99.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "YouTube TV raised its base plan price by $7 to $90 per month, its first increase since the price went from $72.99 to $82.99 about two years earlier.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "630959954c9c07896b6d6404a1270946a86d131f",
+          "quote": "YouTube TV's base plan now costs $90 per month after the latest price hike"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "bba24feddeba7d8c8abbd08aec035db254750f2d",
+          "quote": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

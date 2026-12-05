@@ -1,0 +1,77 @@
+{
+  "cluster_id": "2026-12-02-bf7ac2",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Tech giants and NSA urge shift to post-quantum encryption over AI threat",
+  "summary": "US intelligence agencies and major tech companies, including Anthropic, OpenAI and Microsoft, urged organizations to adopt stronger, post-quantum encryption, warning that AI advances are weakening current protections and that 'do not ignore this.' Bitcoin fell sharply amid the warnings, hitting a two-year low. Some commentary said the NSA's warning itself was vague.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "US intelligence agencies and major tech companies urged organizations to adopt stronger, post-quantum encryption, warning that AI advances are weakening current protections.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "67ba908493e00d3399004eab3f4f065073dc9950",
+          "quote": "Tech companies issue urgent call for advanced security over AI threat"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "60e1c15d254672036552357a98d883897f8740c5",
+          "quote": "NSA pushes post-quantum cryptography, but quantum computers not the cause"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "A coalition including Anthropic, OpenAI and Microsoft said the shift is urgent, with one industry figure warning 'Do not ignore this.'",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "e93bdeeff39170f3e80a9e88bfec506ff7fce4c6",
+          "quote": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet."
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "150f6f9db0e75f40804b6ea0ed3c3bbba48d9a93",
+          "quote": "Do not ignore this."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Bitcoin fell sharply amid the warnings, hitting its lowest level in two years.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "cd71ad316d709f3cea8310c51717c9a382017556",
+          "quote": "Bitcoin slumped nearly 14% on Thursday, dragging the global crypto market’s value below $2tn"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "038094963f6a14dd18a99e181e5fe823ce88460b",
+          "quote": "Bitcoin hits two-year low over AI encryption fears"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Some commentary said the alarm stemmed from AI-assisted cryptanalysis risk rather than an imminent quantum-computing breakthrough, and that the NSA's warning itself was vague.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "60e1c15d254672036552357a98d883897f8740c5",
+          "quote": "AI-assisted cryptanalysis adds another reason to worry"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "8a75a1e1860bbc93b60df20c93a063ffc17cfced",
+          "quote": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

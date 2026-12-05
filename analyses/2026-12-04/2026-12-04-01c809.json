@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-04-01c809",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Attackers exploit OpenEMR bugs within a day of disclosure",
+  "summary": "Attackers began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system to steal credentials within about 24 hours of their public disclosure, prompting urgent calls for users to update to the fixed version.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Attackers began exploiting multiple vulnerabilities in the open-source OpenEMR health-records system within about a day of their public disclosure, stealing credentials.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+          "quote": "OpenEMR healthcare software bugs exploited for credential theft"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "466eabbfb019094d445216535a61165e03628a4a",
+          "quote": "Attackers batter open source medical record system a day after bugs disclosed"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

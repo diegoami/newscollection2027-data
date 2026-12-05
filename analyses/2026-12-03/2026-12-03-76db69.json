@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-76db69",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Microsoft: Windows 11 updates clash with old disc-burning driver",
+  "summary": "Microsoft confirmed that Windows 11 updates released since October 2026 cause boot issues on systems with an outdated CD/DVD burning driver from Sonic Solutions, leaving affected PCs stuck at boot or repeatedly restarting.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft confirmed Windows 11 updates since October are causing boot issues on systems with an outdated optical-disc burning driver.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "363403d277e83407c32012548bcadc18287fea63",
+          "quote": "Microsoft: Recent Windows updates cause boot issues on some PCs"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "118c25337b30a3e4b02774697d3dbe28bcee52c2",
+          "quote": "Microsoft has updated its Release Health pages to inform users that updates delivered to Windows 11 since October can clash with older software that uses a CD/DVD burning driver from Sonic Solutions."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

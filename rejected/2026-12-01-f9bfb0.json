@@ -1,0 +1,57 @@
+{
+  "analysis": {
+    "agreement": "partial",
+    "backend": "claude_code",
+    "claims": [
+      {
+        "id": "c1",
+        "sources": [
+          {
+            "item_id": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+            "outlet": "arstechnica",
+            "quote": "Earth just spent a full week above 2\u00b0 C of warming for the first time"
+          },
+          {
+            "item_id": "18bec4f5e676cdc086b073fbb512edde12826315",
+            "outlet": "engadget",
+            "quote": "was 2 degrees Celsius above the preindustrial era this past month"
+          }
+        ],
+        "statement": "Global temperatures have crossed roughly 2\u00b0C above preindustrial levels, a new warming milestone."
+      }
+    ],
+    "cluster_id": "2026-12-01-f9bfb0",
+    "cluster_version": 1,
+    "discrepancies": [
+      {
+        "claim_ids": [
+          "c1"
+        ],
+        "explanation": "Outlets differ on the timeframe of the 2\u00b0C milestone: one says a full week exceeded it, the other says the past month's average reached it.",
+        "kind": "number",
+        "quotes": [
+          {
+            "item_id": "1c5f0979b056e8e3a968f1672f4966aea833e48e",
+            "outlet": "arstechnica",
+            "quote": "a full week above 2\u00b0 C of warming"
+          },
+          {
+            "item_id": "18bec4f5e676cdc086b073fbb512edde12826315",
+            "outlet": "engadget",
+            "quote": "was 2 degrees Celsius above the preindustrial era this past month"
+          }
+        ],
+        "severity": "medium"
+      }
+    ],
+    "generated_at": "2026-12-03T02:20:18Z",
+    "headline": "Earth crosses roughly 2\u00b0C of warming, a new climate milestone",
+    "model": "claude-sonnet-5",
+    "summary": "Global average temperatures have crossed about 2 degrees Celsius above preindustrial levels, a widely watched climate threshold. One outlet reported a full week spent above that mark for the first time, while another described the past month's average temperature reaching the same 2\u00b0C milestone."
+  },
+  "cluster_id": "2026-12-01-f9bfb0",
+  "problems": [
+    "cluster: analysis is for version 1, cluster is at version 2"
+  ],
+  "rejected_at": "2026-12-05T02:22:32Z"
+}

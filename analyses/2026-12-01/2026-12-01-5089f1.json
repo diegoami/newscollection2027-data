@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-01-5089f1",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Congress passes energy permitting bill fast-tracking AI data centers",
+  "summary": "Congress passed the Bipartisan American Affordability and Jobs Act, which overhauls US energy permitting rules and fast-tracks power projects, including those for AI data centers, while aiming to curb rising utility bills. The act has since been enacted, changing the permitting landscape for data centers and startups.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Congress passed the Bipartisan American Affordability and Jobs Act (BAAJA), which overhauls energy permitting and fast-tracks power projects including AI data centers, and it has since been enacted.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "15fccb5b156552822bb3034012bebc50bc8078b0",
+          "quote": "Congress passed a giant infrastructure bill"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "9a6133f4ec3ed2ff4222d20f8285b27a1bda2373",
+          "quote": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

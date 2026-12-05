@@ -1,11 +1,11 @@
 {
   "cluster_id": "2026-12-02-83e2f7",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-03T02:20:18Z",
-  "headline": "Twitch CEO Dan Clancy announces he is stepping down",
-  "summary": "Twitch CEO Dan Clancy announced he is stepping down and will remain in the role until a successor is found, with no successor yet named. TechCrunch reports Clancy joined the platform in 2019 and became CEO in 2023, succeeding co-founder Emmett Shear, while The Verge describes his departure as coming after four years in the role.",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Twitch CEO Dan Clancy steps down, Stephen Gillett named successor",
+  "summary": "Twitch CEO Dan Clancy announced he is stepping down; outlets differ on whether that followed four years or about three years as CEO. Twitch named Stephen Gillett, currently CEO of health tech company Verily, as his successor. Clancy had joined Twitch in 2019 and became CEO in 2023, succeeding co-founder Emmett Shear.",
   "claims": [
     {
       "id": "c1",
@@ -25,23 +25,23 @@
     },
     {
       "id": "c2",
-      "statement": "Clancy will remain CEO until a successor is found; none has been named.",
-      "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "66f7c9842036f386b18e7c8041e2f0bf6c476c3f",
-          "quote": "The post doesn't name a successor, but Clancy says he'll remain CEO until a new one takes over"
-        }
-      ]
-    },
-    {
-      "id": "c3",
       "statement": "Clancy joined Twitch in 2019 and became CEO in 2023, succeeding co-founder Emmett Shear.",
       "sources": [
         {
           "outlet": "techcrunch",
           "item_id": "99a19755c330797b05fa8fc3060005be35db28f3",
           "quote": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Twitch named Stephen Gillett, currently CEO of health tech company Verily, as its new CEO.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "f6b4e4be5f8bb023d96baa287c5a575eb3352710",
+          "quote": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily"
         }
       ]
     }
@@ -52,9 +52,9 @@
       "severity": "medium",
       "claim_ids": [
         "c1",
-        "c3"
+        "c2"
       ],
-      "explanation": "Outlets differ on Clancy's tenure as CEO: one says four years in the role, the other says he became CEO in 2023, about three years earlier.",
+      "explanation": "Outlets differ on Clancy's tenure as CEO: The Verge says he is stepping down after four years in the role, while TechCrunch says he became CEO in 2023, about three years earlier.",
       "quotes": [
         {
           "outlet": "theverge",

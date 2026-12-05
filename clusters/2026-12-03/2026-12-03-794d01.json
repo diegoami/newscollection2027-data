@@ -1,0 +1,32 @@
+{
+  "anchor": "115d1915b4cc7838d2b221825cff0f37dca43643",
+  "id": "2026-12-03-794d01",
+  "items": [
+    {
+      "item_id": "115d1915b4cc7838d2b221825cff0f37dca43643",
+      "lede": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-03T00:52:38Z",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo"
+    },
+    {
+      "item_id": "0042b773395af905aef4fb6593102d877cd64ac3",
+      "lede": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-03T11:33:14Z",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    },
+    {
+      "item_id": "9472d10c195f1fb62c2b2abc8ddfa33c58d59795",
+      "lede": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
+      "outlet": "theregister",
+      "published": "2026-12-03T14:44:00Z",
+      "title": "UK tells public services to stop paying the ransomware racket",
+      "url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-03-df3cc3",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "UN human rights complaint targets OpenAI's data center emissions",
+  "summary": "A complaint filed with the United Nations Human Rights Council alleges OpenAI is failing to prevent human-rights harms caused by its energy-hungry AI data centers' climate impact, estimating OpenAI could be responsible for a medium-size country's level of emissions by 2030.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A complaint filed with the UN Human Rights Council alleges OpenAI is failing to prevent human-rights harms from its data centers' climate impact, estimating emissions could rival a medium-size country's by 2030.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "a5fd687388c613d089513dd140c3824d1ade6df2",
+          "quote": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "868471174bd55a9dded38d812b95c4d7b876c94e",
+          "quote": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

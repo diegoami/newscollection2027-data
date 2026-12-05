@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-03-a0b8de",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-05T02:26:09Z",
+  "headline": "Trump's stance on Nvidia's Jensen Huang shifts within a day",
+  "summary": "President Trump said he supported a 'strong, tough, and concise' congressional investigation into Nvidia CEO Jensen Huang. A day after Huang's Senate testimony, Trump said he came away thinking there had been 'nothing criminal' in his conduct.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Trump said he supported a 'strong, tough, and concise' congressional investigation into Nvidia CEO Jensen Huang.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "58f63f616bb04ee252de4e668bb862a0afa5dd0b",
+          "quote": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "A day after Huang's Senate testimony, Trump said he came away thinking there was 'nothing criminal' in Huang's conduct.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "4e02ed2490cfa889c35ed9c4dedbbffaf18338b5",
+          "quote": "nothing criminal, certainly"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
