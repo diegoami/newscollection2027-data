@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac",
+    "lede": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "outlet": "techcrunch",
+    "published": "2026-12-05T20:22:40Z",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  "b": {
+    "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+    "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+    "outlet": "theguardian",
+    "published": "2026-12-05T19:15:21Z",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+  },
+  "score": 0.583719
+}

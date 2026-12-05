@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "76f3bfb42f72754dffe183673e061856022a3592",
+    "lede": "Cries of encryption-devouring AI wolves that turned out to be sheep \u2014 a retrospective on the Anthropic paper that was rumored to break RSA",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T13:00:00Z",
+    "title": "Anthropic paper leaves RSA encryption intact as global cybersecurity panic intensifies",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies-november-30-study-addresses-theoretical-attacks-on-post-quantum-algorithms"
+  },
+  "b": {
+    "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+    "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T19:29:11Z",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  "score": 0.577438
+}

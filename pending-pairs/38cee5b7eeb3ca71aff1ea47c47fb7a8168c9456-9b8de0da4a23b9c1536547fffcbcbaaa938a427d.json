@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456",
+    "lede": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+    "outlet": "engadget",
+    "published": "2026-12-05T19:44:38Z",
+    "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+  },
+  "b": {
+    "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+    "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T19:29:11Z",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  "score": 0.742584
+}

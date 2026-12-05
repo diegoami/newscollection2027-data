@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac",
+    "lede": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "outlet": "techcrunch",
+    "published": "2026-12-05T20:22:40Z",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+  },
+  "b": {
+    "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1",
+    "lede": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-05T20:56:26Z",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+  },
+  "score": 0.643906
+}

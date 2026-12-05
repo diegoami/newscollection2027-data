@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8483b137831ad3cfdb23fdab79414a66ab4e2cf8",
+    "lede": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T20:33:30Z",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  "b": {
+    "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+    "lede": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T13:05:24Z",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  "score": 0.610768
+}

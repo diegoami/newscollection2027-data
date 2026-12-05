@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+    "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T19:29:11Z",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  "b": {
+    "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1",
+    "lede": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-05T20:56:26Z",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+  },
+  "score": 0.624763
+}
