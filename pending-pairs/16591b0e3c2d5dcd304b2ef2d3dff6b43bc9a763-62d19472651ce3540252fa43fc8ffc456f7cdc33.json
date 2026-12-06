@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "16591b0e3c2d5dcd304b2ef2d3dff6b43bc9a763",
+    "lede": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+    "outlet": "tomshardware",
+    "published": "2026-12-06T12:00:00Z",
+    "title": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations"
+  },
+  "b": {
+    "item_id": "62d19472651ce3540252fa43fc8ffc456f7cdc33",
+    "lede": "New open-source Linux Nvidia driver unlocks hidden performance and features, including a 26% VRAM bandwidth boost on Tesla V100 cards, inter-card comms, and full telemetry",
+    "outlet": "tomshardware",
+    "published": "2026-12-03T10:30:00Z",
+    "title": "New open-source Linux Nvidia GPU driver unlocks hidden performance and features",
+    "url": "https://www.tomshardware.com/pc-components/gpus/new-open-source-linux-nvidia-gpu-driver-unlocks-hidden-performance-and-features-26-percent-vram-bandwidth-boost-on-tesla-v100-cards-unlocks-sr-iov-vgpu-and-peer-to-peer-pcie-driver-written-in-rust"
+  },
+  "score": 0.784378
+}
