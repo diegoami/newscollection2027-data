@@ -1,40 +1,48 @@
 {
   "cluster_id": "2026-12-02-c5d2a2",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-05T02:26:09Z",
-  "headline": "GameStop's $100 million memorabilia auction reportedly halted by eBay",
-  "summary": "GameStop is auctioning off the 'Game Informer Vault,' a roughly 14,000-item collection of gaming memorabilia and history built by former magazine staff, which reached $100 million in bids. The auction was reportedly halted by eBay at that mark.",
+  "generated_at": "2026-12-06T02:35:43Z",
+  "headline": "GameStop's $100 million Game Informer Vault auction is halted by eBay",
+  "summary": "GameStop auctioned the Game Informer Vault, an archive of more than 14,000 gaming-history items, and bidding reached $100 million before eBay halted the sale.",
   "claims": [
     {
       "id": "c1",
-      "statement": "GameStop is auctioning the 'Game Informer Vault,' a roughly 14,000-item collection of gaming memorabilia and history, which reached $100 million in bids.",
+      "statement": "GameStop is auctioning the Game Informer Vault, an archive of more than 14,000 gaming-history items.",
       "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "419c19391e41afa9492d871289451d709d13e033",
-          "quote": "GameStop is auctioning off the ‘Game Informer Vault’"
-        },
-        {
-          "outlet": "tomshardware",
-          "item_id": "14660b64e76d74ccd37493570fecd18ab286fab6",
-          "quote": "GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million"
-        }
+        {"outlet": "theverge", "item_id": "419c19391e41afa9492d871289451d709d13e033", "quote": "GameStop is auctioning off the ‘Game Informer Vault’"},
+        {"outlet": "tomshardware", "item_id": "14660b64e76d74ccd37493570fecd18ab286fab6", "quote": "an archive of 14,000 items from video gaming history and culture"}
       ]
     },
     {
       "id": "c2",
-      "statement": "The auction was reportedly halted by eBay at the $100 million mark.",
+      "statement": "Bidding on the auction reached $100 million.",
       "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "83def2ce5b8864e2eed06b61763fdae548bceec3",
-          "quote": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark."
-        }
+        {"outlet": "tomshardware", "item_id": "14660b64e76d74ccd37493570fecd18ab286fab6", "quote": "reaches $100 million"},
+        {"outlet": "engadget", "item_id": "e6d09f15a530f63a414b3f808e028445776e15a2", "quote": "$100 million auction"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "eBay halted the auction.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "83def2ce5b8864e2eed06b61763fdae548bceec3", "quote": "reportedly halts bidding"},
+        {"outlet": "engadget", "item_id": "e6d09f15a530f63a414b3f808e028445776e15a2", "quote": "eBay shuts down GameStop's $100 million auction"}
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "Tom's Hardware hedges the halt as unconfirmed while Engadget states it as settled fact.",
+      "claim_ids": ["c3"],
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "83def2ce5b8864e2eed06b61763fdae548bceec3", "quote": "reportedly halts bidding"},
+        {"outlet": "engadget", "item_id": "e6d09f15a530f63a414b3f808e028445776e15a2", "quote": "eBay shuts down GameStop's $100 million auction"}
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

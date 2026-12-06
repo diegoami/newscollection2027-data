@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-04-efd439",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-06T02:35:43Z",
+  "headline": "YouTube cuts AI-generated tracks off from subscription payouts",
+  "summary": "YouTube is cutting AI-generated music off from subscription revenue, though it stops short of removing or fully demonetizing such tracks outright.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "YouTube is cutting AI-generated music off from subscription-based payouts.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube is cutting off AI music from subscription revenue"},
+        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "YouTube is not removing or fully demonetizing AI-generated music outright.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube isn't banning AI music, but it is taking a step down that path."},
+        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube stopped short of removing or fully demonetizing AI-generated music."}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "Engadget frames the change as targeting AI music broadly while TechCrunch specifies it only affects tracks that are 'fully AI'.",
+      "claim_ids": ["c1"],
+      "quotes": [
+        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube is cutting off AI music from subscription revenue"},
+        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

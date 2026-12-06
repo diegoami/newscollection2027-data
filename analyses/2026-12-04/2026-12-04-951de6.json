@@ -1,0 +1,28 @@
+{
+  "cluster_id": "2026-12-04-951de6",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-06T02:35:43Z",
+  "headline": "One-word messaging app Yo relaunches a decade after shutting down",
+  "summary": "The once-viral one-word messaging app Yo has relaunched, with TechCrunch reporting the reboot adds features such as end-to-end encryption and widgets.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The one-word messaging app Yo has relaunched.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "82746d557295be06ece6be16bf68f23b0b3337e1", "quote": "Yo is back to remind us of a time when the internet was fun"},
+        {"outlet": "theverge", "item_id": "69cd96645768bfdf6e53fb7f87d943c1652d6f20", "quote": "Yo, one of the most pointless apps ever, is back"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The relaunched app adds features such as end-to-end encryption and widgets.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "82746d557295be06ece6be16bf68f23b0b3337e1", "quote": "a modern reboot with end-to-end encryption, widgets, and more"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

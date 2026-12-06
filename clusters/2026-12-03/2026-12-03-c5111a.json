@@ -1,0 +1,24 @@
+{
+  "anchor": "aee3105fdb0ad52131160e9ae32bc977498fb2f7",
+  "id": "2026-12-03-c5111a",
+  "items": [
+    {
+      "item_id": "aee3105fdb0ad52131160e9ae32bc977498fb2f7",
+      "lede": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-03T14:14:17Z",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    },
+    {
+      "item_id": "015e86b1899a30bbdc83788b95f83adcf3978731",
+      "lede": "Password resets alone won't evict crooks who've registered their own devices in victims' Entra ID environments",
+      "outlet": "theregister",
+      "published": "2026-12-04T14:01:00Z",
+      "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+      "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

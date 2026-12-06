@@ -1,0 +1,56 @@
+{
+  "anchor": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+  "id": "2026-12-05-21f395",
+  "items": [
+    {
+      "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+      "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+      "outlet": "theguardian",
+      "published": "2026-12-05T19:15:21Z",
+      "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+    },
+    {
+      "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+      "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-05T19:29:11Z",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
+    {
+      "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456",
+      "lede": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+      "outlet": "engadget",
+      "published": "2026-12-05T19:44:38Z",
+      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    },
+    {
+      "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+      "lede": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-05T19:49:32Z",
+      "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+    },
+    {
+      "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac",
+      "lede": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "outlet": "techcrunch",
+      "published": "2026-12-05T20:22:40Z",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    },
+    {
+      "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1",
+      "lede": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-05T20:56:26Z",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

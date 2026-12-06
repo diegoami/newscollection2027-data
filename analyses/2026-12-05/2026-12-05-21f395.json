@@ -1,0 +1,62 @@
+{
+  "cluster_id": "2026-12-05-21f395",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-06T02:35:43Z",
+  "headline": "OpenAI and Anthropic disclose weaknesses in internet cryptography",
+  "summary": "OpenAI and Anthropic jointly disclosed weaknesses found in the cryptography that secures the internet, reporting the finding to the US government, while describing it as speeding up AI safeguards rather than an immediate threat.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI and Anthropic jointly disclosed that they found weaknesses in the cryptography that secures the internet.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d", "quote": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"},
+        {"outlet": "engadget", "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456", "quote": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"},
+        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The companies disclosed the weaknesses to the US government.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1", "quote": "disclosed this to the National Security Agency"},
+        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "The companies say they immediately disclosed these weaknesses to the US government"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "US security agencies had already warned about threats to current cryptographic systems.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456", "quote": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems."}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The companies are speeding up rollout of AI safeguards to prevent their models being used against internet cryptography.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0", "quote": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "The companies describe the vulnerabilities as not an immediate threat.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "‘aren’t an immediate threat’"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "TechCrunch quotes the companies downplaying urgency while BBC frames the disclosure as prompting a US government warning.",
+      "claim_ids": ["c5"],
+      "quotes": [
+        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "‘aren’t an immediate threat’"},
+        {"outlet": "bbc-technology", "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1", "quote": "prompted US encryption warning"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

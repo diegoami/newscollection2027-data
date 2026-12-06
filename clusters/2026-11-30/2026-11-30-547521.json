@@ -139,14 +139,6 @@
       "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
     },
     {
-      "item_id": "02c6c4826afc7265b7c8f19098f2cc59d40a7117",
-      "lede": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-      "outlet": "bbc-technology",
-      "published": "2026-12-03T00:10:18Z",
-      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
-    },
-    {
       "item_id": "7440bfe5d854928f47e6e01430fe51991431036b",
       "lede": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang\u2019s testimony a day earlier US lawmakers said on Wednesday that Nvidia\u2019s top lawyer, \u2060Tim Teter, was forthright \u2060in \u200banswering their questions and at some points contradicted his boss Jensen Huang\u2019s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia\u2019s coveted \u2060AI",
       "outlet": "theguardian",
@@ -289,8 +281,40 @@
       "published": "2026-12-04T21:12:07Z",
       "title": "\u201cUnbelievable\u201d: Jensen Huang\u2019s biggest stumbles at the Senate hearing",
       "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+    },
+    {
+      "item_id": "16be707787b9f9a2d223f32b9c23f1be82763a31",
+      "lede": "The scandal has brought about rare bipartisan unity and fury \u2013 this may only be the beginning of congressional action The six biggest moments from Jensen Huang\u2019s grilling in Congress A committee of US senators grilled the Nvidia CEO, Jensen Huang , for more than three hours on Thursday. He sits at the center of an international espionage scandal involving",
+      "outlet": "theguardian",
+      "published": "2026-12-04T22:13:48Z",
+      "title": "If Huang thought Senate grilling was bad, more pain is on way for him and Nvidia",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-nvidia-senate-hearing-whats-next"
+    },
+    {
+      "item_id": "e4d49192f8a28f1035d9c0df5e9308422063073b",
+      "lede": "Lawmakers release transcript of their questioning CEO on Nvidia\u2019s business dealings and his affair with a woman suspected of being a Chinese spy Nvidia CEO Jensen Huang testified that he did not know or could not recall more than 200 times during a lengthy private interview with two House committees investigating the national security risks of his company\u2019s operations and",
+      "outlet": "theguardian",
+      "published": "2026-12-05T01:35:10Z",
+      "title": "Jensen Huang said \u2018I don\u2019t recall\u2019 138 times during closed-door testimony, transcript shows",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released"
+    },
+    {
+      "item_id": "02c6c4826afc7265b7c8f19098f2cc59d40a7117",
+      "lede": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-05T02:08:26Z",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+    },
+    {
+      "item_id": "8925283b2a21f1ae700f2fc0d0fdf8cbe66f3d34",
+      "lede": "Nvidia CEO Jensen Huang said, \u201cI do not recall\u201d 138 times and \u201cI don\u2019t know\u201d 122 times during his closed door congressional testimony.",
+      "outlet": "techcrunch",
+      "published": "2026-12-05T16:45:11Z",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
     }
   ],
   "status": "analyzed",
-  "version": 4
+  "version": 5
 }

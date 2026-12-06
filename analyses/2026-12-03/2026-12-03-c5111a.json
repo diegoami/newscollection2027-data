@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-03-c5111a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-06T02:35:43Z",
+  "headline": "Device-code phishing campaign plants rogue devices in Entra ID tenants",
+  "summary": "A device-code phishing campaign has registered rogue devices in victims' Microsoft Entra ID environments, affecting more than 400 devices across 305 organizations, and password resets alone will not remove the attackers' access.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A device-code phishing campaign has registered rogue devices in victims' Microsoft Entra ID environments.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "aee3105fdb0ad52131160e9ae32bc977498fb2f7", "quote": "Device-code phishing campaign plants rogue devices in 305 Entra tenants"},
+        {"outlet": "theregister", "item_id": "015e86b1899a30bbdc83788b95f83adcf3978731", "quote": "crooks who've registered their own devices in victims' Entra ID environments"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The campaign has registered more than 400 rogue devices across 305 organizations.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "aee3105fdb0ad52131160e9ae32bc977498fb2f7", "quote": "registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Resetting passwords alone does not remove the attackers' access.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "015e86b1899a30bbdc83788b95f83adcf3978731", "quote": "Password resets alone won't evict crooks"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

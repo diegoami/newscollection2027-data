@@ -1,0 +1,24 @@
+{
+  "anchor": "2472e89bcd57e4c4bec40bc9c01c9295a493af21",
+  "id": "2026-12-04-efd439",
+  "items": [
+    {
+      "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21",
+      "lede": "YouTube isn't banning AI music, but it is taking a step down that path.",
+      "outlet": "engadget",
+      "published": "2026-12-04T23:38:51Z",
+      "title": "YouTube is cutting off AI music from subscription revenue",
+      "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+    },
+    {
+      "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d",
+      "lede": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "outlet": "techcrunch",
+      "published": "2026-12-05T18:51:03Z",
+      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
