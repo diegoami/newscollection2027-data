@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "af6bbfa027ecd5ce1f58c326698c8f1fa9114396",
+    "lede": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T17:23:14Z",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.62549
+}

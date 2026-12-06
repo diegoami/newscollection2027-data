@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "aed2d28d20a6af936f47482e2faa0f702c4256a2",
+    "lede": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T21:01:30Z",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.619713
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a40f2d15c4d6348a65983e71b3cf3636b722a68",
+    "lede": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T15:05:15Z",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+  },
+  "b": {
+    "item_id": "aed2d28d20a6af936f47482e2faa0f702c4256a2",
+    "lede": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T21:01:30Z",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  "score": 0.582684
+}
