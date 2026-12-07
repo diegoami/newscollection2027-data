@@ -1,38 +1,92 @@
 {
   "cluster_id": "2026-12-04-efd439",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-06T02:35:43Z",
-  "headline": "YouTube cuts AI-generated tracks off from subscription payouts",
-  "summary": "YouTube is cutting AI-generated music off from subscription revenue, though it stops short of removing or fully demonetizing such tracks outright.",
+  "generated_at": "2026-12-07T02:08:05Z",
+  "headline": "YouTube cuts AI-generated music off from subscription payouts, stops short of a full ban",
+  "summary": "YouTube is cutting AI-generated music off from subscription monetization, following similar steps by other streaming platforms, without issuing a full ban or complete demonetization. It is also launching a likeness detection tool to flag AI imitators of artists' voices.",
   "claims": [
     {
       "id": "c1",
-      "statement": "YouTube is cutting AI-generated music off from subscription-based payouts.",
+      "statement": "YouTube is cutting AI-generated music off from subscription monetization.",
       "sources": [
-        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube is cutting off AI music from subscription revenue"},
-        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"}
+        {
+          "outlet": "engadget",
+          "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21",
+          "quote": "YouTube is cutting off AI music from subscription revenue"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d",
+          "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "59c6f2f7c7dfd345026d467cd347f0641d7d2ce5",
+          "quote": "YouTube is demonetizing AI-generated music across its platforms."
+        }
       ]
     },
     {
       "id": "c2",
-      "statement": "YouTube is not removing or fully demonetizing AI-generated music outright.",
+      "statement": "The move stops short of a full ban or complete demonetization of AI-generated music.",
       "sources": [
-        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube isn't banning AI music, but it is taking a step down that path."},
-        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube stopped short of removing or fully demonetizing AI-generated music."}
+        {
+          "outlet": "engadget",
+          "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21",
+          "quote": "YouTube isn't banning AI music, but it is taking a step down that path."
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d",
+          "quote": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The cutoff follows other streaming platforms removing AI-generated music from their royalty pools.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "59c6f2f7c7dfd345026d467cd347f0641d7d2ce5",
+          "quote": "other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "YouTube is also launching a likeness detection tool to flag AI imitators of artists' voices.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "59c6f2f7c7dfd345026d467cd347f0641d7d2ce5",
+          "quote": "launching a new likeness detection tool for flagging AI imitators that steal artists' voices"
+        }
       ]
     }
   ],
   "discrepancies": [
     {
       "kind": "framing",
-      "severity": "low",
-      "explanation": "Engadget frames the change as targeting AI music broadly while TechCrunch specifies it only affects tracks that are 'fully AI'.",
-      "claim_ids": ["c1"],
+      "severity": "medium",
+      "explanation": "Outlets differ on scope: one describes YouTube as demonetizing AI music broadly, another says YouTube stopped short of fully demonetizing it.",
       "quotes": [
-        {"outlet": "engadget", "item_id": "2472e89bcd57e4c4bec40bc9c01c9295a493af21", "quote": "YouTube is cutting off AI music from subscription revenue"},
-        {"outlet": "techcrunch", "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d", "quote": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts"}
+        {
+          "outlet": "theverge",
+          "item_id": "59c6f2f7c7dfd345026d467cd347f0641d7d2ce5",
+          "quote": "YouTube is demonetizing AI-generated music across its platforms."
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d",
+          "quote": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+        }
+      ],
+      "claim_ids": [
+        "c1",
+        "c2"
       ]
     }
   ],
