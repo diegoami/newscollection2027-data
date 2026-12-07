@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "969bf6af002b9e01c2a80e5904393dbac4ffebf9",
+    "lede": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption .",
+    "outlet": "theguardian",
+    "published": "2026-12-07T13:16:42Z",
+    "title": "AI is raising concerns over digital security: tell us how you are responding",
+    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding"
+  },
+  "b": {
+    "item_id": "c7c62d4ce62d09475848c813591f9172b918ed1a",
+    "lede": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T01:08:48Z",
+    "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+  },
+  "score": 0.617045
+}

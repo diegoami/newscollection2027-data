@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "615ac2f8fed830af244f4ffe30def1b1d3b5ce0d",
+    "lede": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T11:18:27Z",
+    "title": "NRG Energy discloses data breach exposing customer information",
+    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/"
+  },
+  "b": {
+    "item_id": "8483b137831ad3cfdb23fdab79414a66ab4e2cf8",
+    "lede": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T20:33:30Z",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  "score": 0.641476
+}

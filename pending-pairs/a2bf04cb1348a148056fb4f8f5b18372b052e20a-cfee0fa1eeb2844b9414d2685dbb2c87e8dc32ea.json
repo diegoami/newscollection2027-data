@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+    "lede": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T13:05:24Z",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  "b": {
+    "item_id": "cfee0fa1eeb2844b9414d2685dbb2c87e8dc32ea",
+    "lede": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T15:00:10Z",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+  },
+  "score": 0.587008
+}

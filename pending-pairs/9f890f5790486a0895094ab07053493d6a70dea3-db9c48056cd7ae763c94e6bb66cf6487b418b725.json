@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9f890f5790486a0895094ab07053493d6a70dea3",
+    "lede": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-03T21:04:26Z",
+    "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+  },
+  "b": {
+    "item_id": "db9c48056cd7ae763c94e6bb66cf6487b418b725",
+    "lede": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T08:30:41Z",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.580376
+}

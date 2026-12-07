@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2f20601620fdc37ffb2f0ca5e4e6f85be05795d3",
+    "lede": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+    "outlet": "techcrunch",
+    "published": "2026-12-07T14:33:53Z",
+    "title": "DoorDash data breach leaks over 273M users\u2019 addresses",
+    "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/"
+  },
+  "b": {
+    "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+    "lede": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T14:51:42Z",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  "score": 0.716523
+}

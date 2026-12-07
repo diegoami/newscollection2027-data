@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1aff003b6289a6305a3e588a31e832983cdbca02",
+    "lede": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances",
+    "outlet": "theregister",
+    "published": "2026-12-07T17:42:00Z",
+    "title": "DoorDash data haul tops 273M email addresses",
+    "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+  },
+  "b": {
+    "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+    "lede": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T14:51:42Z",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  "score": 0.573186
+}

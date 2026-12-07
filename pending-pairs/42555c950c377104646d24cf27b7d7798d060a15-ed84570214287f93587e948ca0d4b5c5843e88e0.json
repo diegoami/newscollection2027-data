@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "42555c950c377104646d24cf27b7d7798d060a15",
+    "lede": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-07T10:47:52Z",
+    "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero"
+  },
+  "b": {
+    "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+    "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+    "outlet": "theguardian",
+    "published": "2026-12-05T19:15:21Z",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+  },
+  "score": 0.607479
+}
