@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6bc4b238dcdaa9895a039e8bc9b949afab921d80",
+    "lede": "NYT wants all Grok models trained on its articles destroyed.",
+    "outlet": "arstechnica",
+    "published": "2026-12-08T19:22:29Z",
+    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+    "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/"
+  },
+  "b": {
+    "item_id": "a6181803221e883bec54426ccc397b4c1371fad8",
+    "lede": "The suit claims that Grok \"recites Times content verbatim.\"",
+    "outlet": "engadget",
+    "published": "2026-12-08T17:53:00Z",
+    "title": "NYT sues SpaceX over copyright infringement",
+    "url": "https://www.engadget.com/2339649/nyt-sues-spacex-over-copyright-infringement/"
+  },
+  "score": 0.584788
+}

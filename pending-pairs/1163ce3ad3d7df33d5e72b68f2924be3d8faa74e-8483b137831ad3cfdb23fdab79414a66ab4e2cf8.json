@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+    "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T09:57:06Z",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  "b": {
+    "item_id": "8483b137831ad3cfdb23fdab79414a66ab4e2cf8",
+    "lede": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T20:33:30Z",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  "score": 0.601176
+}

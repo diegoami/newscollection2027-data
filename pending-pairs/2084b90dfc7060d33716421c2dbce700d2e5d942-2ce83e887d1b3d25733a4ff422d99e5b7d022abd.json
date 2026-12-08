@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+    "lede": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "outlet": "zdnet",
+    "published": "2026-12-08T19:33:36Z",
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+  },
+  "b": {
+    "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+    "lede": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:03:53Z",
+    "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+  },
+  "score": 0.627479
+}

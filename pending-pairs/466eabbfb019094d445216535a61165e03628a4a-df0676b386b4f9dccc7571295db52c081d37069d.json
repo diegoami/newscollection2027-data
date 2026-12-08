@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "466eabbfb019094d445216535a61165e03628a4a",
+    "lede": "If you use OpenEMR, update to the latest fixed version ASAP",
+    "outlet": "theregister",
+    "published": "2026-12-04T21:50:23Z",
+    "title": "Attackers batter open source medical record system a day after bugs disclosed",
+    "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810"
+  },
+  "b": {
+    "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+    "lede": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T14:56:14Z",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  "score": 0.615492
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+    "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T09:57:06Z",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  "b": {
+    "item_id": "5263b1aade398c147b3d91de0569094a0f6b693e",
+    "lede": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-08T11:35:44Z",
+    "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+  },
+  "score": 0.623787
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+    "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T09:57:06Z",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  "b": {
+    "item_id": "aed2d28d20a6af936f47482e2faa0f702c4256a2",
+    "lede": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T21:01:30Z",
+    "title": "Liberty Mutual investigates data breach after hackers email customers",
+    "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+  },
+  "score": 0.649679
+}

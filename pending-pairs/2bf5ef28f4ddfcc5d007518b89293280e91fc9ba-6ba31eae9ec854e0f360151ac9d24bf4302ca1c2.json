@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2bf5ef28f4ddfcc5d007518b89293280e91fc9ba",
+    "lede": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T17:00:00Z",
+    "title": "Google\u2019s Nano Banana 3 adds layers to take on pro image editing",
+    "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"
+  },
+  "b": {
+    "item_id": "6ba31eae9ec854e0f360151ac9d24bf4302ca1c2",
+    "lede": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T17:00:00Z",
+    "title": "Google\u2019s Nano Banana 3 AI image generator can match your custom style",
+    "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+  },
+  "score": 0.666098
+}

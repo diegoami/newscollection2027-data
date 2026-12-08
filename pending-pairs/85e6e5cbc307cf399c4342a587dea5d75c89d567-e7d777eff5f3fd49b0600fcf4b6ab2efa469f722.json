@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "85e6e5cbc307cf399c4342a587dea5d75c89d567",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T11:35:20Z",
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  },
+  "b": {
+    "item_id": "e7d777eff5f3fd49b0600fcf4b6ab2efa469f722",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T09:34:17Z",
+    "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+  },
+  "score": 0.741211
+}

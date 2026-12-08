@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "7487c4e4811f333aeb9e050d3cd8139f25d7511b",
+    "lede": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T18:55:03Z",
+    "title": "New macOS malware hides remote access behind virtual display",
+    "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+  },
+  "b": {
+    "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+    "lede": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T14:56:14Z",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  "score": 0.592996
+}
