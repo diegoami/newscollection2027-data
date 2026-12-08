@@ -1,0 +1,66 @@
+{
+  "cluster_id": "2026-12-07-f7c2a6",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "New York Times agrees to buy Letterboxd for $330 million",
+  "summary": "The New York Times is acquiring film-tracking social platform Letterboxd for $330 million. Letterboxd will remain free to access, keep its paid subscription options, and continue operating as a standalone platform under the same leadership team.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The New York Times is acquiring Letterboxd for $330 million.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1098e083b7e57c176932db32e2aca54d1772e415",
+          "quote": "The New York Times is buying Letterboxd for $330 million"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "8b5ae23757081c71314ffde23f836362c855639e",
+          "quote": "The New York Times is acquiring Letterboxd for $330M"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "bd4905ed59ff5b3bb48a84a1e616d420f228b28d",
+          "quote": "The New York Times Company is buying Letterboxd for $330 million"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Letterboxd will remain free to access after the acquisition.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1098e083b7e57c176932db32e2aca54d1772e415",
+          "quote": "Letterboxd will remain free to access"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "8b5ae23757081c71314ffde23f836362c855639e",
+          "quote": "will remain free to access with paid subscription options"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "bd4905ed59ff5b3bb48a84a1e616d420f228b28d",
+          "quote": "The social network for film fans will remain free to use."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Letterboxd will continue operating as a standalone platform with the same leadership team.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1098e083b7e57c176932db32e2aca54d1772e415",
+          "quote": "Letterboxd will continue operating as a standalone platform with the same leadership team"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,24 @@
+{
+  "anchor": "b60826091ad0e17ec9712f340654631b81463ddd",
+  "id": "2026-12-05-60e6be",
+  "items": [
+    {
+      "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+      "lede": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "outlet": "techcrunch",
+      "published": "2026-12-05T01:29:08Z",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+      "lede": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-07T17:49:22Z",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

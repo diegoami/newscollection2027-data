@@ -1,0 +1,24 @@
+{
+  "anchor": "339b219491656057030b4cf56b9aefc96ae8d48b",
+  "id": "2026-12-06-4cfbaa",
+  "items": [
+    {
+      "item_id": "339b219491656057030b4cf56b9aefc96ae8d48b",
+      "lede": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It\u2019s part of an effort to appease artists and listeners.",
+      "outlet": "wired",
+      "published": "2026-12-06T12:00:00Z",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    },
+    {
+      "item_id": "5457142399e32ebedc14006bf136e875c67dcbab",
+      "lede": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "outlet": "arstechnica",
+      "published": "2026-12-07T14:27:44Z",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

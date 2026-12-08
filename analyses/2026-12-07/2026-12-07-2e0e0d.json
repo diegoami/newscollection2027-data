@@ -1,0 +1,83 @@
+{
+  "cluster_id": "2026-12-07-2e0e0d",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "Reddit expands age prediction to restrict teen accounts globally",
+  "summary": "Reddit is rolling out global age prediction to restrict accounts it estimates belong to 13-to-17-year-olds, disabling their public profiles and followers, blocking mature content, and limiting chat so teens can only initiate requests. The company is also expanding age verification and developing parental controls as it moves toward a logged-in only experience.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Reddit is restricting teen users' access to mature content, public profiles/followers, and chat features.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "246f56c11be0beb7d67292cb5958945d2a379308",
+          "quote": "Reddit tightens teens’ access to chat, mature content, and more"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "246f56c11be0beb7d67292cb5958945d2a379308",
+          "quote": "disabling teens' access to public profiles and followers"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "d3af37fe0a5c1f75772f07b67f39b21b28f2ce03",
+          "quote": "block access to mature content, disable public profiles and followers"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The restrictions are based on Reddit's age prediction of users estimated to be 13-17 years old.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "d3af37fe0a5c1f75772f07b67f39b21b28f2ce03",
+          "quote": "Reddit is now using age prediction globally"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "d3af37fe0a5c1f75772f07b67f39b21b28f2ce03",
+          "quote": "for users it estimates are between 13 and 17 years old"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Reddit is also expanding age verification and developing parental controls.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "a1084235dc6238e9a28a9f9cf08e44e67eb8c095",
+          "quote": "Reddit is expanding age verification and working on parental controls"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The changes are meant to help move Reddit toward a logged-in only experience.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "a1084235dc6238e9a28a9f9cf08e44e67eb8c095",
+          "quote": "The company said the step would help it move to a logged-in only experience."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Teens can now only initiate chat requests and cannot receive them from other users.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "246f56c11be0beb7d67292cb5958945d2a379308",
+          "quote": "will now only allow teens to initiate chat requests and prevent them from receiving requests from other users"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

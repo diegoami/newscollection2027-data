@@ -1,0 +1,72 @@
+{
+  "cluster_id": "2026-12-07-95ec29",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "LG battery business restarts some plants after cyberattack shutdown",
+  "summary": "A cyberattack forced LG's battery business to shut down factories worldwide while the wider LG Group investigates the suspected intrusion. LG Energy Solution, which supplies Tesla and GM, has restarted seven of its 15 manufacturing facilities as it works to restore full production.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A cyberattack forced LG's battery business to shut down factories worldwide.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "fa56360485d3a3c58b99d56e86a8636b976d9b2c",
+          "quote": "LG battery biz pulls plug on factories worldwide after cyberattack"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "a8cad609b2403e113e8e3e77f63185c9680773b7",
+          "quote": "a cyberattack forced a worldwide production shutdown"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "LG has resumed partial production at some facilities.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "a8cad609b2403e113e8e3e77f63185c9680773b7",
+          "quote": "LG’s battery business resumes partial production after cyberattack"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "a8cad609b2403e113e8e3e77f63185c9680773b7",
+          "quote": "has restarted seven of its 15 manufacturing facilities"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "fa56360485d3a3c58b99d56e86a8636b976d9b2c",
+          "quote": "scrambles to restore production"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The wider LG Group is investigating the suspected intrusion.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "fa56360485d3a3c58b99d56e86a8636b976d9b2c",
+          "quote": "wider LG Group investigates suspected intrusion"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "LG's battery unit supplies customers including Tesla and GM.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "fa56360485d3a3c58b99d56e86a8636b976d9b2c",
+          "quote": "Tesla and GM supplier"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

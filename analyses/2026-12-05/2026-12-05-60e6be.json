@@ -1,0 +1,77 @@
+{
+  "cluster_id": "2026-12-05-60e6be",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "Nvidia delays financial filing over Huang-related issues",
+  "summary": "Nvidia's quarterly report was delayed, which the company linked to problems involving CEO Jensen Huang. One outlet describes the cause as a 'tone at the top' management issue cited in an SEC filing, while another attributes it specifically to Huang's affair and other policy violations, as a related probe continues.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Nvidia's quarterly/financial filing was delayed.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+          "quote": "Explaining why its quarterly report is late"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+          "quote": "Huang's affair delays financial filing"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Nvidia attributed the delay to issues tied to Huang's affair and other policy violations.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+          "quote": "the company pointed to a problem with the \"tone at the top.\""
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+          "quote": "those weaknesses related to Huang's affair and other policy violations"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The SEC filing comes as a probe into Huang continues.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+          "quote": "as Huang probe continues"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c2"
+      ],
+      "explanation": "TechCrunch frames the cause as a broader 'tone at the top' management issue, while BBC frames it specifically as Huang's affair and policy violations.",
+      "quotes": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+          "quote": "the company pointed to a problem with the \"tone at the top.\""
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+          "quote": "those weaknesses related to Huang's affair and other policy violations"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

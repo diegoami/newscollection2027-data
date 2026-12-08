@@ -1,0 +1,32 @@
+{
+  "anchor": "1098e083b7e57c176932db32e2aca54d1772e415",
+  "id": "2026-12-07-f7c2a6",
+  "items": [
+    {
+      "item_id": "1098e083b7e57c176932db32e2aca54d1772e415",
+      "lede": "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options. The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-07T13:38:39Z",
+      "title": "The New York Times is buying Letterboxd for $330 million",
+      "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition"
+    },
+    {
+      "item_id": "8b5ae23757081c71314ffde23f836362c855639e",
+      "lede": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "outlet": "techcrunch",
+      "published": "2026-12-07T14:35:25Z",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+    },
+    {
+      "item_id": "bd4905ed59ff5b3bb48a84a1e616d420f228b28d",
+      "lede": "The social network for film fans will remain free to use.",
+      "outlet": "engadget",
+      "published": "2026-12-07T15:39:12Z",
+      "title": "The New York Times Company is buying Letterboxd for $330 million",
+      "url": "https://www.engadget.com/2337865/the-new-york-times-company-is-buying-letterboxd-for-dollar330-million/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

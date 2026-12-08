@@ -1,0 +1,62 @@
+{
+  "cluster_id": "2026-12-06-4cfbaa",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "Tidal removes 29 million AI-generated songs from its platform",
+  "summary": "Tidal is scrubbing 29 million AI-generated songs and banning future AI uploads, an effort to appease artists and listeners. One outlet adds that roughly 85,000 AI songs are uploaded daily and 96% of them are never played.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Tidal is removing 29 million AI-generated songs from its platform.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "339b219491656057030b4cf56b9aefc96ae8d48b",
+          "quote": "scrub 29 million AI-generated songs from its platform"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "5457142399e32ebedc14006bf136e875c67dcbab",
+          "quote": "getting rid of 29 million AI songs nobody asked for"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Tidal will also ban future AI-generated uploads.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "339b219491656057030b4cf56b9aefc96ae8d48b",
+          "quote": "will ban any future uploads"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "A large volume of AI songs are uploaded to Tidal daily and are rarely listened to.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "5457142399e32ebedc14006bf136e875c67dcbab",
+          "quote": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The move is meant to appease artists and listeners.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "339b219491656057030b4cf56b9aefc96ae8d48b",
+          "quote": "part of an effort to appease artists and listeners"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

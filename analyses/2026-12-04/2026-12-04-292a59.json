@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-04-292a59",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-05T02:26:09Z",
-  "headline": "DoorDash discloses AI-powered data breach, withholds victim count",
-  "summary": "DoorDash disclosed a data breach after attackers used automated AI tools to access its systems and steal customer address and contact information. The company said it turned similar AI technology against the intruders, but has not disclosed how many users were affected.",
+  "generated_at": "2026-12-08T02:20:00Z",
+  "headline": "DoorDash AI-powered breach exposed about 273 million users' contact details",
+  "summary": "Threat actors used automated AI tools to breach DoorDash and steal customers' names, addresses, emails and phone numbers. DoorDash initially would not say how many people were affected; days later, Have I Been Pwned reported receiving roughly 273 to 274 million stolen records, giving the first public count, and some customers said HIBP's alert reached them before DoorDash's own notice.",
   "claims": [
     {
       "id": "c1",
-      "statement": "DoorDash disclosed a data breach after attackers used automated AI tools to access its systems and steal customer data, including address and contact information.",
+      "statement": "The breach was carried out using AI-powered or automated hacking tools.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
@@ -17,24 +17,119 @@
           "quote": "DoorDash discloses data breach caused by AI-powered cyberattack"
         },
         {
+          "outlet": "engadget",
+          "item_id": "6a6b96ec6255c1d138c565ac8e2dcfa1ee12d71c",
+          "quote": "DoorDash confirms user data was lost in AI-enabled data breach"
+        },
+        {
           "outlet": "theverge",
           "item_id": "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
           "quote": "DoorDash systems were hacked using ‘automated AI tools’"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832",
+          "quote": "AI-wielding crooks help themselves to DoorDash user data"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "DoorDash said it used AI technology of its own against the intruders, but has not disclosed how many users were affected.",
+      "statement": "Have I Been Pwned (HIBP) obtained a copy of the stolen DoorDash data.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2f20601620fdc37ffb2f0ca5e4e6f85be05795d3",
+          "quote": "Have I Been Pwned received a copy of the stolen data"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+          "quote": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The leaked data included users' names, addresses, email addresses and phone numbers.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2f20601620fdc37ffb2f0ca5e4e6f85be05795d3",
+          "quote": "which contained names, home and email addresses, and phone numbers"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "3acae8b22898041ed5bd4c6f5003a4a03ade3fb2",
+          "quote": "exposed the address and contact information of its users"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Outlets reported the number of exposed records as roughly 273 to 274 million.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2f20601620fdc37ffb2f0ca5e4e6f85be05795d3",
+          "quote": "DoorDash data breach leaks over 273M users’ addresses"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+          "quote": "DoorDash hack allegedly exposed 274 million email addresses"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "1aff003b6289a6305a3e588a31e832983cdbca02",
+          "quote": "DoorDash data haul tops 273M email addresses"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "At the time of DoorDash's initial disclosure, the company did not say how many people were affected.",
       "sources": [
         {
           "outlet": "theregister",
           "item_id": "9f3bdc952b6d3bd301cfafb982a0cb9c99b28832",
-          "quote": "Delivery giant turns the same technology against intruders, but won't say how many people were affected"
+          "quote": "won't say how many people were affected"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Some customers said Have I Been Pwned gave them their first warning of the breach, before DoorDash's own notification.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "1aff003b6289a6305a3e588a31e832983cdbca02",
+          "quote": "Some customers say Have I Been Pwned delivered their first warning, despite company's notification assurances"
         }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "low",
+      "claim_ids": [
+        "c4"
+      ],
+      "explanation": "Outlets gave slightly different totals for the leaked records, 273M versus 274M.",
+      "quotes": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2f20601620fdc37ffb2f0ca5e4e6f85be05795d3",
+          "quote": "over 273M users’ addresses"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+          "quote": "274 million unique email addresses"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }
