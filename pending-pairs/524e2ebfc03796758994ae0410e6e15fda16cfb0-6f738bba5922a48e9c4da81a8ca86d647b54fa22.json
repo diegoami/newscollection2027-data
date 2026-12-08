@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "524e2ebfc03796758994ae0410e6e15fda16cfb0",
+    "lede": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T21:56:42Z",
+    "title": "G.SKILL website hacked to distribute malware in software downloads",
+    "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+  },
+  "b": {
+    "item_id": "6f738bba5922a48e9c4da81a8ca86d647b54fa22",
+    "lede": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:32:02Z",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  "score": 0.652512
+}

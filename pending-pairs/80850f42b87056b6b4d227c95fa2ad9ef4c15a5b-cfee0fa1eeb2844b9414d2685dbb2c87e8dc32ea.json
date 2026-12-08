@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "80850f42b87056b6b4d227c95fa2ad9ef4c15a5b",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T09:34:17Z",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "cfee0fa1eeb2844b9414d2685dbb2c87e8dc32ea",
+    "lede": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T15:00:10Z",
+    "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+    "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
+  },
+  "score": 0.586314
+}

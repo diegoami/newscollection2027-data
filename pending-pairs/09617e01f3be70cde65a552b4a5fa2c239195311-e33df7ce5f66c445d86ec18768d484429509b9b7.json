@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "09617e01f3be70cde65a552b4a5fa2c239195311",
+    "lede": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T12:21:42Z",
+    "title": "TeamViewer urges customers to patch max severity RCE chain",
+    "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
+  },
+  "b": {
+    "item_id": "e33df7ce5f66c445d86ec18768d484429509b9b7",
+    "lede": "Race to patch before attackers develop exploits is on",
+    "outlet": "theregister",
+    "published": "2026-12-07T19:02:00Z",
+    "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+    "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+  },
+  "score": 0.724502
+}

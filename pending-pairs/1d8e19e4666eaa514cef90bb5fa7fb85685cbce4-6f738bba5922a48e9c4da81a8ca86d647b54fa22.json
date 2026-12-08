@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d8e19e4666eaa514cef90bb5fa7fb85685cbce4",
+    "lede": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T14:15:23Z",
+    "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/"
+  },
+  "b": {
+    "item_id": "6f738bba5922a48e9c4da81a8ca86d647b54fa22",
+    "lede": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:32:02Z",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  "score": 0.606238
+}

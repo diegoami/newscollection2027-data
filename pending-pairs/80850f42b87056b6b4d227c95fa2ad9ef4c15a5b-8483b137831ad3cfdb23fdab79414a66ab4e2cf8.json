@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "80850f42b87056b6b4d227c95fa2ad9ef4c15a5b",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T09:34:17Z",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "8483b137831ad3cfdb23fdab79414a66ab4e2cf8",
+    "lede": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T20:33:30Z",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  "score": 0.570482
+}

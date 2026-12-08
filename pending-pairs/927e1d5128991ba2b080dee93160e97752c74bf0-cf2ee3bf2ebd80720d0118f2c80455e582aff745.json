@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "927e1d5128991ba2b080dee93160e97752c74bf0",
+    "lede": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+    "outlet": "theregister",
+    "published": "2026-12-08T01:44:54Z",
+    "title": "Korea\u2019s national AI datacenter cracked through an insecure Nvidia driver",
+    "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+  },
+  "b": {
+    "item_id": "cf2ee3bf2ebd80720d0118f2c80455e582aff745",
+    "lede": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:15:18Z",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+  },
+  "score": 0.716978
+}

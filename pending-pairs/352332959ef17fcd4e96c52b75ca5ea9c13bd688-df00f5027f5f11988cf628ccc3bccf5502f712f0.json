@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "352332959ef17fcd4e96c52b75ca5ea9c13bd688",
+    "lede": "When looking to refactor the way it stored 300 TB of contracting data, Docusign found that its inability to get its hands on new server hardware meant it had to ditch in-house hosting in favor of Microsoft's Azure cloud platform.",
+    "outlet": "tomshardware",
+    "published": "2026-12-07T21:00:00Z",
+    "title": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages",
+    "url": "https://www.tomshardware.com/tech-industry/data-centers/docusign-forced-to-move-300-tb-of-data-to-the-cloud-due-to-hardware-shortages-contracting-data-moved-to-azure-as-server-demand-squeezes-enterprise"
+  },
+  "b": {
+    "item_id": "df00f5027f5f11988cf628ccc3bccf5502f712f0",
+    "lede": "Microsoft built it a custom Azure SQL Server SKU that couldn\u2019t initially cope",
+    "outlet": "theregister",
+    "published": "2026-12-07T05:50:29Z",
+    "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+    "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896"
+  },
+  "score": 0.724678
+}

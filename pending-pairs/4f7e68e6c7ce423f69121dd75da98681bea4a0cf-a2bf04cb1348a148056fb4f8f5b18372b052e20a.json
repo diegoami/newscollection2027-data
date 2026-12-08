@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+    "lede": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T18:25:28Z",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  "b": {
+    "item_id": "a2bf04cb1348a148056fb4f8f5b18372b052e20a",
+    "lede": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T13:05:24Z",
+    "title": "OpenEMR healthcare software bugs exploited for credential theft",
+    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+  },
+  "score": 0.586894
+}

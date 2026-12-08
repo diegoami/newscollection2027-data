@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a127ecd0208e7cd4d0ee4ba601348bc7198ef7f1",
+    "lede": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T14:51:42Z",
+    "title": "DoorDash hack allegedly exposed 274 million email addresses",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
+  },
+  "b": {
+    "item_id": "d55087556ccfb33f80883e004237fe25591ff7fe",
+    "lede": "It's time to change some passwords.",
+    "outlet": "engadget",
+    "published": "2026-12-07T19:46:55Z",
+    "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+    "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/"
+  },
+  "score": 0.582979
+}

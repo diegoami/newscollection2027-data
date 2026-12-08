@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05b2285dfdce93b4d76c12c9f0b6b859010fe655",
+    "lede": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T10:50:25Z",
+    "title": "Hackers now exploiting critical Veeam flaws patched in August",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/"
+  },
+  "b": {
+    "item_id": "e33df7ce5f66c445d86ec18768d484429509b9b7",
+    "lede": "Race to patch before attackers develop exploits is on",
+    "outlet": "theregister",
+    "published": "2026-12-07T19:02:00Z",
+    "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+    "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+  },
+  "score": 0.621543
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4bc01ed2f167acf7e60e90d0d0cc7a445f310bce",
+    "lede": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+    "outlet": "theregister",
+    "published": "2026-12-07T22:38:15Z",
+    "title": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks",
+    "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+  },
+  "b": {
+    "item_id": "af6bbfa027ecd5ce1f58c326698c8f1fa9114396",
+    "lede": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T17:23:14Z",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  "score": 0.573791
+}

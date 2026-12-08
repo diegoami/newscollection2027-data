@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6f738bba5922a48e9c4da81a8ca86d647b54fa22",
+    "lede": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:32:02Z",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  "b": {
+    "item_id": "da2a59db87c3d9e909529f8339385621afa92837",
+    "lede": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+    "outlet": "theregister",
+    "published": "2026-12-07T14:45:00Z",
+    "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+    "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+  },
+  "score": 0.571619
+}

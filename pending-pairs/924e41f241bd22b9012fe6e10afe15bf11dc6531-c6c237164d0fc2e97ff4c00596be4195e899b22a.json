@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "924e41f241bd22b9012fe6e10afe15bf11dc6531",
+    "lede": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-04T07:37:14Z",
+    "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+    "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "c6c237164d0fc2e97ff4c00596be4195e899b22a",
+    "lede": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
+    "outlet": "tomshardware",
+    "published": "2026-12-07T22:30:00Z",
+    "title": "Synology NAS unit gets hacked via an exploit whose fix was only one day old \u2014 owner forced to yank out network cables a few minutes after intrusion",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
+  },
+  "score": 0.573948
+}

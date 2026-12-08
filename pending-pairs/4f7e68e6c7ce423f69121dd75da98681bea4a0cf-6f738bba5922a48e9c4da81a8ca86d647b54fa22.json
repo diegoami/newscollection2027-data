@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+    "lede": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T18:25:28Z",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  "b": {
+    "item_id": "6f738bba5922a48e9c4da81a8ca86d647b54fa22",
+    "lede": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:32:02Z",
+    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  "score": 0.681644
+}

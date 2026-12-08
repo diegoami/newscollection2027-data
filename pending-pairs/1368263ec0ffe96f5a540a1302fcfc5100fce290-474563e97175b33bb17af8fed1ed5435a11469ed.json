@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1368263ec0ffe96f5a540a1302fcfc5100fce290",
+    "lede": "FireWire joins legacy USB controller software on deprecated list, without disabling existing devices",
+    "outlet": "theregister",
+    "published": "2026-12-07T18:29:00Z",
+    "title": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
+    "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961"
+  },
+  "b": {
+    "item_id": "474563e97175b33bb17af8fed1ed5435a11469ed",
+    "lede": "Developer ages2001's WINDRV makes running old Windows on new hardware a much less painful proposition, adding support for modern storage, audio, and input devices to the old OSes.",
+    "outlet": "tomshardware",
+    "published": "2026-12-05T14:47:15Z",
+    "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support"
+  },
+  "score": 0.608744
+}
