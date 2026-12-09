@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "df00f5027f5f11988cf628ccc3bccf5502f712f0",
+          "outlet": "theregister",
+          "quote": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud"
+        },
+        {
+          "item_id": "352332959ef17fcd4e96c52b75ca5ea9c13bd688",
+          "outlet": "tomshardware",
+          "quote": "Docusign forced to move 300 TB of data to the cloud due to hardware shortages"
+        }
+      ],
+      "statement": "Docusign moved 300TB of data from on-premises servers to Microsoft Azure because of hardware shortages."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "df00f5027f5f11988cf628ccc3bccf5502f712f0",
+          "outlet": "theregister",
+          "quote": "Microsoft built it a custom Azure SQL Server SKU that couldn’t initially cope"
+        }
+      ],
+      "statement": "Microsoft built Docusign a custom Azure SQL Server SKU to handle the move, which could not initially cope."
+    }
+  ],
+  "cluster_id": "2026-12-07-c1b4f5",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Docusign moves 300TB of data to Azure cloud amid hardware shortages",
+  "model": "claude-sonnet-5",
+  "summary": "Docusign shifted 300 terabytes of contracting data from its own servers to Microsoft's Azure cloud after hardware shortages left it unable to obtain new server hardware for on-premises storage."
+}

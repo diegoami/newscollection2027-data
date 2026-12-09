@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "09617e01f3be70cde65a552b4a5fa2c239195311",
+          "outlet": "bleepingcomputer",
+          "quote": "warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems"
+        },
+        {
+          "item_id": "e33df7ce5f66c445d86ec18768d484429509b9b7",
+          "outlet": "theregister",
+          "quote": "Max-severity TeamViewer bug chain gives attackers RCE: patch now"
+        }
+      ],
+      "statement": "TeamViewer warned customers to patch a max-severity remote-code-execution vulnerability chain immediately."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+          "outlet": "techcrunch",
+          "quote": "said it has implemented server-side changes but is asking users to still update their software to prevent intrusions"
+        }
+      ],
+      "statement": "TeamViewer said it had already made server-side changes but still wants users to update their software."
+    }
+  ],
+  "cluster_id": "2026-12-07-f5d9c0",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "TeamViewer urges customers to patch max-severity remote code execution bug chain",
+  "model": "claude-sonnet-5",
+  "summary": "TeamViewer warned customers to immediately patch a chain of vulnerabilities rated max severity that could let attackers remotely execute code on unpatched systems, while saying it had already applied server-side mitigations."
+}

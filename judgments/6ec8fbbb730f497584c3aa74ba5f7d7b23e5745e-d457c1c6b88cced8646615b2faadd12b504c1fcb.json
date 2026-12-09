@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "6ec8fbbb730f497584c3aa74ba5f7d7b23e5745e",
+  "item_id_b": "d457c1c6b88cced8646615b2faadd12b504c1fcb",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "6ec8fbbb730f497584c3aa74ba5f7d7b23e5745e-d457c1c6b88cced8646615b2faadd12b504c1fcb",
+  "reason": "Different specific leaked details about Nova Lake reported three days apart, not one identifiable event.",
+  "same_story": false
+}

@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "cf2ee3bf2ebd80720d0118f2c80455e582aff745",
+          "outlet": "bleepingcomputer",
+          "quote": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach"
+        },
+        {
+          "item_id": "cf2ee3bf2ebd80720d0118f2c80455e582aff745",
+          "outlet": "bleepingcomputer",
+          "quote": "hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers"
+        }
+      ],
+      "statement": "Hackers exploited Nvidia GPU driver vulnerabilities to compromise NHN Cloud's hypervisor infrastructure."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "927e1d5128991ba2b080dee93160e97752c74bf0",
+          "outlet": "theregister",
+          "quote": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud"
+        }
+      ],
+      "statement": "After the hypervisor was breached, guest virtual machines began behaving abnormally."
+    }
+  ],
+  "cluster_id": "2026-12-07-e81497",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Hackers breach Korean NHN Cloud hypervisor through Nvidia driver flaw",
+  "model": "claude-sonnet-5",
+  "summary": "Hackers exploited vulnerabilities in Nvidia GPU drivers to breach South Korean cloud provider NHN Cloud's hypervisor infrastructure, after which guest virtual machines began behaving abnormally."
+}

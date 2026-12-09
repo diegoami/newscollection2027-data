@@ -1,0 +1,24 @@
+{
+  "anchor": "2da2b3aeef3a8ffb28af50615049853d534dbe4c",
+  "id": "2026-12-07-18f24c",
+  "items": [
+    {
+      "item_id": "2da2b3aeef3a8ffb28af50615049853d534dbe4c",
+      "lede": "Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it",
+      "outlet": "theregister",
+      "published": "2026-12-07T04:40:39Z",
+      "title": "Linus Torvalds plans to \u2018drag my feet\u2019 on next kernel, due to \u2018holiday food coma hibernation mode\u2019",
+      "url": "https://www.theregister.com/os-platforms/2026/12/07/linus-torvalds-plans-to-drag-my-feet-on-next-kernel-due-to-holiday-food-coma-hibernation-mode/5314887"
+    },
+    {
+      "item_id": "fc3141473cda6b66e7b92381ce1b29402bf18ba1",
+      "lede": "He specifically said, \u2018I expect everybody to relax over the holidays. Including me.\u2019",
+      "outlet": "zdnet",
+      "published": "2026-12-08T13:19:35Z",
+      "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas \u2013 with one request",
+      "url": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

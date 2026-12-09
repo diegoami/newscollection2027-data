@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "c49a8099b3a142e049812ef65f3f8eb0290e8de1",
+          "outlet": "theverge",
+          "quote": "scaling to 50 communities across 10 major cities in 2027"
+        },
+        {
+          "item_id": "590c6f86615c511ab59784206145b5a1db0accda",
+          "outlet": "techcrunch",
+          "quote": "plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027"
+        }
+      ],
+      "statement": "Wing and DoorDash are expanding drone delivery to 50 communities across 10 major U.S. metro areas in 2027."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "c49a8099b3a142e049812ef65f3f8eb0290e8de1",
+          "outlet": "theverge",
+          "quote": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027"
+        }
+      ],
+      "statement": "The expansion adds seven new cities to the partnership's existing operations."
+    }
+  ],
+  "cluster_id": "2026-12-07-5377ec",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Wing and DoorDash expand drone delivery to 50 communities in 2027",
+  "model": "claude-sonnet-5",
+  "summary": "Wing and DoorDash announced they are expanding their drone delivery partnership to 50 communities across 10 major U.S. metropolitan areas in 2027, adding seven new cities to their existing operations."
+}

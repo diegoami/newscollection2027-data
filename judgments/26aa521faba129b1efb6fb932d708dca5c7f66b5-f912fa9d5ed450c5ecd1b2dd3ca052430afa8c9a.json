@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "26aa521faba129b1efb6fb932d708dca5c7f66b5",
+  "item_id_b": "f912fa9d5ed450c5ecd1b2dd3ca052430afa8c9a",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "26aa521faba129b1efb6fb932d708dca5c7f66b5-f912fa9d5ed450c5ecd1b2dd3ca052430afa8c9a",
+  "reason": "Both are independent reviews of the same phone, not a report of a single identifiable event.",
+  "same_story": false
+}

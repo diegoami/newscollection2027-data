@@ -57,8 +57,16 @@
       "published": "2026-12-07T17:42:00Z",
       "title": "DoorDash data haul tops 273M email addresses",
       "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+    },
+    {
+      "item_id": "d55087556ccfb33f80883e004237fe25591ff7fe",
+      "lede": "It's time to change some passwords.",
+      "outlet": "engadget",
+      "published": "2026-12-07T19:46:55Z",
+      "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }

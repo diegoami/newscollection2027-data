@@ -1,0 +1,24 @@
+{
+  "anchor": "da2a59db87c3d9e909529f8339385621afa92837",
+  "id": "2026-12-07-82efe2",
+  "items": [
+    {
+      "item_id": "da2a59db87c3d9e909529f8339385621afa92837",
+      "lede": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
+      "outlet": "theregister",
+      "published": "2026-12-07T14:45:00Z",
+      "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+      "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969"
+    },
+    {
+      "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+      "lede": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-07T18:25:28Z",
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

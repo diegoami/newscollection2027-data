@@ -1,0 +1,32 @@
+{
+  "anchor": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8",
+  "id": "2026-12-08-8c3083",
+  "items": [
+    {
+      "item_id": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8",
+      "lede": "Tech company wants US Congress to pass sweeping laws by July 2027, saying \u2018bold action\u2019 needed to protect public AI is \u201cveering off course\u201d and \u201cslipping beyond our control\u201d, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest",
+      "outlet": "theguardian",
+      "published": "2026-12-08T14:22:39Z",
+      "title": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control\u2019",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+    },
+    {
+      "item_id": "f914bf3918cd1e0ecf497b5f25964e6dae1ecadb",
+      "lede": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-08T17:47:05Z",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+    },
+    {
+      "item_id": "4904b6c2b0b1d71050b02a53b846d7fdfa1046f2",
+      "lede": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-08T18:21:20Z",
+      "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

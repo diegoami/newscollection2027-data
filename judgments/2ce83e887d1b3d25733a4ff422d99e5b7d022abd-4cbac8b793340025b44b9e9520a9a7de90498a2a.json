@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+  "item_id_b": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd-4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "reason": "A is a Patch Tuesday overview, B is a separate specific Windows 10 extended security update release.",
+  "same_story": false
+}

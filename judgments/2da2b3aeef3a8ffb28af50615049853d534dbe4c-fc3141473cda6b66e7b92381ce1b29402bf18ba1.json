@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2da2b3aeef3a8ffb28af50615049853d534dbe4c",
+  "item_id_b": "fc3141473cda6b66e7b92381ce1b29402bf18ba1",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2da2b3aeef3a8ffb28af50615049853d534dbe4c-fc3141473cda6b66e7b92381ce1b29402bf18ba1",
+  "reason": "Both report Linus Torvalds's same remarks about relaxing over the holidays before the next kernel release.",
+  "same_story": true
+}

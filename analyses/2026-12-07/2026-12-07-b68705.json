@@ -1,0 +1,56 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "18fa20967b1ff0ecafd9466de44a26fef65f4292",
+          "outlet": "theguardian",
+          "quote": "Nvidia investor sues board for damages caused by rehiring Jensen Huang"
+        },
+        {
+          "item_id": "b8cb997f52c5d68ff8f4e64b78c88c7d8bd402e0",
+          "outlet": "tomshardware",
+          "quote": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement"
+        }
+      ],
+      "statement": "An investor sued Nvidia's board, alleging it breached fiduciary duties by rehiring Jensen Huang as CEO."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "b8cb997f52c5d68ff8f4e64b78c88c7d8bd402e0",
+          "outlet": "tomshardware",
+          "quote": "claiming he lied to the board for a year"
+        },
+        {
+          "item_id": "18fa20967b1ff0ecafd9466de44a26fef65f4292",
+          "outlet": "theguardian",
+          "quote": "Lawsuit also alleges Huang breached fiduciary duties by concealing relationship with Alice Huang"
+        }
+      ],
+      "statement": "The lawsuit alleges Huang lied to the board for a year and concealed his relationship with Alice Huang."
+    },
+    {
+      "id": "c3",
+      "sources": [
+        {
+          "item_id": "b8cb997f52c5d68ff8f4e64b78c88c7d8bd402e0",
+          "outlet": "tomshardware",
+          "quote": "claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes"
+        }
+      ],
+      "statement": "The complaint claims the board acted under pressure from the Trump administration and from Huang himself."
+    }
+  ],
+  "cluster_id": "2026-12-07-b68705",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Investor sues Nvidia's board over Jensen Huang's reinstatement as CEO",
+  "model": "claude-sonnet-5",
+  "summary": "An Nvidia investor filed a lawsuit against the company's board, alleging it breached fiduciary duties by rehiring Jensen Huang as CEO despite his affair with a tech executive and claiming the board acted under pressure from Huang and the Trump administration."
+}

@@ -1,0 +1,67 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "fc62cb2742f4d022457f30ef25d1d377b28dad9e",
+          "outlet": "theguardian",
+          "quote": "New York Times sues Elon Musk’s AI company for copyright infringement"
+        },
+        {
+          "item_id": "735d35294e09dc46c5d5a266202397ea17e30395",
+          "outlet": "techcrunch",
+          "quote": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work"
+        }
+      ],
+      "statement": "The New York Times sued Elon Musk's AI company over the alleged unauthorized use of its articles to train Grok."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "a6181803221e883bec54426ccc397b4c1371fad8",
+          "outlet": "engadget",
+          "quote": "The suit claims that Grok \"recites Times content verbatim.\""
+        }
+      ],
+      "statement": "The lawsuit claims Grok recites Times content verbatim."
+    },
+    {
+      "id": "c3",
+      "sources": [
+        {
+          "item_id": "fc62cb2742f4d022457f30ef25d1d377b28dad9e",
+          "outlet": "theguardian",
+          "quote": "seeks billions in damages"
+        },
+        {
+          "item_id": "6bc4b238dcdaa9895a039e8bc9b949afab921d80",
+          "outlet": "arstechnica",
+          "quote": "NYT wants all Grok models trained on its articles destroyed."
+        }
+      ],
+      "statement": "The suit seeks billions of dollars in damages and wants Grok models trained on Times articles destroyed."
+    },
+    {
+      "id": "c4",
+      "sources": [
+        {
+          "item_id": "735d35294e09dc46c5d5a266202397ea17e30395",
+          "outlet": "techcrunch",
+          "quote": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+        }
+      ],
+      "statement": "The Times had already filed similar lawsuits against OpenAI, Microsoft and Perplexity."
+    }
+  ],
+  "cluster_id": "2026-12-08-0628d1",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "New York Times sues Elon Musk's AI company over Grok training data",
+  "model": "claude-sonnet-5",
+  "summary": "The New York Times sued Elon Musk's AI company, alleging it trained the Grok chatbot on millions of the paper's articles without permission, that Grok recites Times content verbatim, and seeking billions of dollars in damages plus destruction of the trained models."
+}

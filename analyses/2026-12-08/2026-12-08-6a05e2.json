@@ -1,0 +1,61 @@
+{
+  "agreement": "conflicting",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+          "outlet": "bleepingcomputer",
+          "quote": "two zero-days exploited in attacks"
+        },
+        {
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "outlet": "zdnet",
+          "quote": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited"
+        }
+      ],
+      "statement": "Microsoft's December 2026 Patch Tuesday fixed zero-day vulnerabilities being exploited in attacks."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "outlet": "zdnet",
+          "quote": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes."
+        }
+      ],
+      "statement": "The release also added new Windows 11 features, including a better Search function."
+    }
+  ],
+  "cluster_id": "2026-12-08-6a05e2",
+  "cluster_version": 1,
+  "discrepancies": [
+    {
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "Outlets disagree sharply on the total number of vulnerabilities fixed in this Patch Tuesday: 1,541 flaws versus 1,329 Windows bugs.",
+      "kind": "number",
+      "quotes": [
+        {
+          "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+          "outlet": "bleepingcomputer",
+          "quote": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"
+        },
+        {
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "outlet": "zdnet",
+          "quote": "Microsoft patches 1,329 Windows bugs"
+        }
+      ],
+      "severity": "high"
+    }
+  ],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Microsoft's December Patch Tuesday fixes over a thousand flaws, two zero-days",
+  "model": "claude-sonnet-5",
+  "summary": "Microsoft's December 2026 Patch Tuesday addressed a large number of vulnerabilities including zero-days exploited in attacks, though outlets gave different totals for the number of flaws fixed."
+}

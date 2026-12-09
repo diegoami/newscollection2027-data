@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "71958755a55b7944ae82d244b0eb458ba52c82df",
+          "outlet": "theverge",
+          "quote": "officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free"
+        },
+        {
+          "item_id": "71958755a55b7944ae82d244b0eb458ba52c82df",
+          "outlet": "theverge",
+          "quote": "more than 40 open-source tools built on LightOS"
+        }
+      ],
+      "statement": "Light launched a Tool Library offering more than 40 free, open-source tools built on LightOS for the Light Phone."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "fefc54bcc58b5376808a51534b9cc3875fe76c56",
+          "outlet": "engadget",
+          "quote": "This includes an internet radio and NYC subway tracker."
+        }
+      ],
+      "statement": "The tools include an internet radio streamer and a New York City subway tracker."
+    }
+  ],
+  "cluster_id": "2026-12-07-2b7db7",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Light Phone launches app-store-like Tool Library with free open-source tools",
+  "model": "claude-sonnet-5",
+  "summary": "Light launched a Tool Library for the Light Phone that lets users add free, open-source tools built on LightOS, including internet radio streaming, a subway tracker, to-do lists and other utilities."
+}

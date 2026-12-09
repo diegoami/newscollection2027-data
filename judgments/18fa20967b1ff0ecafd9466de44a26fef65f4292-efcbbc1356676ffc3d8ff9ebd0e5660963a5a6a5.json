@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "18fa20967b1ff0ecafd9466de44a26fef65f4292",
+  "item_id_b": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "18fa20967b1ff0ecafd9466de44a26fef65f4292-efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+  "reason": "A reports the new shareholder lawsuit, B reports a separate stock drop and delayed SEC filing.",
+  "same_story": false
+}

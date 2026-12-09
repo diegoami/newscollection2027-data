@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "18fa20967b1ff0ecafd9466de44a26fef65f4292",
+  "item_id_b": "434865f20c096e592f02a603aa9906c836c72120",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "18fa20967b1ff0ecafd9466de44a26fef65f4292-434865f20c096e592f02a603aa9906c836c72120",
+  "reason": "B is an opinion/analysis piece on Huang's legal exposure generally, not a report of the specific lawsuit A covers.",
+  "same_story": false
+}

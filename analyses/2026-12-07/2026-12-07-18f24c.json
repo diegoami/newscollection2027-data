@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "2da2b3aeef3a8ffb28af50615049853d534dbe4c",
+          "outlet": "theregister",
+          "quote": "Kernel devs get a pre-Christmas deadline"
+        }
+      ],
+      "statement": "Torvalds set a pre-Christmas deadline for the next kernel release."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "2da2b3aeef3a8ffb28af50615049853d534dbe4c",
+          "outlet": "theregister",
+          "quote": "drag my feet"
+        },
+        {
+          "item_id": "fc3141473cda6b66e7b92381ce1b29402bf18ba1",
+          "outlet": "zdnet",
+          "quote": "I expect everybody to relax over the holidays. Including me."
+        }
+      ],
+      "statement": "Torvalds said he does not plan to rush and expects everyone, including himself, to relax over the holidays."
+    }
+  ],
+  "cluster_id": "2026-12-07-18f24c",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Linus Torvalds says he will relax over the holidays before next kernel",
+  "model": "claude-sonnet-5",
+  "summary": "Linus Torvalds set a pre-Christmas deadline for the next kernel but said he plans to take it easy over the holidays rather than rush, telling developers he expects everyone, including himself, to relax."
+}

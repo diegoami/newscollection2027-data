@@ -1,0 +1,24 @@
+{
+  "anchor": "a9d65433bdb5eafe41ea018c1b7224306026d612",
+  "id": "2026-12-08-372fe3",
+  "items": [
+    {
+      "item_id": "a9d65433bdb5eafe41ea018c1b7224306026d612",
+      "lede": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers.",
+      "outlet": "tomshardware",
+      "published": "2026-12-08T13:57:43Z",
+      "title": "AI data centers will add an average of $300 to the cost of new cars next year",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram"
+    },
+    {
+      "item_id": "2856f9b624bb40a6dc3a3405f21ebb647a9fa878",
+      "lede": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+      "outlet": "arstechnica",
+      "published": "2026-12-08T17:53:05Z",
+      "title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

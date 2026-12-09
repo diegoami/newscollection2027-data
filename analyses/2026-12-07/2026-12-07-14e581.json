@@ -1,0 +1,66 @@
+{
+  "agreement": "partial",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "c6efc0618c9c44f4ef5c369b1f33906e567b7216",
+          "outlet": "theverge",
+          "quote": "Amazon's new Author Notes feature shows comments from the author in your Kindle books, like their favorite quotes or their inspiration for a scene"
+        },
+        {
+          "item_id": "f4bbbd8a0942791a2d762cc5c30dea5e7f5e55ba",
+          "outlet": "engadget",
+          "quote": "Think directors' commentaries in films, but for your ebooks."
+        }
+      ],
+      "statement": "Amazon's new Author Notes feature shows authors' comments inside Kindle books, similar to a film director's commentary."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "601addd4e425d3d7c8f60b565d862f2f55dc3ca6",
+          "outlet": "techcrunch",
+          "quote": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature"
+        },
+        {
+          "item_id": "c6efc0618c9c44f4ef5c369b1f33906e567b7216",
+          "outlet": "theverge",
+          "quote": "Verity by Colleen Hoover"
+        }
+      ],
+      "statement": "Colleen Hoover is among the authors already using Author Notes."
+    }
+  ],
+  "cluster_id": "2026-12-07-14e581",
+  "cluster_version": 1,
+  "discrepancies": [
+    {
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "One outlet describes the feature as already available to authors, the other frames it as still in beta testing.",
+      "kind": "framing",
+      "quotes": [
+        {
+          "item_id": "f4bbbd8a0942791a2d762cc5c30dea5e7f5e55ba",
+          "outlet": "engadget",
+          "quote": "Amazon is beta testing Author Notes in the Kindle app"
+        },
+        {
+          "item_id": "601addd4e425d3d7c8f60b565d862f2f55dc3ca6",
+          "outlet": "techcrunch",
+          "quote": "authors embracing Kindle’s new Author Notes feature"
+        }
+      ],
+      "severity": "low"
+    }
+  ],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Amazon adds author commentary feature called Author Notes to Kindle",
+  "model": "claude-sonnet-5",
+  "summary": "Amazon introduced Author Notes, a Kindle feature that shows authors' own comments inside their books, such as favorite quotes or inspiration for a scene, with authors including Colleen Hoover already using it."
+}

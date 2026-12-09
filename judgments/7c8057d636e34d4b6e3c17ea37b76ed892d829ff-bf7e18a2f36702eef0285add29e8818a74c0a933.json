@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "7c8057d636e34d4b6e3c17ea37b76ed892d829ff",
+  "item_id_b": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "7c8057d636e34d4b6e3c17ea37b76ed892d829ff-bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "reason": "A covers the Dec 4 Senate hearing itself, B covers Teter's testimony released days later with no new development named.",
+  "same_story": false
+}

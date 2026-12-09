@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "item_id_b": "d3ffce54da1b704e848d3881827c3cb45afea86e",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bf7e18a2f36702eef0285add29e8818a74c0a933-d3ffce54da1b704e848d3881827c3cb45afea86e",
+  "reason": "Both report Tim Teter's congressional testimony about Nvidia and Jensen Huang, released around the same time.",
+  "same_story": true
+}

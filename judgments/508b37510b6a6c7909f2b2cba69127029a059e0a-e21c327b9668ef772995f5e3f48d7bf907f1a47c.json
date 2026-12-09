@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "508b37510b6a6c7909f2b2cba69127029a059e0a",
+  "item_id_b": "e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "508b37510b6a6c7909f2b2cba69127029a059e0a-e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+  "reason": "B's auto-off sleep feature is one of the same Fitbit Edge update's four new features reported in A.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+  "item_id_b": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2084b90dfc7060d33716421c2dbce700d2e5d942-2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+  "reason": "Both are overview reports of Microsoft's December 2026 Patch Tuesday release, disagreeing on the total vulnerability count (1,329 vs 1,541).",
+  "same_story": true
+}

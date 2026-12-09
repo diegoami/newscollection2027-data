@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "434865f20c096e592f02a603aa9906c836c72120",
+  "item_id_b": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "434865f20c096e592f02a603aa9906c836c72120-bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "reason": "A is an opinion/analysis piece on Huang's overall legal exposure, not a report of Teter's specific testimony in B.",
+  "same_story": false
+}

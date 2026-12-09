@@ -17,8 +17,16 @@
       "published": "2026-12-07T14:18:44Z",
       "title": "LG\u2019s battery business resumes partial production after cyberattack",
       "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+    },
+    {
+      "item_id": "cc94864bdd52d73a61afc5e2a036aa20bbad1480",
+      "lede": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-07T20:30:40Z",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

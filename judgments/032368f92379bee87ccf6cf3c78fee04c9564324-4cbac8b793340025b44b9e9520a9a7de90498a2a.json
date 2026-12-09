@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "032368f92379bee87ccf6cf3c78fee04c9564324",
+  "item_id_b": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "032368f92379bee87ccf6cf3c78fee04c9564324-4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "reason": "Separate Patch Tuesday updates for different Windows versions (Windows 11 cumulative update vs Windows 10 extended security update).",
+  "same_story": false
+}

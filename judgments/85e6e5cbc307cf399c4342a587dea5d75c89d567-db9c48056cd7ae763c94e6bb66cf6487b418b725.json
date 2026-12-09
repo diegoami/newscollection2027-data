@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "85e6e5cbc307cf399c4342a587dea5d75c89d567",
+  "item_id_b": "db9c48056cd7ae763c94e6bb66cf6487b418b725",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "85e6e5cbc307cf399c4342a587dea5d75c89d567-db9c48056cd7ae763c94e6bb66cf6487b418b725",
+  "reason": "CISA's mitigation order is the response to the same Exchange Server zero-day Microsoft disclosed a day earlier.",
+  "same_story": true
+}

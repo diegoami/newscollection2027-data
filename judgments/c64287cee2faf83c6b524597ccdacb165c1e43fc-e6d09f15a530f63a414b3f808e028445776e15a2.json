@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "c64287cee2faf83c6b524597ccdacb165c1e43fc",
+  "item_id_b": "e6d09f15a530f63a414b3f808e028445776e15a2",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "c64287cee2faf83c6b524597ccdacb165c1e43fc-e6d09f15a530f63a414b3f808e028445776e15a2",
+  "reason": "Both report the same Game Informer Vault eBay auction, its takedown and its return to $100 million.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "item_id_b": "ffa135ab94c2fa2e4f93b71e6847354a8c6c4bc3",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bf7e18a2f36702eef0285add29e8818a74c0a933-ffa135ab94c2fa2e4f93b71e6847354a8c6c4bc3",
+  "reason": "A covers Teter's testimony on export-control compliance generally, B covers a separate, more specific claim about a secret Nvidia-China regulator deal.",
+  "same_story": false
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+  "item_id_b": "5263b1aade398c147b3d91de0569094a0f6b693e",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e-5263b1aade398c147b3d91de0569094a0f6b693e",
+  "reason": "Both report Australia Post's data breach affecting 5 million customers.",
+  "same_story": true
+}

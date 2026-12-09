@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+  "item_id_b": "da2505447e32ea5fe17b303265b3ab6690310ae2",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bf7e18a2f36702eef0285add29e8818a74c0a933-da2505447e32ea5fe17b303265b3ab6690310ae2",
+  "reason": "B is a Dec 4 opinion column on Huang's hearing performance, a different event and different piece than Teter's later testimony in A.",
+  "same_story": false
+}

@@ -1,0 +1,45 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+          "outlet": "bleepingcomputer",
+          "quote": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers"
+        },
+        {
+          "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+          "outlet": "bleepingcomputer",
+          "quote": "HashiCorp GitHub breach exposes keys used to publish software"
+        }
+      ],
+      "statement": "Hackers compromised HashiCorp's GitHub bot accounts and ran credential-stealing workflows across Vault and Terraform provider repositories."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+          "outlet": "bleepingcomputer",
+          "quote": "likely stealing release-signing credentials"
+        },
+        {
+          "item_id": "da2a59db87c3d9e909529f8339385621afa92837",
+          "outlet": "theregister",
+          "quote": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears"
+        }
+      ],
+      "statement": "The breach likely stole release-signing credentials, leading researchers to urge users to delay upgrades."
+    }
+  ],
+  "cluster_id": "2026-12-07-82efe2",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "HashiCorp GitHub breach exposes keys used to sign and publish software",
+  "model": "claude-sonnet-5",
+  "summary": "Hackers compromised HashiCorp bot accounts on GitHub to run credential-stealing workflows across repositories including Vault and Terraform providers, likely stealing release-signing credentials, prompting researchers to urge users to pause upgrades."
+}

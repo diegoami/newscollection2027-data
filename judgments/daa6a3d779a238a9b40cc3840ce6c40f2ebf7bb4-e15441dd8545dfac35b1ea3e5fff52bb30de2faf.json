@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "daa6a3d779a238a9b40cc3840ce6c40f2ebf7bb4",
+  "item_id_b": "e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "daa6a3d779a238a9b40cc3840ce6c40f2ebf7bb4-e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+  "reason": "Both report the release of NASA's first Roman Space Telescope images.",
+  "same_story": true
+}

@@ -1,0 +1,51 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+          "outlet": "wired",
+          "quote": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls."
+        },
+        {
+          "item_id": "d3ffce54da1b704e848d3881827c3cb45afea86e",
+          "outlet": "bbc-technology",
+          "quote": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair."
+        }
+      ],
+      "statement": "Nvidia's top lawyer Tim Teter gave congressional testimony addressing the Jensen Huang matter."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "bf7e18a2f36702eef0285add29e8818a74c0a933",
+          "outlet": "wired",
+          "quote": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight"
+        }
+      ],
+      "statement": "Teter's account of Nvidia's export-control compliance efforts was more cautious than Huang's."
+    },
+    {
+      "id": "c3",
+      "sources": [
+        {
+          "item_id": "d3ffce54da1b704e848d3881827c3cb45afea86e",
+          "outlet": "bbc-technology",
+          "quote": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy"
+        }
+      ],
+      "statement": "Teter detailed finding out about Huang's affair with a tech executive suspected of ties to a spy agency, calling it 'not good'."
+    }
+  ],
+  "cluster_id": "2026-12-08-90860b",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Nvidia's top lawyer gives congressional testimony on Huang affair and export controls",
+  "model": "claude-sonnet-5",
+  "summary": "Nvidia's top lawyer Tim Teter gave congressional testimony, released this week, offering a more cautious account than Jensen Huang of the company's export-control compliance efforts and revealing how he learned of Huang's affair with a tech executive suspected of ties to Chinese intelligence."
+}

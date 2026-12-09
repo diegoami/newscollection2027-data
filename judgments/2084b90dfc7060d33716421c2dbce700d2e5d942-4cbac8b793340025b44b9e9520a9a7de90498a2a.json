@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+  "item_id_b": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2084b90dfc7060d33716421c2dbce700d2e5d942-4cbac8b793340025b44b9e9520a9a7de90498a2a",
+  "reason": "A is a general Patch Tuesday roundup about Windows 11 bugs while B is specifically about the separate Windows 10 extended security update.",
+  "same_story": false
+}

@@ -1,0 +1,45 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "dc67830f29270242c314bb20b84e5e39c90d22dc",
+          "outlet": "bleepingcomputer",
+          "quote": "Woolworths shuts down website, online shopping after new breach"
+        },
+        {
+          "item_id": "dc67830f29270242c314bb20b84e5e39c90d22dc",
+          "outlet": "bleepingcomputer",
+          "quote": "has shut down its website and online shopping after a new security breach"
+        }
+      ],
+      "statement": "Woolworths shut down its website and online shopping after a new security breach."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "d35823b3e7aac612173ffcf6c66224295b281e2c",
+          "outlet": "theregister",
+          "quote": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’"
+        },
+        {
+          "item_id": "d35823b3e7aac612173ffcf6c66224295b281e2c",
+          "outlet": "theregister",
+          "quote": "still open following loyalty scheme data breach, but now all e-commerce is down"
+        }
+      ],
+      "statement": "The company said it saw criminal activity across additional systems beyond the earlier loyalty-scheme breach."
+    }
+  ],
+  "cluster_id": "2026-12-08-e79598",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Woolworths takes itself offline after new security breach",
+  "model": "claude-sonnet-5",
+  "summary": "Australian supermarket chain Woolworths shut down its website and online shopping after detecting criminal activity across additional systems, in a breach separate from an earlier loyalty-scheme data breach."
+}

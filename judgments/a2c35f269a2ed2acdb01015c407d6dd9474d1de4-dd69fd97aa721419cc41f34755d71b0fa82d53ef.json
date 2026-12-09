@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
+  "item_id_b": "dd69fd97aa721419cc41f34755d71b0fa82d53ef",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4-dd69fd97aa721419cc41f34755d71b0fa82d53ef",
+  "reason": "Both report the same DOJ indictment linking a Megaspeed executive to Nvidia chip smuggling to China.",
+  "same_story": true
+}

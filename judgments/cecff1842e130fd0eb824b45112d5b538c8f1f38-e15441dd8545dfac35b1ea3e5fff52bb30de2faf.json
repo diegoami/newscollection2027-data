@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "cecff1842e130fd0eb824b45112d5b538c8f1f38",
+  "item_id_b": "e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "cecff1842e130fd0eb824b45112d5b538c8f1f38-e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+  "reason": "Both report the release of NASA's first Roman Space Telescope calibration images.",
+  "same_story": true
+}

@@ -1,0 +1,40 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "a9d65433bdb5eafe41ea018c1b7224306026d612",
+          "outlet": "tomshardware",
+          "quote": "AI data centers will add an average of $300 to the cost of new cars next year"
+        }
+      ],
+      "statement": "AI data center chip demand is projected to add an average of $300 to the cost of new cars next year."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "a9d65433bdb5eafe41ea018c1b7224306026d612",
+          "outlet": "tomshardware",
+          "quote": "Car makers are spending millions of dollars and scrambling to source vital components being consumed by AI data centers."
+        },
+        {
+          "item_id": "2856f9b624bb40a6dc3a3405f21ebb647a9fa878",
+          "outlet": "arstechnica",
+          "quote": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers."
+        }
+      ],
+      "statement": "Automakers are spending heavily and scrambling to source the components being consumed by AI data centers."
+    }
+  ],
+  "cluster_id": "2026-12-08-372fe3",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "AI data center chip demand will add about $300 to new car prices",
+  "model": "claude-sonnet-5",
+  "summary": "A report found that AI data centers' demand for semiconductors and memory chips will add an average of $300 to the cost of new cars next year, as automakers spend heavily and scramble to source components caught up in the shortage."
+}

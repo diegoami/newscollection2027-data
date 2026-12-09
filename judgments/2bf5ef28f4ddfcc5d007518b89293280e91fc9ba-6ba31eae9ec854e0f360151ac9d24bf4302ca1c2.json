@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2bf5ef28f4ddfcc5d007518b89293280e91fc9ba",
+  "item_id_b": "6ba31eae9ec854e0f360151ac9d24bf4302ca1c2",
+  "judged_at": "2026-12-09T02:10:34Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2bf5ef28f4ddfcc5d007518b89293280e91fc9ba-6ba31eae9ec854e0f360151ac9d24bf4302ca1c2",
+  "reason": "Both report Google's Nano Banana 3 launch, highlighting different features of the same announcement.",
+  "same_story": true
+}

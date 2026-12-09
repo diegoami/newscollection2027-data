@@ -1,0 +1,24 @@
+{
+  "anchor": "e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+  "id": "2026-12-07-c7baeb",
+  "items": [
+    {
+      "item_id": "e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+      "lede": "The Fitbit Edge will now turn off its display when it detects you're asleep, disabling calls, notifications, and its tilt-to-wake feature automatically. \"Auto bedtime mode\" first appeared with the Pixel Watch 3 and will allow you to doze off without creating a dedicated sleep schedule or adjusting any settings. This feature is rolling out as [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-07T21:06:34Z",
+      "title": "The Fitbit Edge will now automatically turn off its screen when you\u2019re asleep",
+      "url": "https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update"
+    },
+    {
+      "item_id": "508b37510b6a6c7909f2b2cba69127029a059e0a",
+      "lede": "The fitness tracker\u2019s first big update brings better workout controls, automatic sleep detection, improved always-on displays, and notifications.",
+      "outlet": "zdnet",
+      "published": "2026-12-08T16:49:34Z",
+      "title": "Your Fitbit Edge just got 4 new features \u2013 how to grab the update",
+      "url": "https://www.zdnet.com/tech/fitbit-edge-update-smarter-workout-bedtime-mode/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

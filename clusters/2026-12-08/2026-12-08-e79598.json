@@ -1,0 +1,24 @@
+{
+  "anchor": "d35823b3e7aac612173ffcf6c66224295b281e2c",
+  "id": "2026-12-08-e79598",
+  "items": [
+    {
+      "item_id": "d35823b3e7aac612173ffcf6c66224295b281e2c",
+      "lede": "Woolworths\u2019 Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
+      "outlet": "theregister",
+      "published": "2026-12-08T07:53:55Z",
+      "title": "Supermarket chain takes itself offline after seeing criminal activity \u2018across additional systems\u2019",
+      "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202"
+    },
+    {
+      "item_id": "dc67830f29270242c314bb20b84e5e39c90d22dc",
+      "lede": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-08T08:38:40Z",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

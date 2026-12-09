@@ -1,0 +1,45 @@
+{
+  "agreement": "full",
+  "backend": "claude_code",
+  "claims": [
+    {
+      "id": "c1",
+      "sources": [
+        {
+          "item_id": "e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+          "outlet": "theverge",
+          "quote": "The Fitbit Edge will now automatically turn off its screen when you’re asleep"
+        },
+        {
+          "item_id": "e21c327b9668ef772995f5e3f48d7bf907f1a47c",
+          "outlet": "theverge",
+          "quote": "disabling calls, notifications, and its tilt-to-wake feature automatically"
+        }
+      ],
+      "statement": "The Fitbit Edge now automatically turns off its screen and disables notifications when it detects the wearer is asleep."
+    },
+    {
+      "id": "c2",
+      "sources": [
+        {
+          "item_id": "508b37510b6a6c7909f2b2cba69127029a059e0a",
+          "outlet": "zdnet",
+          "quote": "Your Fitbit Edge just got 4 new features – how to grab the update"
+        },
+        {
+          "item_id": "508b37510b6a6c7909f2b2cba69127029a059e0a",
+          "outlet": "zdnet",
+          "quote": "brings better workout controls, automatic sleep detection, improved always-on displays, and notifications"
+        }
+      ],
+      "statement": "The sleep-detection feature is part of a broader update that also brings better workout controls and improved always-on displays."
+    }
+  ],
+  "cluster_id": "2026-12-07-c7baeb",
+  "cluster_version": 1,
+  "discrepancies": [],
+  "generated_at": "2026-12-09T02:12:42Z",
+  "headline": "Fitbit Edge update adds auto bedtime mode and other new features",
+  "model": "claude-sonnet-5",
+  "summary": "Fitbit rolled out an update to the Fitbit Edge that automatically turns off its screen and disables notifications when it detects the wearer is asleep, as part of a wider update adding workout controls and other features."
+}

@@ -1,0 +1,48 @@
+{
+  "anchor": "e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+  "id": "2026-12-07-c1f4ca",
+  "items": [
+    {
+      "item_id": "e15441dd8545dfac35b1ea3e5fff52bb30de2faf",
+      "lede": "Some astronomers were brought to tears by the new images, which they say show how \u201cextraordinarily beautiful the universe really is.\u201d",
+      "outlet": "wired",
+      "published": "2026-12-07T21:50:54Z",
+      "title": "NASA\u2019s First Roman Space Telescope Images Usher in New Era of Astronomy",
+      "url": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"
+    },
+    {
+      "item_id": "615c88c041f5d6ee2820cab73c3d932cad5ac930",
+      "lede": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-07T23:46:01Z",
+      "title": "Here are the first photos from NASA\u2019s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+    },
+    {
+      "item_id": "74974d2609d92d745f47a521594b50fa31108890",
+      "lede": "NASA originally said that there likely wouldn't be images to share until 2027, so today's release is a welcome surprise.",
+      "outlet": "engadget",
+      "published": "2026-12-08T00:01:40Z",
+      "title": "The first images from the Nancy Grace Roman Space Telescope are incredible",
+      "url": "https://www.engadget.com/2338864/the-first-images-from-the-nancy-grace-roman-space-telescope-are-incredible/"
+    },
+    {
+      "item_id": "daa6a3d779a238a9b40cc3840ce6c40f2ebf7bb4",
+      "lede": "\"I think you'll just be left in a state of wonder at what is out there.\"",
+      "outlet": "arstechnica",
+      "published": "2026-12-08T02:25:21Z",
+      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+      "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    },
+    {
+      "item_id": "cecff1842e130fd0eb824b45112d5b538c8f1f38",
+      "lede": "First set of snaps come during calibration of L2 observatory",
+      "outlet": "theregister",
+      "published": "2026-12-08T06:14:56Z",
+      "title": "NASA\u2019s Nancy Grace Roman Space Telescope already works really, really, well",
+      "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
