@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "dfc49212c98e4535dc82daa94a2e9ec9dd3aa4d2",
+    "lede": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:26:09Z",
+    "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+  },
+  "b": {
+    "item_id": "ec4d3306f132410f40408b7d4219a506e76ebc68",
+    "lede": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:11:08Z",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  "score": 0.581979
+}

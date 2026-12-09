@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27bfce7b1d8fded58036d64c7c155ff3cb8a3384",
+    "lede": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:00:37Z",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  "b": {
+    "item_id": "db9c48056cd7ae763c94e6bb66cf6487b418b725",
+    "lede": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T08:30:41Z",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.715688
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0ea8f623b9d82e4b65fa705782844a2c9acebff7",
+    "lede": "MiniMax says its M4 model on Huawei\u2019s Ascend 950DT matches rival models on Nvidia\u2019s GB300 at 1,589 tokens per second per chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-07T15:00:00Z",
+    "title": "MiniMax says its M4 model on Huawei\u2019s Ascend 950DT matches rivals on Nvidia\u2019s GB300 in tokens per chip",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits"
+  },
+  "b": {
+    "item_id": "bf6bad898912a338d3bcf6197dfea23d7a6b6308",
+    "lede": "MiniMax open-sourced MFlashKV, software that lets Nvidia GPUs and Huawei Ascend 950 chips read and write NVMe SSD blocks themselves.",
+    "outlet": "tomshardware",
+    "published": "2026-12-09T13:00:00Z",
+    "title": "MiniMax open-sources MFlashKV, software that lets AI chips read SSDs directly",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/chinese-ai-lab-open-sources-method-to-offload-ai-memory-bottleneck-from-hbm-to-ssds-minimaxs-mflashkv-allows-company-to-retain-performance-similar-to-hbm-at-176x-lower-cost"
+  },
+  "score": 0.584416
+}

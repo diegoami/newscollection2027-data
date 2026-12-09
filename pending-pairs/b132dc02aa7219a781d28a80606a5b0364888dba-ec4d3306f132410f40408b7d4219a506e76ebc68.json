@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b132dc02aa7219a781d28a80606a5b0364888dba",
+    "lede": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T19:05:08Z",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+  },
+  "b": {
+    "item_id": "ec4d3306f132410f40408b7d4219a506e76ebc68",
+    "lede": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:11:08Z",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  "score": 0.582166
+}

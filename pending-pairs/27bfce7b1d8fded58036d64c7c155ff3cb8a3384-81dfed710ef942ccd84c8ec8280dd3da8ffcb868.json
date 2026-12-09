@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27bfce7b1d8fded58036d64c7c155ff3cb8a3384",
+    "lede": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:00:37Z",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  "b": {
+    "item_id": "81dfed710ef942ccd84c8ec8280dd3da8ffcb868",
+    "lede": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T15:52:58Z",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  "score": 0.671537
+}

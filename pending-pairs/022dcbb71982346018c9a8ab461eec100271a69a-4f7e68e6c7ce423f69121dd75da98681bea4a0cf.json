@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "022dcbb71982346018c9a8ab461eec100271a69a",
+    "lede": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T23:05:10Z",
+    "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  "b": {
+    "item_id": "4f7e68e6c7ce423f69121dd75da98681bea4a0cf",
+    "lede": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T18:25:28Z",
+    "title": "HashiCorp GitHub breach exposes keys used to publish software",
+    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  "score": 0.680546
+}

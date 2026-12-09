@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "c85185f570363ad8837d61b926da250aca98a1c0",
+    "lede": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:57:15Z",
+    "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+    "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+  },
+  "b": {
+    "item_id": "cf2ee3bf2ebd80720d0118f2c80455e582aff745",
+    "lede": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T22:15:18Z",
+    "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+  },
+  "score": 0.601979
+}

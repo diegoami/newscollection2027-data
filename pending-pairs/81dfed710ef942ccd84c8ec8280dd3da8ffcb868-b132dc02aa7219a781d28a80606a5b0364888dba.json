@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "81dfed710ef942ccd84c8ec8280dd3da8ffcb868",
+    "lede": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T15:52:58Z",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  "b": {
+    "item_id": "b132dc02aa7219a781d28a80606a5b0364888dba",
+    "lede": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T19:05:08Z",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+  },
+  "score": 0.638809
+}

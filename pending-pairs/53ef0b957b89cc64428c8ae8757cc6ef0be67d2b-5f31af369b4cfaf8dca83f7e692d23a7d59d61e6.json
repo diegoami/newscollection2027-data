@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "53ef0b957b89cc64428c8ae8757cc6ef0be67d2b",
+    "lede": "Should you delay Windows updates after a bad patch? Pausing briefly is okay, but skipping them leaves known exploits open and risks app and driver problems.",
+    "outlet": "engadget",
+    "published": "2026-12-07T14:15:00Z",
+    "title": "Why you shouldn't delay your Windows updates (and what can happen if you do)",
+    "url": "https://www.engadget.com/2335143/why-shouldnt-delay-windows-updates/"
+  },
+  "b": {
+    "item_id": "5f31af369b4cfaf8dca83f7e692d23a7d59d61e6",
+    "lede": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T11:56:28Z",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  "score": 0.580529
+}

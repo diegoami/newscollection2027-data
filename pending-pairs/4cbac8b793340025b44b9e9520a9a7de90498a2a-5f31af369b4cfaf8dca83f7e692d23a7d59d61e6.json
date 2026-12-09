@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+    "lede": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:55:16Z",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  "b": {
+    "item_id": "5f31af369b4cfaf8dca83f7e692d23a7d59d61e6",
+    "lede": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T11:56:28Z",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  "score": 0.729591
+}

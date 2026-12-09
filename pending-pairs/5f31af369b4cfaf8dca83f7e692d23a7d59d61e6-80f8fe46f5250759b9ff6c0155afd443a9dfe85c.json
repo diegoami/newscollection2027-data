@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5f31af369b4cfaf8dca83f7e692d23a7d59d61e6",
+    "lede": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T11:56:28Z",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  "b": {
+    "item_id": "80f8fe46f5250759b9ff6c0155afd443a9dfe85c",
+    "lede": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:44:22Z",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  "score": 0.85625
+}

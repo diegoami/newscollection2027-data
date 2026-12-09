@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "80f8fe46f5250759b9ff6c0155afd443a9dfe85c",
+    "lede": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:44:22Z",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  "b": {
+    "item_id": "b68409c2c4968eded4bb0dcf97fdc09690d98f5d",
+    "lede": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-06T14:00:00Z",
+    "title": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux",
+    "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
+  },
+  "score": 0.577681
+}

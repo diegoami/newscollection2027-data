@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+    "lede": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "outlet": "zdnet",
+    "published": "2026-12-08T19:33:36Z",
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+  },
+  "b": {
+    "item_id": "80f8fe46f5250759b9ff6c0155afd443a9dfe85c",
+    "lede": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:44:22Z",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  "score": 0.633678
+}

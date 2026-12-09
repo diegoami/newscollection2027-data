@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "af6bbfa027ecd5ce1f58c326698c8f1fa9114396",
+    "lede": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T17:23:14Z",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  "b": {
+    "item_id": "ec4d3306f132410f40408b7d4219a506e76ebc68",
+    "lede": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:11:08Z",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  "score": 0.587223
+}

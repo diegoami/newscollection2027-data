@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b132dc02aa7219a781d28a80606a5b0364888dba",
+    "lede": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T19:05:08Z",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+  },
+  "b": {
+    "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+    "lede": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T14:56:14Z",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  "score": 0.597948
+}
