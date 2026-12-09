@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+    "lede": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-05T19:49:32Z",
+    "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  "b": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "score": 0.586301
+}

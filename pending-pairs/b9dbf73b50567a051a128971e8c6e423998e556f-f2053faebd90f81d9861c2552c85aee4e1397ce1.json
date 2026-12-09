@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b9dbf73b50567a051a128971e8c6e423998e556f",
+    "lede": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude\u2019s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted",
+    "outlet": "theguardian",
+    "published": "2026-12-08T22:37:46Z",
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+  },
+  "b": {
+    "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1",
+    "lede": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-05T20:56:26Z",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+  },
+  "score": 0.603677
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0c74f7b722d83b2b13354ac6df8ba8d88726b635",
+    "lede": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T19:45:07Z",
+    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+  },
+  "b": {
+    "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026",
+    "lede": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+    "outlet": "engadget",
+    "published": "2026-12-08T22:55:09Z",
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+  },
+  "score": 0.615807
+}

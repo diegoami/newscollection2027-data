@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+    "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T06:36:58Z",
+    "title": "Anthropic blocks Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+  },
+  "b": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "score": 0.648448
+}

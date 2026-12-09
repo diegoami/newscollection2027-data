@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+    "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:56:57Z",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  "b": {
+    "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+    "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T06:36:58Z",
+    "title": "Anthropic blocks Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+  },
+  "score": 0.573745
+}

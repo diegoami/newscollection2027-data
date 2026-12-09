@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026",
+    "lede": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+    "outlet": "engadget",
+    "published": "2026-12-08T22:55:09Z",
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+  },
+  "b": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "score": 0.661117
+}

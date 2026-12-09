@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+    "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:56:57Z",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  "b": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "score": 0.792109
+}

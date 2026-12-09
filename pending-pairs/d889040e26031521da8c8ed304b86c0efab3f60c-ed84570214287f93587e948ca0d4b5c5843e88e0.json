@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+    "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:56:57Z",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  "b": {
+    "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+    "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+    "outlet": "theguardian",
+    "published": "2026-12-05T19:15:21Z",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+  },
+  "score": 0.625831
+}

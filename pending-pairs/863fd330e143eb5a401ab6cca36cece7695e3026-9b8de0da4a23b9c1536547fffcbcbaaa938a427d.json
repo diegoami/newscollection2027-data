@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026",
+    "lede": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+    "outlet": "engadget",
+    "published": "2026-12-08T22:55:09Z",
+    "title": "Anthropic bans using Claude to break widely used cryptography",
+    "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+  },
+  "b": {
+    "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+    "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T19:29:11Z",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  "score": 0.604053
+}

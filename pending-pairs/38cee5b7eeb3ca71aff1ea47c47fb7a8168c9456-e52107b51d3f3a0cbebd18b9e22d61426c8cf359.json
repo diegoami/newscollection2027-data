@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456",
+    "lede": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+    "outlet": "engadget",
+    "published": "2026-12-05T19:44:38Z",
+    "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+  },
+  "b": {
+    "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+    "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T06:36:58Z",
+    "title": "Anthropic blocks Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+  },
+  "score": 0.60761
+}

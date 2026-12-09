@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "b": {
+    "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+    "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+    "outlet": "theguardian",
+    "published": "2026-12-05T19:15:21Z",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+  },
+  "score": 0.684515
+}

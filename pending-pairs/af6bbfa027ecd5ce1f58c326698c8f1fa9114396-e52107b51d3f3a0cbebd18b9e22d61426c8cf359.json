@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "af6bbfa027ecd5ce1f58c326698c8f1fa9114396",
+    "lede": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-06T17:23:14Z",
+    "title": "FBI urges automated defenses against AI-powered cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  "b": {
+    "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+    "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T06:36:58Z",
+    "title": "Anthropic blocks Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+  },
+  "score": 0.637296
+}

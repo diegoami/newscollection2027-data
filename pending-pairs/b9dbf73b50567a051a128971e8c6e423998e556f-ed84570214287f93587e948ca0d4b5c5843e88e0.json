@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b9dbf73b50567a051a128971e8c6e423998e556f",
+    "lede": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude\u2019s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted",
+    "outlet": "theguardian",
+    "published": "2026-12-08T22:37:46Z",
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+  },
+  "b": {
+    "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0",
+    "lede": "The move comes after testing revealed weaknesses \u2060in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation \u2060of safeguards on their commercially available and internal AI models to prevent them from \u2060being used to \u2060attack \u200bthe cryptography that protects the internet. The move comes after the companies in testing discovered weaknesses \u2060in",
+    "outlet": "theguardian",
+    "published": "2026-12-05T19:15:21Z",
+    "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+    "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+  },
+  "score": 0.602064
+}

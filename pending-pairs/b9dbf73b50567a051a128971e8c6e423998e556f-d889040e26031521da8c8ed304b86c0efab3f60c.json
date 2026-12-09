@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b9dbf73b50567a051a128971e8c6e423998e556f",
+    "lede": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude\u2019s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted",
+    "outlet": "theguardian",
+    "published": "2026-12-08T22:37:46Z",
+    "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+    "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+  },
+  "b": {
+    "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+    "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:56:57Z",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  "score": 0.605637
+}

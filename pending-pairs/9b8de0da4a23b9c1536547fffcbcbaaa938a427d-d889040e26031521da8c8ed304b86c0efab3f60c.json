@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d",
+    "lede": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-05T19:29:11Z",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  "b": {
+    "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+    "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T22:56:57Z",
+    "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  "score": 0.672711
+}

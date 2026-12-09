@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456",
+    "lede": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
+    "outlet": "engadget",
+    "published": "2026-12-05T19:44:38Z",
+    "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+    "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+  },
+  "b": {
+    "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+    "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-08T21:31:00Z",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+  },
+  "score": 0.648406
+}
