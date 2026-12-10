@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "969bf6af002b9e01c2a80e5904393dbac4ffebf9",
+    "lede": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption .",
+    "outlet": "theguardian",
+    "published": "2026-12-07T13:16:42Z",
+    "title": "AI is raising concerns over digital security: tell us how you are responding",
+    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding"
+  },
+  "b": {
+    "item_id": "c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b",
+    "lede": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T09:44:22Z",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.597942
+}

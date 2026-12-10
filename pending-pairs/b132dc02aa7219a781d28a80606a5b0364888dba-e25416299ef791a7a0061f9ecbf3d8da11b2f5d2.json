@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b132dc02aa7219a781d28a80606a5b0364888dba",
+    "lede": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T19:05:08Z",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+  },
+  "b": {
+    "item_id": "e25416299ef791a7a0061f9ecbf3d8da11b2f5d2",
+    "lede": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T07:35:31Z",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  "score": 0.582736
+}

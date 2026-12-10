@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+    "lede": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:55:16Z",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  "b": {
+    "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7",
+    "lede": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T08:40:20Z",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  "score": 0.715308
+}

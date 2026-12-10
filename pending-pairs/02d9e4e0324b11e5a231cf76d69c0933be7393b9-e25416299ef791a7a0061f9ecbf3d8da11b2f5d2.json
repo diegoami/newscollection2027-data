@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "02d9e4e0324b11e5a231cf76d69c0933be7393b9",
+    "lede": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T15:01:11Z",
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+  },
+  "b": {
+    "item_id": "e25416299ef791a7a0061f9ecbf3d8da11b2f5d2",
+    "lede": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T07:35:31Z",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  "score": 0.608605
+}

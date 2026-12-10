@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+    "lede": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "outlet": "zdnet",
+    "published": "2026-12-08T19:33:36Z",
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+  },
+  "b": {
+    "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7",
+    "lede": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T08:40:20Z",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  "score": 0.570233
+}

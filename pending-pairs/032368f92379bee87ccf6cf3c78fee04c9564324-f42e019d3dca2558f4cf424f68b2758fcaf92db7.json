@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "032368f92379bee87ccf6cf3c78fee04c9564324",
+    "lede": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T18:41:02Z",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+  },
+  "b": {
+    "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7",
+    "lede": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T08:40:20Z",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  "score": 0.649402
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "85e6e5cbc307cf399c4342a587dea5d75c89d567",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T11:35:20Z",
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  },
+  "b": {
+    "item_id": "c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b",
+    "lede": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T09:44:22Z",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.65102
+}

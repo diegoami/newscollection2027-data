@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3b4cfaec3388791b540a46f21bfbe7535ab163e3",
+    "lede": "Meanwhile, VMware users aren\u2019t rushing for on-prem AI",
+    "outlet": "theregister",
+    "published": "2026-12-10T07:29:00Z",
+    "title": "Broadcom thinks AI labs can\u2019t afford to run GPUs, because custom chips are more efficient",
+    "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
+  },
+  "b": {
+    "item_id": "d225005933e13ff5fd3ace81fa0e72f85b2af31d",
+    "lede": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T11:00:00Z",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+  },
+  "score": 0.663899
+}

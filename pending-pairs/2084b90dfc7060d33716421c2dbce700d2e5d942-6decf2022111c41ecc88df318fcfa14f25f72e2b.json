@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+    "lede": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "outlet": "zdnet",
+    "published": "2026-12-08T19:33:36Z",
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+  },
+  "b": {
+    "item_id": "6decf2022111c41ecc88df318fcfa14f25f72e2b",
+    "lede": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T10:52:26Z",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+  },
+  "score": 0.653704
+}

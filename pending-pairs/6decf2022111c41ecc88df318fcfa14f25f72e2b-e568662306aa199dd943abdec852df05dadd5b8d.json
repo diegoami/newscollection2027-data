@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6decf2022111c41ecc88df318fcfa14f25f72e2b",
+    "lede": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T10:52:26Z",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+  },
+  "b": {
+    "item_id": "e568662306aa199dd943abdec852df05dadd5b8d",
+    "lede": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+    "outlet": "theregister",
+    "published": "2026-12-09T13:23:00Z",
+    "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+    "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+  },
+  "score": 0.583919
+}

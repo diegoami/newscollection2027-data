@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "db9c48056cd7ae763c94e6bb66cf6487b418b725",
+    "lede": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T08:30:41Z",
+    "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "e25416299ef791a7a0061f9ecbf3d8da11b2f5d2",
+    "lede": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T07:35:31Z",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  "score": 0.6418
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "081b0cf5ae6e8a5a8dc91dbbc955bd9d4d8ebe5a",
+    "lede": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T08:01:11Z",
+    "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+  },
+  "b": {
+    "item_id": "8eda00cb7d4dd311eb3241b096d0a1e2d2c1930f",
+    "lede": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:34:56Z",
+    "title": "Texas Workforce Commission down for days amid account hijack reports",
+    "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+  },
+  "score": 0.723383
+}
