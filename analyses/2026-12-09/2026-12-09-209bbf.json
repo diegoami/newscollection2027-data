@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-09-209bbf",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Anthropic launches explore page for Claude artifacts",
+  "summary": "Anthropic launched a new explore page in Claude that lets users find artifacts created by colleagues, along with a curated page of public artifacts, aiming to centralize existing tools and cut the need to build artifacts from scratch.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Anthropic launched a new explore page in Claude letting users find artifacts created by colleagues.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "827b8056b75b1997cdeb57b8f28895f62d27b510", "quote": "new explore page will let you find artifacts created by your colleagues"},
+        {"outlet": "zdnet", "item_id": "d45e9aa49282076ff8f05d7a13a9a0bfbf20508a", "quote": "new artifacts hub lets you explore"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Anthropic is also releasing a curated page of public artifacts.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "827b8056b75b1997cdeb57b8f28895f62d27b510", "quote": "Anthropic is also releasing a curated page of public artifacts"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Anthropic's goal is to centralize existing tools and reduce the need to build artifacts from scratch.",
+      "sources": [
+        {"outlet": "zdnet", "item_id": "d45e9aa49282076ff8f05d7a13a9a0bfbf20508a", "quote": "goal is to centralize existing tools and reduce the need to build artifacts from scratch"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

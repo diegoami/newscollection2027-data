@@ -1,75 +1,54 @@
 {
   "cluster_id": "2026-12-05-60e6be",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-08T02:20:00Z",
-  "headline": "Nvidia delays financial filing over Huang-related issues",
-  "summary": "Nvidia's quarterly report was delayed, which the company linked to problems involving CEO Jensen Huang. One outlet describes the cause as a 'tone at the top' management issue cited in an SEC filing, while another attributes it specifically to Huang's affair and other policy violations, as a related probe continues.",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Nvidia delays filing, cuts Huang's salary to $1 amid probe",
+  "summary": "Nvidia's quarterly filing was delayed amid an internal probe tied to CEO Jensen Huang. The company later cut Huang's salary to $1 and disclosed new details on government investigations in a delayed earnings filing.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Nvidia's quarterly/financial filing was delayed.",
+      "statement": "Nvidia's quarterly report was delayed amid an internal probe into Huang's conduct.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
-          "quote": "Explaining why its quarterly report is late"
-        },
-        {
-          "outlet": "bbc-technology",
-          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
-          "quote": "Huang's affair delays financial filing"
-        }
+        {"outlet": "techcrunch", "item_id": "b60826091ad0e17ec9712f340654631b81463ddd", "quote": "Huang probe continues"},
+        {"outlet": "bbc-technology", "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5", "quote": "Huang's affair delays financial filing"},
+        {"outlet": "wired", "item_id": "1f21968723fc53ce425f284e24f3660d9ebb447e", "quote": "In a delayed earnings filing"}
       ]
     },
     {
       "id": "c2",
-      "statement": "Nvidia attributed the delay to issues tied to Huang's affair and other policy violations.",
+      "statement": "Nvidia reduced Jensen Huang's salary to $1 through the end of the fiscal year.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
-          "quote": "the company pointed to a problem with the \"tone at the top.\""
-        },
-        {
-          "outlet": "bbc-technology",
-          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
-          "quote": "those weaknesses related to Huang's affair and other policy violations"
-        }
+        {"outlet": "techcrunch", "item_id": "151246065bbc30fcf79891337e6da277cac9f483", "quote": "Jensen Huang's salary would be reduced to $1 through the end of the fiscal year"},
+        {"outlet": "bbc-technology", "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa", "quote": "cuts Jensen Huang's salary to $1"}
       ]
     },
     {
       "id": "c3",
-      "statement": "The SEC filing comes as a probe into Huang continues.",
+      "statement": "The delayed filing disclosed new details about government investigations tied to Huang's conduct.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
-          "quote": "as Huang probe continues"
-        }
+        {"outlet": "wired", "item_id": "1f21968723fc53ce425f284e24f3660d9ebb447e", "quote": "disclosed new details about government investigations"},
+        {"outlet": "bbc-technology", "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa", "quote": "Huang's conduct has led to several investigations into Nvidia's operations"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Nvidia pointed to a 'tone at the top' governance weakness to explain the delay.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "b60826091ad0e17ec9712f340654631b81463ddd", "quote": "tone at the top"}
       ]
     }
   ],
   "discrepancies": [
     {
       "kind": "framing",
-      "severity": "low",
-      "claim_ids": [
-        "c2"
-      ],
-      "explanation": "TechCrunch frames the cause as a broader 'tone at the top' management issue, while BBC frames it specifically as Huang's affair and policy violations.",
+      "severity": "medium",
+      "explanation": "Outlets characterize the underlying scandal differently: an alleged China spy angle versus Huang's affair and internal governance failure.",
+      "claim_ids": ["c1", "c4"],
       "quotes": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
-          "quote": "the company pointed to a problem with the \"tone at the top.\""
-        },
-        {
-          "outlet": "bbc-technology",
-          "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
-          "quote": "those weaknesses related to Huang's affair and other policy violations"
-        }
+        {"outlet": "bbc-technology", "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa", "quote": "alleged China spy scandal"},
+        {"outlet": "techcrunch", "item_id": "b60826091ad0e17ec9712f340654631b81463ddd", "quote": "tone at the top"}
       ]
     }
   ],

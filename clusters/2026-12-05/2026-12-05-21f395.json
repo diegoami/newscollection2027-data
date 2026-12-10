@@ -49,8 +49,56 @@
       "published": "2026-12-05T20:56:26Z",
       "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
       "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+    },
+    {
+      "item_id": "0c74f7b722d83b2b13354ac6df8ba8d88726b635",
+      "lede": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "outlet": "techcrunch",
+      "published": "2026-12-08T19:45:07Z",
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+    },
+    {
+      "item_id": "e94cbfe696748877c9087663c4672caf298f6d86",
+      "lede": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-08T21:31:00Z",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    },
+    {
+      "item_id": "b9dbf73b50567a051a128971e8c6e423998e556f",
+      "lede": "Concerns within governments worldwide and tech industry are growing after worrying security breakthroughs Anthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transactions across the internet, the company announced on Tuesday. The changes to Claude\u2019s usage policy were announced as the US National Security Agency (NSA) reportedly weighed restrictions on AI-assisted",
+      "outlet": "theguardian",
+      "published": "2026-12-08T22:37:46Z",
+      "title": "Anthropic bans using Claude chatbot to crack encryption systems",
+      "url": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption"
+    },
+    {
+      "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026",
+      "lede": "The new rules follow a joint statement urging the adoption of post-quantum cryptography.",
+      "outlet": "engadget",
+      "published": "2026-12-08T22:55:09Z",
+      "title": "Anthropic bans using Claude to break widely used cryptography",
+      "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/"
+    },
+    {
+      "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c",
+      "lede": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-08T22:56:57Z",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+    },
+    {
+      "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+      "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-09T06:36:58Z",
+      "title": "Anthropic blocks Claude AI from being used to crack security systems",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,46 @@
+{
+  "cluster_id": "2026-12-09-fddc37",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "NASA retires Mars Odyssey orbiter after 25 years",
+  "summary": "NASA ended its Mars Odyssey mission after a quarter-century in orbit. One report says a reaction wheel failure forced a switch to fuel-hungry thrusters, giving engineers only days to shut it down, while another frames it as simply running out of fuel.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "NASA ended the Mars Odyssey orbiter's mission after 25 years in orbit.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "69b77ecebc6244349bc9d5f410a5641a31a4a65f", "quote": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit"},
+        {"outlet": "arstechnica", "item_id": "39e587dbcd5ce2da6a384ec69d279bac1ac77b20", "quote": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "A reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers only days to shut down the spacecraft.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "69b77ecebc6244349bc9d5f410a5641a31a4a65f", "quote": "Reaction wheel failure forced a switch to fuel-hungry thrusters, leaving engineers days to shut down the veteran spacecraft"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Ars Technica quotes a line marking the mission's end: 'There is a time for many words, and there is also a time for sleep.'",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "39e587dbcd5ce2da6a384ec69d279bac1ac77b20", "quote": "\"There is a time for many words, and there is also a time for sleep.\""}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "The Register frames the end as a managed shutdown forced by a reaction wheel failure, while Ars Technica's headline frames it as the orbiter simply running out of fuel.",
+      "claim_ids": ["c1", "c2"],
+      "quotes": [
+        {"outlet": "theregister", "item_id": "69b77ecebc6244349bc9d5f410a5641a31a4a65f", "quote": "leaving engineers days to shut down the veteran spacecraft"},
+        {"outlet": "arstechnica", "item_id": "39e587dbcd5ce2da6a384ec69d279bac1ac77b20", "quote": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

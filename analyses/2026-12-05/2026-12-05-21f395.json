@@ -1,60 +1,96 @@
 {
   "cluster_id": "2026-12-05-21f395",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-06T02:35:43Z",
-  "headline": "OpenAI and Anthropic disclose weaknesses in internet cryptography",
-  "summary": "OpenAI and Anthropic jointly disclosed weaknesses found in the cryptography that secures the internet, reporting the finding to the US government, while describing it as speeding up AI safeguards rather than an immediate threat.",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Anthropic and OpenAI disclose crypto flaw, Anthropic bars Claude from cracking research",
+  "summary": "OpenAI and Anthropic jointly disclosed weaknesses in widely used internet cryptography, notifying the US government. Days later, Anthropic banned Claude from research that could crack encryption, amid separate concerns about elliptic curve cryptography.",
   "claims": [
     {
       "id": "c1",
-      "statement": "OpenAI and Anthropic jointly disclosed that they found weaknesses in the cryptography that secures the internet.",
+      "statement": "OpenAI and Anthropic jointly disclosed that their models found weaknesses in internet cryptography.",
       "sources": [
         {"outlet": "bleepingcomputer", "item_id": "9b8de0da4a23b9c1536547fffcbcbaaa938a427d", "quote": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"},
         {"outlet": "engadget", "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456", "quote": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption"},
-        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography"}
+        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "OpenAI and Anthropic found"}
       ]
     },
     {
       "id": "c2",
-      "statement": "The companies disclosed the weaknesses to the US government.",
+      "statement": "The companies disclosed the weaknesses to the US government, including the National Security Agency.",
       "sources": [
         {"outlet": "bbc-technology", "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1", "quote": "disclosed this to the National Security Agency"},
-        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "The companies say they immediately disclosed these weaknesses to the US government"}
+        {"outlet": "theverge", "item_id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1", "quote": "immediately disclosed these weaknesses to the US government"}
       ]
     },
     {
       "id": "c3",
-      "statement": "US security agencies had already warned about threats to current cryptographic systems.",
+      "statement": "OpenAI and Anthropic said the newfound vulnerabilities are not an immediate threat.",
       "sources": [
-        {"outlet": "engadget", "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456", "quote": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems."}
+        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "aren’t an immediate threat"}
       ]
     },
     {
       "id": "c4",
-      "statement": "The companies are speeding up rollout of AI safeguards to prevent their models being used against internet cryptography.",
+      "statement": "Anthropic updated its usage policy to ban Claude from research that could crack widely used cryptography.",
       "sources": [
-        {"outlet": "theguardian", "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0", "quote": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"}
+        {"outlet": "techcrunch", "item_id": "0c74f7b722d83b2b13354ac6df8ba8d88726b635", "quote": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption"},
+        {"outlet": "theverge", "item_id": "e94cbfe696748877c9087663c4672caf298f6d86", "quote": "Anthropic blocks Claude from cybersecurity research that could crack encryption"},
+        {"outlet": "theguardian", "item_id": "b9dbf73b50567a051a128971e8c6e423998e556f", "quote": "Anthropic bans using Claude chatbot to crack encryption systems"},
+        {"outlet": "engadget", "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026", "quote": "Anthropic bans using Claude to break widely used cryptography"},
+        {"outlet": "bleepingcomputer", "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c", "quote": "Anthropic blocks AI-assisted cryptanalysis"},
+        {"outlet": "bbc-technology", "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359", "quote": "Anthropic blocks Claude AI from being used to crack security systems"}
       ]
     },
     {
       "id": "c5",
-      "statement": "The companies describe the vulnerabilities as not an immediate threat.",
+      "statement": "Anthropic's new ban follows reports of a specific weakness in elliptic curve cryptography.",
       "sources": [
-        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "‘aren’t an immediate threat’"}
+        {"outlet": "bleepingcomputer", "item_id": "d889040e26031521da8c8ed304b86c0efab3f60c", "quote": "amid growing concerns over a reported weakness in elliptic curve cryptography (ECC)"}
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Anthropic's new rules follow a joint statement urging adoption of post-quantum cryptography.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "863fd330e143eb5a401ab6cca36cece7695e3026", "quote": "The new rules follow a joint statement urging the adoption of post-quantum cryptography"}
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "US security agencies had already sounded the alarm about threats to cryptographic systems.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "38cee5b7eeb3ca71aff1ea47c47fb7a8168c9456", "quote": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems"}
+      ]
+    },
+    {
+      "id": "c8",
+      "statement": "On the day of disclosure, Anthropic and OpenAI jointly said they were speeding up safeguards on their AI models.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0", "quote": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"}
       ]
     }
   ],
   "discrepancies": [
     {
+      "kind": "attribution",
+      "severity": "medium",
+      "explanation": "Early reports describe a joint safeguards effort by both companies, but the later, concrete ban on crypto-cracking research is attributed only to Anthropic.",
+      "claim_ids": ["c8", "c4"],
+      "quotes": [
+        {"outlet": "theguardian", "item_id": "ed84570214287f93587e948ca0d4b5c5843e88e0", "quote": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards"},
+        {"outlet": "theverge", "item_id": "e94cbfe696748877c9087663c4672caf298f6d86", "quote": "Anthropic blocks Claude from cybersecurity research that could crack encryption"}
+      ]
+    },
+    {
       "kind": "framing",
       "severity": "medium",
-      "explanation": "TechCrunch quotes the companies downplaying urgency while BBC frames the disclosure as prompting a US government warning.",
-      "claim_ids": ["c5"],
+      "explanation": "TechCrunch's initial report called the vulnerabilities no immediate threat, while a later report describes tech giants urging organisations to brace for AI-driven attacks.",
+      "claim_ids": ["c3"],
       "quotes": [
-        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "‘aren’t an immediate threat’"},
-        {"outlet": "bbc-technology", "item_id": "f2053faebd90f81d9861c2552c85aee4e1397ce1", "quote": "prompted US encryption warning"}
+        {"outlet": "techcrunch", "item_id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac", "quote": "aren’t an immediate threat"},
+        {"outlet": "bbc-technology", "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359", "quote": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks"}
       ]
     }
   ],

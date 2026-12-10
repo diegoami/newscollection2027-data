@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-09-5518d1",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Study finds Musk's AI data center pollution visible from space",
+  "summary": "A new study found gas turbines powering Elon Musk's SpaceXSI AI data center in Tennessee are driving nitrogen dioxide emissions large enough to be visible from space, using NASA satellite data analyzed by MIT researchers.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A study found gas turbines powering Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions visible from space.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "f11951ea0632c9119cf632188b392fee2f46030e", "quote": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space"},
+        {"outlet": "tomshardware", "item_id": "f11951ea0632c9119cf632188b392fee2f46030e", "quote": "A new study claims the gas turbines that power Elon Musk's SpaceXSI data center in Tennessee are driving massive nitrogen dioxide emissions"},
+        {"outlet": "theregister", "item_id": "c70558c0ecf84c9c22bfa4ea7884071c6c79f860", "quote": "From space, cloud computing looks like cloud polluting"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "MIT researchers used NASA satellite equipment to spot the emissions from the data center's power plant.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "c70558c0ecf84c9c22bfa4ea7884071c6c79f860", "quote": "MIT researchers use NASA kit to spot emissions from SpaceX's datacenter power plant"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

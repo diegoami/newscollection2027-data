@@ -1,0 +1,28 @@
+{
+  "cluster_id": "2026-12-07-b4c461",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Photographer of Windows XP's Bliss wallpaper dies at 84",
+  "summary": "Charles 'Chuck' O'Rear, whose photograph became the default Windows XP wallpaper in 2001, has died at 84. He captured the image, of Northern California, in 1996.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Charles 'Chuck' O'Rear, photographer of the Windows XP Bliss wallpaper, has died at 84.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "6f81f8357cd2ca5c94ca4fcf19010f3d1bd55878", "quote": "Charles 'Chuck' O'Rear, whose photograph Bliss became the default wallpaper in 2001, has died at 84"},
+        {"outlet": "engadget", "item_id": "1c382b15122bbb8ebeca167e75047c25fbba8a93", "quote": "The photographer of the Windows XP Bliss wallpaper has died"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "O'Rear captured the image, of Northern California, in 1996, five years before it became Windows XP's default wallpaper.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "1c382b15122bbb8ebeca167e75047c25fbba8a93", "quote": "Charles O'Rear captured the famous image of Northern California in 1996"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

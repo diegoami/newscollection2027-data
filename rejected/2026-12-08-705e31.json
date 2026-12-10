@@ -1,0 +1,58 @@
+{
+  "analysis": {
+    "agreement": "full",
+    "backend": "claude_code",
+    "claims": [
+      {
+        "id": "c1",
+        "sources": [
+          {
+            "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+            "outlet": "bleepingcomputer",
+            "quote": "Australia Post discloses data breach affecting 5 million customers"
+          },
+          {
+            "item_id": "5263b1aade398c147b3d91de0569094a0f6b693e",
+            "outlet": "bbc-technology",
+            "quote": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says."
+          }
+        ],
+        "statement": "Australia Post disclosed a data breach affecting 5 million customers."
+      },
+      {
+        "id": "c2",
+        "sources": [
+          {
+            "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+            "outlet": "bleepingcomputer",
+            "quote": "335,000 current and former employees"
+          }
+        ],
+        "statement": "Attackers also stole data on 335,000 current and former employees."
+      },
+      {
+        "id": "c3",
+        "sources": [
+          {
+            "item_id": "5263b1aade398c147b3d91de0569094a0f6b693e",
+            "outlet": "bbc-technology",
+            "quote": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks"
+          }
+        ],
+        "statement": "The Australia Post breach was reported alongside a separate suspected cyberattack on Woolworths."
+      }
+    ],
+    "cluster_id": "2026-12-08-705e31",
+    "cluster_version": 1,
+    "discrepancies": [],
+    "generated_at": "2026-12-09T02:12:42Z",
+    "headline": "Australia Post discloses data breach affecting 5 million customers",
+    "model": "claude-sonnet-5",
+    "summary": "Australia Post disclosed a data breach in which attackers stole data belonging to 5 million customers and 335,000 current and former employees, reported alongside a separate suspected cyberattack on Woolworths."
+  },
+  "cluster_id": "2026-12-08-705e31",
+  "problems": [
+    "cluster: 2026-12-08-705e31 is superseded by 2026-12-08-e79598; an analysis written against it is history, not current"
+  ],
+  "rejected_at": "2026-12-10T02:20:01Z"
+}

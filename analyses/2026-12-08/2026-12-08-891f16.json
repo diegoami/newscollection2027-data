@@ -1,0 +1,43 @@
+{
+  "cluster_id": "2026-12-08-891f16",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Amazon trials new delivery robot dog in Texas",
+  "summary": "Amazon began trialing a step-climbing robotic delivery dog in Texas, part of a broader push into delivery robots and drones, joining its fleet of warehouse robots and aerial drones.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Amazon is trialing a new delivery robot, a step-climbing dog, in Texas.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "0dfeae552718287d797432d3c76f2b4c073997b3", "quote": "Amazon trials step-climbing robot delivery dog in Texas"},
+        {"outlet": "arstechnica", "item_id": "6e5daaebf4abc57be63073862911b07f86f2242e", "quote": "Amazon rolls out delivery robots again for deliveries to Texas customers"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The robot has red eyes and feet that work as wheels.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "0dfeae552718287d797432d3c76f2b4c073997b3", "quote": "It has unnerving red eyes, feet that work as wheels"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The delivery robots are part of a broader Amazon push into robotics and drones.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "6e5daaebf4abc57be63073862911b07f86f2242e", "quote": "new delivery robots are part of a broader push into robotics, drones"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Amazon describes the new system as 'collaborative' and says it joins its fleet of warehouse robots and aerial drones.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "0dfeae552718287d797432d3c76f2b4c073997b3", "quote": "collaborative"},
+        {"outlet": "theguardian", "item_id": "0dfeae552718287d797432d3c76f2b4c073997b3", "quote": "joins fleet of unmanned warehouse robots and aerial drones"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

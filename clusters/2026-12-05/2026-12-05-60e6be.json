@@ -17,8 +17,32 @@
       "published": "2026-12-07T17:49:22Z",
       "title": "Nvidia shares fall further as Huang's affair delays financial filing",
       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+    },
+    {
+      "item_id": "151246065bbc30fcf79891337e6da277cac9f483",
+      "lede": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "outlet": "techcrunch",
+      "published": "2026-12-09T21:48:56Z",
+      "title": "Nvidia has reduced CEO Jensen Huang\u2019s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+    },
+    {
+      "item_id": "1f21968723fc53ce425f284e24f3660d9ebb447e",
+      "lede": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House\u2019s role in reinstating Huang as CEO.",
+      "outlet": "wired",
+      "published": "2026-12-09T22:45:59Z",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+    },
+    {
+      "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
+      "lede": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-09T23:48:03Z",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

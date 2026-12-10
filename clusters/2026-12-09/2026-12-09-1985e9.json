@@ -1,0 +1,32 @@
+{
+  "anchor": "9e3539db658564ea59d8b8f417be99c683d9864c",
+  "id": "2026-12-09-1985e9",
+  "items": [
+    {
+      "item_id": "9e3539db658564ea59d8b8f417be99c683d9864c",
+      "lede": "Expect updates on the company's Point to Point system.",
+      "outlet": "engadget",
+      "published": "2026-12-09T14:00:00Z",
+      "title": "Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point",
+      "url": "https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/"
+    },
+    {
+      "item_id": "d6633e76acccc2c3b340bdb10ec5f15e693a78a3",
+      "lede": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla\u2019s Full Self-Driving software \u2014 an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle navigates city streets and highways.",
+      "outlet": "techcrunch",
+      "published": "2026-12-09T14:00:00Z",
+      "title": "Rivian\u2019s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/"
+    },
+    {
+      "item_id": "8299b3cc399c9289a318a67ecccaacb76575c5dd",
+      "lede": "The company also unveiled a robotaxi it's making for Uber.",
+      "outlet": "engadget",
+      "published": "2026-12-09T18:25:58Z",
+      "title": "Rivian owners can start using the Point to Point assisted driving system as soon as next week",
+      "url": "https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

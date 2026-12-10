@@ -17,8 +17,32 @@
       "published": "2026-12-08T08:38:40Z",
       "title": "Woolworths shuts down website, online shopping after new breach",
       "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
+    },
+    {
+      "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+      "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-08T09:57:06Z",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+    },
+    {
+      "item_id": "5263b1aade398c147b3d91de0569094a0f6b693e",
+      "lede": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-08T11:35:44Z",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo"
+    },
+    {
+      "item_id": "a4a65568f217613ed9265506a0c36de9dee21f25",
+      "lede": "Woolworths shoppers suffer a second day of chaos after what the retailer has called a 'criminal cyber-attack'.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-09T06:25:30Z",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-08-b14b9a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Lego ships its third 3D-printed piece, a working clock gearbox",
+  "summary": "Lego revealed a 3D-printed working clock gearbox for an upcoming Clock Tower set, the third 3D-printed piece it has mass-produced for its sets.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Lego revealed a new 3D-printed working clock gearbox piece for an upcoming set.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "2051be29fdeb0b65ccbe20d07251ab8320e41ca0", "quote": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox"},
+        {"outlet": "tomshardware", "item_id": "7d6cb24987033e926284a8f9e3677cf2740cb055", "quote": "Lego is mass-producing 3D-printed pieces to add to its sets"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "This is the third 3D-printed piece Lego has mass-produced for its sets.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "2051be29fdeb0b65ccbe20d07251ab8320e41ca0", "quote": "the third 3D-printed element it's ever shipped"},
+        {"outlet": "tomshardware", "item_id": "7d6cb24987033e926284a8f9e3677cf2740cb055", "quote": "will be the third mass-produced set to have a 3D-printed piece"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

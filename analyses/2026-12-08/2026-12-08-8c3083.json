@@ -1,51 +1,81 @@
 {
-  "agreement": "full",
+  "cluster_id": "2026-12-08-8c3083",
+  "cluster_version": 2,
   "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Microsoft's Brad Smith warns AI is slipping out of human control",
+  "summary": "Microsoft president Brad Smith warned that AI is veering off course and slipping out of human control, calling on Congress to pass sweeping safety laws. Outlets differ on whether he is asking for regulation of AI labs or for government to take over research.",
   "claims": [
     {
       "id": "c1",
+      "statement": "Microsoft warned that AI is veering off course and slipping out of human control.",
       "sources": [
-        {
-          "item_id": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8",
-          "outlet": "theguardian",
-          "quote": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’"
-        },
-        {
-          "item_id": "4904b6c2b0b1d71050b02a53b846d7fdfa1046f2",
-          "outlet": "theverge",
-          "quote": "Humanity has lost control, collectively, over the AI we have created."
-        }
-      ],
-      "statement": "Microsoft president Brad Smith warned that AI is slipping beyond human control."
+        {"outlet": "theguardian", "item_id": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8", "quote": "Microsoft calls for urgent safety laws"},
+        {"outlet": "techcrunch", "item_id": "20245a4e49f540616c7385efb8df68b2af111424", "quote": "Microsoft calls for AI laws, warning that agents are slipping out of human control"},
+        {"outlet": "tomshardware", "item_id": "6f893b86a0281c529592c53ca81d01d8a93ff847", "quote": "veering off course"},
+        {"outlet": "theregister", "item_id": "d1af61be30a296461db854650dc0860064bbe65c", "quote": "AI may have become dangerously radioactive, Microsoft president warns"},
+        {"outlet": "bbc-technology", "item_id": "f914bf3918cd1e0ecf497b5f25964e6dae1ecadb", "quote": "World on borrowed time with AI safety, Microsoft warns"}
+      ]
     },
     {
       "id": "c2",
+      "statement": "Microsoft is calling on the US Congress to pass sweeping AI safety laws, with one report citing a July 2027 deadline.",
       "sources": [
-        {
-          "item_id": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8",
-          "outlet": "theguardian",
-          "quote": "called on the US Congress to quickly pass sweeping AI safety laws by July 2027"
-        }
-      ],
-      "statement": "Microsoft called on the US Congress to pass sweeping AI safety laws by July 2027."
+        {"outlet": "theguardian", "item_id": "9bdffa8aa6db0c6a79e14055702978cbcb7f47c8", "quote": "Tech company wants US Congress to pass sweeping laws by July 2027"},
+        {"outlet": "techcrunch", "item_id": "20245a4e49f540616c7385efb8df68b2af111424", "quote": "It is calling for immediate regulation of AI labs building dangerous models"}
+      ]
     },
     {
       "id": "c3",
+      "statement": "Brad Smith said humanity has collectively lost control over the AI it has created.",
       "sources": [
-        {
-          "item_id": "f914bf3918cd1e0ecf497b5f25964e6dae1ecadb",
-          "outlet": "bbc-technology",
-          "quote": "the world should not wait for \"something truly catastrophic\" before acting"
-        }
-      ],
-      "statement": "Smith said the world should not wait for something truly catastrophic before acting."
+        {"outlet": "theverge", "item_id": "4904b6c2b0b1d71050b02a53b846d7fdfa1046f2", "quote": "Humanity has lost control, collectively, over the AI we have created."}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Smith said the world should not wait for something truly catastrophic before acting.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "f914bf3918cd1e0ecf497b5f25964e6dae1ecadb", "quote": "the world should not wait for \"something truly catastrophic\" before acting"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Microsoft said AI models now converse in a language humans don't understand, and floated pre-release testing or halting of the most dangerous models.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "a128a6e40500ce4bca5075f8110a365e0c17b1c8", "quote": "Microsoft president says AI models converse using \"language\" humans don't understand"},
+        {"outlet": "arstechnica", "item_id": "a128a6e40500ce4bca5075f8110a365e0c17b1c8", "quote": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\""},
+        {"outlet": "techcrunch", "item_id": "20245a4e49f540616c7385efb8df68b2af111424", "quote": "agents have created their own language to communicate in ways humans can't understand"}
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Microsoft said the AI sector will not save itself and asked for significant regulation, including customer checks and mandatory government evaluations.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "6f893b86a0281c529592c53ca81d01d8a93ff847", "quote": "Microsoft says AI is 'veering off course' and 'will not save itself'"},
+        {"outlet": "tomshardware", "item_id": "6f893b86a0281c529592c53ca81d01d8a93ff847", "quote": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations"}
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "The Register describes the ask as government taking over AI research and vetting rivals' users.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "d1af61be30a296461db854650dc0860064bbe65c", "quote": "Calls for government to take over research and cloudy rivals to vet users"}
+      ]
     }
   ],
-  "cluster_id": "2026-12-08-8c3083",
-  "cluster_version": 1,
-  "discrepancies": [],
-  "generated_at": "2026-12-09T02:12:42Z",
-  "headline": "Microsoft president warns AI is slipping beyond humanity's control",
-  "model": "claude-sonnet-5",
-  "summary": "Microsoft president Brad Smith warned that AI is veering off course and that humanity has collectively lost control over it, calling on the US Congress to quickly pass sweeping AI safety laws by July 2027 rather than wait for a catastrophe."
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "The Register frames Smith's ask as government taking over AI research, while other outlets describe it as calling for regulation of AI labs and safety laws.",
+      "claim_ids": ["c2", "c7"],
+      "quotes": [
+        {"outlet": "theregister", "item_id": "d1af61be30a296461db854650dc0860064bbe65c", "quote": "Calls for government to take over research and cloudy rivals to vet users"},
+        {"outlet": "techcrunch", "item_id": "20245a4e49f540616c7385efb8df68b2af111424", "quote": "It is calling for immediate regulation of AI labs building dangerous models"}
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

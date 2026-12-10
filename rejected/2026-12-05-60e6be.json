@@ -1,0 +1,106 @@
+{
+  "analysis": {
+    "agreement": "partial",
+    "backend": "claude_code",
+    "claims": [
+      {
+        "id": "c1",
+        "sources": [
+          {
+            "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+            "outlet": "techcrunch",
+            "quote": "Huang probe continues"
+          },
+          {
+            "item_id": "efcbbc1356676ffc3d8ff9ebd0e5660963a5a6a5",
+            "outlet": "bbc-technology",
+            "quote": "Huang's affair delays financial filing"
+          },
+          {
+            "item_id": "1f21968723fc53ce425f284e24f3660d9ebb447e",
+            "outlet": "wired",
+            "quote": "In a delayed earnings filing"
+          }
+        ],
+        "statement": "Nvidia's quarterly report was delayed amid an internal probe into Huang's conduct."
+      },
+      {
+        "id": "c2",
+        "sources": [
+          {
+            "item_id": "151246065bbc30fcf79891337e6da277cac9f483",
+            "outlet": "techcrunch",
+            "quote": "Jensen Huang\u2019s salary would be reduced to $1 through the end of the fiscal year"
+          },
+          {
+            "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
+            "outlet": "bbc-technology",
+            "quote": "cuts Jensen Huang's salary to $1"
+          }
+        ],
+        "statement": "Nvidia reduced Jensen Huang's salary to $1 through the end of the fiscal year."
+      },
+      {
+        "id": "c3",
+        "sources": [
+          {
+            "item_id": "1f21968723fc53ce425f284e24f3660d9ebb447e",
+            "outlet": "wired",
+            "quote": "disclosed new details about government investigations"
+          },
+          {
+            "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
+            "outlet": "bbc-technology",
+            "quote": "Huang's conduct has led to several investigations into Nvidia's operations"
+          }
+        ],
+        "statement": "The delayed filing disclosed new details about government investigations tied to Huang's conduct."
+      },
+      {
+        "id": "c4",
+        "sources": [
+          {
+            "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+            "outlet": "techcrunch",
+            "quote": "tone at the top"
+          }
+        ],
+        "statement": "Nvidia pointed to a 'tone at the top' governance weakness to explain the delay."
+      }
+    ],
+    "cluster_id": "2026-12-05-60e6be",
+    "cluster_version": 2,
+    "discrepancies": [
+      {
+        "claim_ids": [
+          "c1",
+          "c4"
+        ],
+        "explanation": "Outlets characterize the underlying scandal differently: an alleged China spy angle versus Huang's affair and internal governance failure.",
+        "kind": "framing",
+        "quotes": [
+          {
+            "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
+            "outlet": "bbc-technology",
+            "quote": "alleged China spy scandal"
+          },
+          {
+            "item_id": "b60826091ad0e17ec9712f340654631b81463ddd",
+            "outlet": "techcrunch",
+            "quote": "tone at the top"
+          }
+        ],
+        "severity": "medium"
+      }
+    ],
+    "generated_at": "2026-12-10T02:16:40Z",
+    "headline": "Nvidia delays filing, cuts Huang's salary to $1 amid probe",
+    "model": "claude-sonnet-5",
+    "summary": "Nvidia's quarterly filing was delayed amid an internal probe tied to CEO Jensen Huang. The company later cut Huang's salary to $1 and disclosed new details on government investigations in a delayed earnings filing."
+  },
+  "cluster_id": "2026-12-05-60e6be",
+  "problems": [
+    "quote: not verbatim in techcrunch 151246065bbc30fcf79891337e6da277cac9f483's title or lede: 'Jensen Huang\u2019s salary would be reduced to $1 through the end of the fiscal year'"
+  ],
+  "rejected_at": "2026-12-10T02:20:01Z"
+}

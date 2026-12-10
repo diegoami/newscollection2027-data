@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-09-974a85",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Kodak revives microfilm as analog backup against cyberattacks",
+  "summary": "Kodak is bringing back microfilm production as an analog backup against digital data loss and cyberattacks. The new range goes on sale in 2027, with one outlet citing a 500-year shelf life.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Kodak is reviving microfilm production as an analog backup against digital data loss and cyberattacks.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "97e1f3dbe98d00797ad0217a2c728c3638738a63", "quote": "Kodak brings microfilm back into the picture"},
+        {"outlet": "tomshardware", "item_id": "e320f84203fc7e8be54be35857432605c901211b", "quote": "Kodak bringing back 100-year-old microfilm to preserve records from AI cyberattacks"},
+        {"outlet": "arstechnica", "item_id": "9ea39ab10a155ae09e4dd7d5818d2878677eb467", "quote": "Kodak revives microfilm production as analog backup with 500-year shelf life"},
+        {"outlet": "theverge", "item_id": "5bdf80a1651513ec1e557c9e83fbb75038743b85", "quote": "Kodak brings back microfilm as a backup against digital data loss"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The new microfilm range goes on sale in 2027, promising centuries of preservation without software updates.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "97e1f3dbe98d00797ad0217a2c728c3638738a63", "quote": "New range goes on sale in 2027, promising centuries of preservation without software updates"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The microfilm is said to have a 500-year shelf life.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "9ea39ab10a155ae09e4dd7d5818d2878677eb467", "quote": "500-year shelf life"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Tom's Hardware frames the move specifically as preserving records from AI cyberattacks.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "e320f84203fc7e8be54be35857432605c901211b", "quote": "Kodak is bringing back microfilm for long-term records preservation in the face of AI cyberattacks"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "The Verge says Kodak is targeting government agencies, universities, and libraries amid tech outages, cyberattacks, and concerns about cryptography tied to quantum computing and AI.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "5bdf80a1651513ec1e557c9e83fbb75038743b85", "quote": "Kodak announced it's making microfilm products again, betting government agencies, universities, and libraries will want analog backups of their data following a wave of tech outages, cyberattacks, and widespread concern about the security of cryptography algorithms"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

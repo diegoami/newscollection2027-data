@@ -1,0 +1,24 @@
+{
+  "anchor": "b3f76a3436436443cf7b61b20feeeea15722a2aa",
+  "id": "2026-12-09-7f4625",
+  "items": [
+    {
+      "item_id": "b3f76a3436436443cf7b61b20feeeea15722a2aa",
+      "lede": "The prediction market has launched a First Amendment legal challenge to Utah\u2019s attempted ban, claiming that it\u2019s a free speech issue for traders.",
+      "outlet": "wired",
+      "published": "2026-12-09T17:25:52Z",
+      "title": "Polymarket Claims Free Speech Protections in \u2018Hail Mary\u2019 Effort to Avoid Ban",
+      "url": "https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/"
+    },
+    {
+      "item_id": "fcc912513585ffc8b01e770708f7a0221b83ee08",
+      "lede": "The prediction market platform argues it is actually a publisher.",
+      "outlet": "engadget",
+      "published": "2026-12-09T20:25:59Z",
+      "title": "Polymarket is mounting a First Amendment defense against a ban in Utah",
+      "url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

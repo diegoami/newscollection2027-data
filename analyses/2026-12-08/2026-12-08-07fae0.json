@@ -1,0 +1,47 @@
+{
+  "cluster_id": "2026-12-08-07fae0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Soldier who won $400,000 betting on Maduro raid goes on trial",
+  "summary": "A special forces soldier who made $400,000 betting on the Maduro raid on Polymarket is going on trial. A jury will decide if he broke insider trading laws by betting on military actions.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A special forces soldier made $400,000 betting on the Maduro raid on Polymarket and is now on trial.",
+      "sources": [
+        {"outlet": "wired", "item_id": "b2adb8306792ef10699ebf5ddb7784ebaab116ef", "quote": "A Soldier Made $400,000 Betting on the Maduro Raid"},
+        {"outlet": "arstechnica", "item_id": "3eb73dabc0b6115fa8c60fffc839339dc2730bcd", "quote": "A soldier made $400,000 betting on Maduro raid"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "A jury will decide if the soldier broke insider trading laws by betting on military actions on Polymarket.",
+      "sources": [
+        {"outlet": "wired", "item_id": "b2adb8306792ef10699ebf5ddb7784ebaab116ef", "quote": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket"},
+        {"outlet": "arstechnica", "item_id": "3eb73dabc0b6115fa8c60fffc839339dc2730bcd", "quote": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Wired calls the trial a landmark case regardless of the verdict.",
+      "sources": [
+        {"outlet": "wired", "item_id": "b2adb8306792ef10699ebf5ddb7784ebaab116ef", "quote": "landmark trial"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "explanation": "Wired names the defendant as Gannon Ken Van Dyke, while Ars Technica's text identifies him only as a special forces soldier.",
+      "claim_ids": ["c2"],
+      "quotes": [
+        {"outlet": "wired", "item_id": "b2adb8306792ef10699ebf5ddb7784ebaab116ef", "quote": "Gannon Ken Van Dyke"},
+        {"outlet": "arstechnica", "item_id": "3eb73dabc0b6115fa8c60fffc839339dc2730bcd", "quote": "special forces soldier"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

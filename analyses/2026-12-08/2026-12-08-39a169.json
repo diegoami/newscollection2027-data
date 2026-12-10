@@ -1,51 +1,71 @@
 {
-  "agreement": "full",
+  "cluster_id": "2026-12-08-39a169",
+  "cluster_version": 2,
   "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "DOJ indicts Megaspeed-linked executive over Nvidia chip smuggling",
+  "summary": "The DOJ unsealed an indictment accusing a Chinese executive, Shuwei 'Sam' Shao, of working on behalf of Megaspeed to divert Nvidia chips to China. Megaspeed later said the man was never authorized to act on its behalf.",
   "claims": [
     {
       "id": "c1",
+      "statement": "The DOJ accuses a Chinese tech executive of working on behalf of Megaspeed to divert Nvidia chips to China.",
       "sources": [
-        {
-          "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
-          "outlet": "theverge",
-          "quote": "DOJ links Megaspeed to alleged Nvidia chip smuggling"
-        },
-        {
-          "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
-          "outlet": "theverge",
-          "quote": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China"
-        }
-      ],
-      "statement": "The DOJ unsealed an updated indictment linking a Megaspeed-affiliated executive to diverting Nvidia chips to China."
+        {"outlet": "theverge", "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4", "quote": "DOJ links Megaspeed to alleged Nvidia chip smuggling"},
+        {"outlet": "theregister", "item_id": "14908a4c6a8a62e9e0da8e66a97491a2b40c7f2f", "quote": "DoJ adds Megaspeed associate to Supermicro chip smuggling case"},
+        {"outlet": "tomshardware", "item_id": "771e42693022c5cb35cfe793e595f7d367298825", "quote": "Chinese electronics CEO indicted over claims he worked with Megaspeed to finance Nvidia chip smuggling"},
+        {"outlet": "engadget", "item_id": "dd69fd97aa721419cc41f34755d71b0fa82d53ef", "quote": "DOJ charges exec who worked with Megaspeed for allegedly redirecting NVIDIA chips to China"},
+        {"outlet": "theguardian", "item_id": "57ee126b9d9cd96b160b267a0878ead406a0853e", "quote": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed"}
+      ]
     },
     {
       "id": "c2",
+      "statement": "The accused executive is named Shuwei 'Sam' Shao, alleged to have helped Megaspeed procure and finance Nvidia GPU servers for shipment to China.",
       "sources": [
-        {
-          "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4",
-          "outlet": "theverge",
-          "quote": "builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw"
-        }
-      ],
-      "statement": "The indictment builds on an existing federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw."
+        {"outlet": "theregister", "item_id": "14908a4c6a8a62e9e0da8e66a97491a2b40c7f2f", "quote": "Shuwei 'Sam' Shao allegedly helped Megaspeed procure Nvidia GPU-equipped servers and arrange their shipment to China"},
+        {"outlet": "tomshardware", "item_id": "771e42693022c5cb35cfe793e595f7d367298825", "quote": "Shao, the CEO and owner of a Chinese electronics company, is accused of working with Megaspeed to finance AI servers and help ship them to China against U.S. export controls"}
+      ]
     },
     {
       "id": "c3",
+      "statement": "The updated indictment builds on an earlier federal case against other individuals, including Super Micro cofounder Yih-Shyan Liaw.",
       "sources": [
-        {
-          "item_id": "dd69fd97aa721419cc41f34755d71b0fa82d53ef",
-          "outlet": "engadget",
-          "quote": "Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency."
-        }
-      ],
-      "statement": "Alice Huang reportedly was not the only Megaspeed executive in contact with China's spy agency."
+        {"outlet": "theverge", "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4", "quote": "The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The DOJ announced charges against three people in total over the diversion scheme.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "57ee126b9d9cd96b160b267a0878ead406a0853e", "quote": "The US Department of Justice announced charges on Tuesday against three people"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Reports also say Alice Huang was not the only Megaspeed executive reportedly in contact with China's spy agency.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "dd69fd97aa721419cc41f34755d71b0fa82d53ef", "quote": "Alice Huang reportedly wasn't the only Megaspeed executive in contact with China's spy agency"}
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Megaspeed says the man accused of acting on its behalf was never authorized to do so.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "1c64fd7c57edf8d8f894ecdd269462d49648f15d", "quote": "a man claiming to act on the company's behalf was 'never authorised' to do so"}
+      ]
     }
   ],
-  "cluster_id": "2026-12-08-39a169",
-  "cluster_version": 1,
-  "discrepancies": [],
-  "generated_at": "2026-12-09T02:12:42Z",
-  "headline": "DOJ links Megaspeed executive to Nvidia chip smuggling indictment",
-  "model": "claude-sonnet-5",
-  "summary": "The Department of Justice unsealed an updated indictment linking a Chinese tech executive working for Megaspeed to the diversion of Nvidia AI chips to China, building on an existing case against other individuals including a Super Micro cofounder."
+  "discrepancies": [
+    {
+      "kind": "contradiction",
+      "severity": "medium",
+      "explanation": "DOJ-linked reports say the accused worked on behalf of Megaspeed to divert Nvidia chips, but Megaspeed says he was never authorised to act on its behalf.",
+      "claim_ids": ["c1", "c6"],
+      "quotes": [
+        {"outlet": "theverge", "item_id": "a2c35f269a2ed2acdb01015c407d6dd9474d1de4", "quote": "a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China"},
+        {"outlet": "bbc-technology", "item_id": "1c64fd7c57edf8d8f894ecdd269462d49648f15d", "quote": "was 'never authorised' to do so"}
+      ]
+    }
+  ],
+  "agreement": "conflicting"
 }

@@ -17,8 +17,16 @@
       "published": "2026-12-07T18:25:28Z",
       "title": "HashiCorp GitHub breach exposes keys used to publish software",
       "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    },
+    {
+      "item_id": "022dcbb71982346018c9a8ab461eec100271a69a",
+      "lede": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-09T23:05:10Z",
+      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

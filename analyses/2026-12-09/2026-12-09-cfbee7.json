@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-09-cfbee7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "UK unveils cyber-crime plan with new curbs on hacking suspects",
+  "summary": "The UK government unveiled a cyber-crime action plan giving hacking suspects online curbs, including Cyber Risk Orders modeled on Anti-Social Behaviour Orders, plus a Computer Misuse Act overhaul with a statutory defense for legitimate security research.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The UK unveiled a cyber-crime action plan with new curbs and powers targeting hacking suspects.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "2a16595182f0e11661d69ac583719c7cc4b51aa4", "quote": "Hacking suspects face online curbs in UK cyber-crime action plan"},
+        {"outlet": "theregister", "item_id": "81fe9c8f26684f4f799c0912d64706feb4af36c2", "quote": "UK plans new powers to keep suspected hackers on a tight leash"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The plan includes Cyber Risk Orders, modeled on Anti-Social Behaviour Orders, though details are not yet given.",
+      "sources": [
+        {"outlet": "bbc-technology", "item_id": "2a16595182f0e11661d69ac583719c7cc4b51aa4", "quote": "Cyber Risk Orders could work like Anti-Social Behaviour Orders did, but the government is yet to give details as part of their Cyber Action Plan"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The plan also involves a Computer Misuse Act overhaul, including a statutory defense for legitimate security research.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "81fe9c8f26684f4f799c0912d64706feb4af36c2", "quote": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

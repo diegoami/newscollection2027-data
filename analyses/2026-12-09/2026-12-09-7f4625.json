@@ -1,0 +1,47 @@
+{
+  "cluster_id": "2026-12-09-7f4625",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-10T02:16:40Z",
+  "headline": "Polymarket mounts First Amendment defense against Utah ban",
+  "summary": "Polymarket is mounting a First Amendment legal defense against a ban in Utah. Outlets describe different legal theories behind the challenge: free speech for traders versus a claim that Polymarket is actually a publisher.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Polymarket is mounting a First Amendment legal defense against a ban in Utah.",
+      "sources": [
+        {"outlet": "wired", "item_id": "b3f76a3436436443cf7b61b20feeeea15722a2aa", "quote": "Polymarket Claims Free Speech Protections in"},
+        {"outlet": "engadget", "item_id": "fcc912513585ffc8b01e770708f7a0221b83ee08", "quote": "Polymarket is mounting a First Amendment defense against a ban in Utah"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Wired reports the company argues the ban raises a free speech issue for traders.",
+      "sources": [
+        {"outlet": "wired", "item_id": "b3f76a3436436443cf7b61b20feeeea15722a2aa", "quote": "The prediction market has launched a First Amendment legal challenge to Utah"},
+        {"outlet": "wired", "item_id": "b3f76a3436436443cf7b61b20feeeea15722a2aa", "quote": "a free speech issue for traders"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Engadget reports Polymarket argues it is actually a publisher.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "fcc912513585ffc8b01e770708f7a0221b83ee08", "quote": "The prediction market platform argues it is actually a publisher"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "Outlets describe different legal theories behind Polymarket's First Amendment defense: free speech for traders versus a publisher claim.",
+      "claim_ids": ["c2", "c3"],
+      "quotes": [
+        {"outlet": "wired", "item_id": "b3f76a3436436443cf7b61b20feeeea15722a2aa", "quote": "a free speech issue for traders"},
+        {"outlet": "engadget", "item_id": "fcc912513585ffc8b01e770708f7a0221b83ee08", "quote": "it is actually a publisher"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

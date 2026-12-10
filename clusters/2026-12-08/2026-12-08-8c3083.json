@@ -25,8 +25,40 @@
       "published": "2026-12-08T18:21:20Z",
       "title": "Microsoft says \u2018humanity has lost control\u2019 of AI, and it\u2019s time to do something about it",
       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    },
+    {
+      "item_id": "a128a6e40500ce4bca5075f8110a365e0c17b1c8",
+      "lede": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "outlet": "arstechnica",
+      "published": "2026-12-08T19:44:47Z",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    },
+    {
+      "item_id": "20245a4e49f540616c7385efb8df68b2af111424",
+      "lede": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "outlet": "techcrunch",
+      "published": "2026-12-08T23:06:51Z",
+      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+    },
+    {
+      "item_id": "d1af61be30a296461db854650dc0860064bbe65c",
+      "lede": "Calls for government to take over research and cloudy rivals to vet users",
+      "outlet": "theregister",
+      "published": "2026-12-09T01:55:55Z",
+      "title": "AI may have become dangerously radioactive, Microsoft president warns",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"
+    },
+    {
+      "item_id": "6f893b86a0281c529592c53ca81d01d8a93ff847",
+      "lede": "Microsoft asks for significant regulation on frontier AI including customer checks and mandatory government evaluations \u2014 firm believes that AI is veering off course and that the sector will not save itself",
+      "outlet": "tomshardware",
+      "published": "2026-12-09T13:30:00Z",
+      "title": "Microsoft says AI is 'veering off course' and 'will not save itself'",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-says-ai-is-veering-off-course-and-will-not-save-itself-firm-calls-for-government-power-to-halt-frontier-ai-releases-and-banking-style-know-your-customer-checks-for-cloud-compute"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }
