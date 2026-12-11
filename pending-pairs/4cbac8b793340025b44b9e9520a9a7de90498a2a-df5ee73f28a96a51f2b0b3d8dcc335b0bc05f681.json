@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+    "lede": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:55:16Z",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  "b": {
+    "item_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+    "lede": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T20:18:19Z",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.588896
+}

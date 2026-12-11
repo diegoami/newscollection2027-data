@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2a67482d8c89ecf2e8fc1ec3b72e51810088d3dd",
+    "lede": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T23:15:51Z",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+  },
+  "b": {
+    "item_id": "c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b",
+    "lede": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T09:44:22Z",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.632936
+}

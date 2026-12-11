@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2c30d28340cfb5726762cc099f8f025f875c7530",
+    "lede": "No workaround is available, but a patch is",
+    "outlet": "theregister",
+    "published": "2026-12-10T17:10:00Z",
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+    "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+  },
+  "b": {
+    "item_id": "c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b",
+    "lede": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T09:44:22Z",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.720239
+}

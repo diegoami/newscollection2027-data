@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5a2f037a32a31a272f70713fa6c5f88d1b944a80",
+    "lede": "Protection blocks calendar printing, may disrupt inline images, and leaves Internet Explorer sessions exposed",
+    "outlet": "theregister",
+    "published": "2026-12-07T17:03:00Z",
+    "title": "Exchange gets another emergency workaround as attackers exploit unpatched flaw",
+    "url": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998"
+  },
+  "b": {
+    "item_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+    "lede": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T20:18:19Z",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.572718
+}

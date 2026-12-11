@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2a67482d8c89ecf2e8fc1ec3b72e51810088d3dd",
+    "lede": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T23:15:51Z",
+    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
+  },
+  "b": {
+    "item_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+    "lede": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T20:18:19Z",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.578973
+}

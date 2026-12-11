@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2c30d28340cfb5726762cc099f8f025f875c7530",
+    "lede": "No workaround is available, but a patch is",
+    "outlet": "theregister",
+    "published": "2026-12-10T17:10:00Z",
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+    "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+  },
+  "b": {
+    "item_id": "81dfed710ef942ccd84c8ec8280dd3da8ffcb868",
+    "lede": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T15:52:58Z",
+    "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  "score": 0.58658
+}

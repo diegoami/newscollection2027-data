@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b96c7478292f013693d40b4f5f0b854b82dfb3de",
+    "lede": "Cloudflare is set to remove the 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms.",
+    "outlet": "tomshardware",
+    "published": "2026-12-10T21:30:00Z",
+    "title": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms",
+    "url": "https://www.tomshardware.com/networking/cloudflare-set-to-remove-1-1-1-1-dns-resolver-from-belgium-following-complaints-from-soccer-streaming-firms-threat-of-daily-100-000-eur-fine-results-in-devices-suddenly-not-working-and-further-internet-balkanization"
+  },
+  "b": {
+    "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86",
+    "lede": "Users relying on 1.1.1.1 in Belgium face disruption from January",
+    "outlet": "theregister",
+    "published": "2026-12-10T21:20:14Z",
+    "title": "Cloudflare to ditch Belgian DNS service rather than play copyright cop",
+    "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+  },
+  "score": 0.59623
+}

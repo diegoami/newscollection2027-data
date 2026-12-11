@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "ce669f95777f8a6d8fabb2f9ccdcdfe3291f9eb0",
+    "lede": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+    "outlet": "wired",
+    "published": "2026-12-10T18:38:50Z",
+    "title": "Only AI Can Understand \u2018Neuralese.\u2019 That\u2019s a Problem for Humans",
+    "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/"
+  },
+  "b": {
+    "item_id": "d225005933e13ff5fd3ace81fa0e72f85b2af31d",
+    "lede": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T11:00:00Z",
+    "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+    "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+  },
+  "score": 0.646788
+}

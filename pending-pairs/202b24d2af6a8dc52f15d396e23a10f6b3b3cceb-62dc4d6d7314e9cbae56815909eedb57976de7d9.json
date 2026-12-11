@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "202b24d2af6a8dc52f15d396e23a10f6b3b3cceb",
+    "lede": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+    "outlet": "techcrunch",
+    "published": "2026-12-10T13:00:08Z",
+    "title": "Government immigration systems around the world exposed millions of people\u2019s passports and travel data",
+    "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+  },
+  "b": {
+    "item_id": "62dc4d6d7314e9cbae56815909eedb57976de7d9",
+    "lede": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities\u2014and in some cases could have allowed attackers to alter information.",
+    "outlet": "wired",
+    "published": "2026-12-10T08:00:00Z",
+    "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+    "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  "score": 0.692851
+}

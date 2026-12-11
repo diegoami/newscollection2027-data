@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "34dab9bee9c452b88ebd76dfdc733efcd9bb6b7e",
+    "lede": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T17:28:06Z",
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+  },
+  "b": {
+    "item_id": "c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b",
+    "lede": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T09:44:22Z",
+    "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.571473
+}

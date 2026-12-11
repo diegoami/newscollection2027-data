@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "34dab9bee9c452b88ebd76dfdc733efcd9bb6b7e",
+    "lede": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T17:28:06Z",
+    "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+    "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/"
+  },
+  "b": {
+    "item_id": "969bf6af002b9e01c2a80e5904393dbac4ffebf9",
+    "lede": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions , warnings that AI is adding to the threat and fears about future vulnerabilities in encryption .",
+    "outlet": "theguardian",
+    "published": "2026-12-07T13:16:42Z",
+    "title": "AI is raising concerns over digital security: tell us how you are responding",
+    "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding"
+  },
+  "score": 0.626497
+}

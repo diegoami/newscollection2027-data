@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "442fa9f3827bdb76b981b27261b78fbebe1dff6d",
+    "lede": "At least 15 companies report data breaches as cybersecurity minister says businesses need to provide \u2018security over service\u2019 Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now? Get our breaking news email , free app or daily news",
+    "outlet": "theguardian",
+    "published": "2026-12-10T09:28:31Z",
+    "title": "Australia cyber-attacks: Bunnings hit as Chemist Warehouse briefly offline and Woolworths faces class action threat",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+  },
+  "b": {
+    "item_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+    "lede": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T20:18:19Z",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.596896
+}

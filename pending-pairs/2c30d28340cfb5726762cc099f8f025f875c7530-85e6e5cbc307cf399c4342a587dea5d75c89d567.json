@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2c30d28340cfb5726762cc099f8f025f875c7530",
+    "lede": "No workaround is available, but a patch is",
+    "outlet": "theregister",
+    "published": "2026-12-10T17:10:00Z",
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+    "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+  },
+  "b": {
+    "item_id": "85e6e5cbc307cf399c4342a587dea5d75c89d567",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T11:35:20Z",
+    "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+  },
+  "score": 0.622385
+}

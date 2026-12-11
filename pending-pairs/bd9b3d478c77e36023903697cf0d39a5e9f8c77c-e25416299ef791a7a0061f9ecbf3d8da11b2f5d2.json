@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+    "lede": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "outlet": "arstechnica",
+    "published": "2026-12-10T21:02:53Z",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  "b": {
+    "item_id": "e25416299ef791a7a0061f9ecbf3d8da11b2f5d2",
+    "lede": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T07:35:31Z",
+    "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+  },
+  "score": 0.778401
+}

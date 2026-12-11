@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27bfce7b1d8fded58036d64c7c155ff3cb8a3384",
+    "lede": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:00:37Z",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  "b": {
+    "item_id": "2c30d28340cfb5726762cc099f8f025f875c7530",
+    "lede": "No workaround is available, but a patch is",
+    "outlet": "theregister",
+    "published": "2026-12-10T17:10:00Z",
+    "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+    "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+  },
+  "score": 0.588602
+}

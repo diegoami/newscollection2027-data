@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27bfce7b1d8fded58036d64c7c155ff3cb8a3384",
+    "lede": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:00:37Z",
+    "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  "b": {
+    "item_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+    "lede": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "outlet": "arstechnica",
+    "published": "2026-12-10T21:02:53Z",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  "score": 0.599307
+}

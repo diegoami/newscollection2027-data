@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "73410d90a1e7ae052e4217ea22041eaec4ad04f2",
+    "lede": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+    "outlet": "theregister",
+    "published": "2026-12-10T16:35:34Z",
+    "title": "Frontier AI agents keep mum about past indiscretions",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839"
+  },
+  "b": {
+    "item_id": "80850f42b87056b6b4d227c95fa2ad9ef4c15a5b",
+    "lede": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-07T09:34:17Z",
+    "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+  },
+  "score": 0.574238
+}

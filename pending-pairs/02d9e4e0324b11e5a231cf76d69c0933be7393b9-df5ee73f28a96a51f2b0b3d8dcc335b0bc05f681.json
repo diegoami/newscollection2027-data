@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "02d9e4e0324b11e5a231cf76d69c0933be7393b9",
+    "lede": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T15:01:11Z",
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+  },
+  "b": {
+    "item_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+    "lede": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T20:18:19Z",
+    "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.695003
+}
