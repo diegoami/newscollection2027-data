@@ -35,14 +35,22 @@
       "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
     },
     {
+      "item_id": "c9786348c477398483ae4ef9c9769da505a65b56",
+      "lede": "Nvidia finally posts filings that reveal it fears outcome of probe into Taiwan sales",
+      "outlet": "theregister",
+      "published": "2026-12-10T05:27:52Z",
+      "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+      "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772"
+    },
+    {
       "item_id": "3e3d1c160e7f9836f7e9c2e879e6f3e6964ba3fa",
       "lede": "Huang's conduct has led to several investigations into Nvidia's operations.",
       "outlet": "bbc-technology",
-      "published": "2026-12-09T23:48:03Z",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "published": "2026-12-10T10:10:25Z",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
       "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }

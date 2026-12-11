@@ -1,0 +1,32 @@
+{
+  "anchor": "8eda00cb7d4dd311eb3241b096d0a1e2d2c1930f",
+  "id": "2026-12-08-8a239d",
+  "items": [
+    {
+      "item_id": "8eda00cb7d4dd311eb3241b096d0a1e2d2c1930f",
+      "lede": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-08T19:34:56Z",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+    },
+    {
+      "item_id": "cbc6a7c4c60fd33ac4c62cfd85b6e6f35cc940cc",
+      "lede": "At least seven took their websites offline after spikes in claims by deceased people and changes to claimants\u2019 details Artificial intelligence attacks hit at least 17 states\u2019 unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday. An official in an affected state who was",
+      "outlet": "theguardian",
+      "published": "2026-12-10T02:11:31Z",
+      "title": "AI attacks targeted at least 17 US states\u2019 unemployment systems",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+    },
+    {
+      "item_id": "081b0cf5ae6e8a5a8dc91dbbc955bd9d4d8ebe5a",
+      "lede": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-10T08:01:11Z",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
