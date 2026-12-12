@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2ed658a90509069c7555cbe451442589044c70bc",
+    "lede": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T17:14:11Z",
+    "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "5d221824c4b53e9f6ab72a7f4e721275754cba7a",
+    "lede": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T09:34:17Z",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  "score": 0.620052
+}

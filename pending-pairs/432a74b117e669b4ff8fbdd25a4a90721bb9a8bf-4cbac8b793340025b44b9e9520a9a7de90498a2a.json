@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+    "lede": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:55:16Z",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  "score": 0.734989
+}

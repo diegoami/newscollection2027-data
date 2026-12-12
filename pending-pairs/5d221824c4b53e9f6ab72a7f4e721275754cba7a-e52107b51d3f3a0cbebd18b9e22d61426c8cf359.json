@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5d221824c4b53e9f6ab72a7f4e721275754cba7a",
+    "lede": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T09:34:17Z",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  "b": {
+    "item_id": "e52107b51d3f3a0cbebd18b9e22d61426c8cf359",
+    "lede": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T06:36:58Z",
+    "title": "Anthropic blocks Claude AI from being used to crack security systems",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o"
+  },
+  "score": 0.574984
+}

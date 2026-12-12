@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1c8aad50fffc5ec1bf25c683decbc6d2ca3331e0",
+    "lede": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-11T23:13:05Z",
+    "title": "Google\u2019s SynthID Detector is checking for C2PA metadata now",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+  },
+  "b": {
+    "item_id": "b8e631073d925bcb87a35427693bf3b731b12af7",
+    "lede": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "outlet": "techcrunch",
+    "published": "2026-12-10T16:39:55Z",
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+  },
+  "score": 0.584679
+}

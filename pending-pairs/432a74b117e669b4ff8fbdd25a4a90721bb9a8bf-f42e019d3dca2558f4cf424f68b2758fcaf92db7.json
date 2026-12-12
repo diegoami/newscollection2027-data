@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7",
+    "lede": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T08:40:20Z",
+    "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/"
+  },
+  "score": 0.854129
+}

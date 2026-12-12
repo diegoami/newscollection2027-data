@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8102d41cb9dfc3df4b93250458ab3606ab1e5f3c",
+    "lede": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T17:30:58Z",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+  },
+  "b": {
+    "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+    "lede": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T14:56:14Z",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  "score": 0.595011
+}

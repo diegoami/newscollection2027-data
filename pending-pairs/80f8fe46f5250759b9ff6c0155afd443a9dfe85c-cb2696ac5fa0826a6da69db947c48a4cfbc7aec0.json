@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "80f8fe46f5250759b9ff6c0155afd443a9dfe85c",
+    "lede": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T09:44:22Z",
+    "title": "Microsoft fixes boot issues caused by recent Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  "b": {
+    "item_id": "cb2696ac5fa0826a6da69db947c48a4cfbc7aec0",
+    "lede": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows 11 wallpapers, with a series of designs replacing Bloom, the current default. There are three collections, all available on the [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-11T18:10:38Z",
+    "title": "This is Microsoft\u2019s new Windows 11 wallpaper",
+    "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"
+  },
+  "score": 0.575545
+}

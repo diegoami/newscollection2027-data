@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5f31af369b4cfaf8dca83f7e692d23a7d59d61e6",
+    "lede": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T11:56:28Z",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  "b": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "score": 0.604609
+}

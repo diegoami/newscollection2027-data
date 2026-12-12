@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+    "lede": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T19:55:16Z",
+    "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  "b": {
+    "item_id": "8102d41cb9dfc3df4b93250458ab3606ab1e5f3c",
+    "lede": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T17:30:58Z",
+    "title": "FL Studio tells users 'please update' to fix code execution flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+  },
+  "score": 0.578964
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "b": {
+    "item_id": "ec4d3306f132410f40408b7d4219a506e76ebc68",
+    "lede": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:11:08Z",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  "score": 0.586074
+}

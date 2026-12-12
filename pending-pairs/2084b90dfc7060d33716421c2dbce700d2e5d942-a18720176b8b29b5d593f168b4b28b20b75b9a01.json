@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+    "lede": "Microsoft\u2019s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
+    "outlet": "zdnet",
+    "published": "2026-12-08T19:33:36Z",
+    "title": "Microsoft patches 1,329 Windows bugs \u2013 and 2 are being exploited",
+    "url": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/"
+  },
+  "b": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "score": 0.663274
+}

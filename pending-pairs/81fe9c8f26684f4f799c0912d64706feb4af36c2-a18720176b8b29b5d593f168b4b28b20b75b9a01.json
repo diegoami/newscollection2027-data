@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "81fe9c8f26684f4f799c0912d64706feb4af36c2",
+    "lede": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+    "outlet": "theregister",
+    "published": "2026-12-09T12:01:23Z",
+    "title": "UK plans new powers to keep suspected hackers on a tight leash",
+    "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"
+  },
+  "b": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "score": 0.580262
+}

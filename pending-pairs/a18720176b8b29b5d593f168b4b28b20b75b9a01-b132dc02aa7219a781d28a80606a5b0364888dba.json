@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "b": {
+    "item_id": "b132dc02aa7219a781d28a80606a5b0364888dba",
+    "lede": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-09T19:05:08Z",
+    "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+    "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go"
+  },
+  "score": 0.714221
+}

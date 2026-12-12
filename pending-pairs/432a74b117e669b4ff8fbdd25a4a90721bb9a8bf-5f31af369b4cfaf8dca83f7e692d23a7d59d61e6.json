@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "5f31af369b4cfaf8dca83f7e692d23a7d59d61e6",
+    "lede": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T11:56:28Z",
+    "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  "score": 0.728283
+}

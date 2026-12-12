@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+    "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T09:57:06Z",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  "b": {
+    "item_id": "6bdb78f45f409b63c0d0a2c9622f9dc76a5a896a",
+    "lede": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-12T00:28:04Z",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+  },
+  "score": 0.690664
+}

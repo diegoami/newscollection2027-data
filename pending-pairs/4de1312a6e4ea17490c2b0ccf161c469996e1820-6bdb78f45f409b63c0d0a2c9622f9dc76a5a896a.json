@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4de1312a6e4ea17490c2b0ccf161c469996e1820",
+    "lede": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T20:16:48Z",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+  },
+  "b": {
+    "item_id": "6bdb78f45f409b63c0d0a2c9622f9dc76a5a896a",
+    "lede": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-12T00:28:04Z",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+  },
+  "score": 0.708255
+}

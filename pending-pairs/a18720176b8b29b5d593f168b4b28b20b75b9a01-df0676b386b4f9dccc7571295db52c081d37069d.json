@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a18720176b8b29b5d593f168b4b28b20b75b9a01",
+    "lede": "A second security flaw is discovered in Windows\u2019 Internet Information Services, potentially allowing for remote code injection.",
+    "outlet": "zdnet",
+    "published": "2026-12-11T16:27:12Z",
+    "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
+    "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+  },
+  "b": {
+    "item_id": "df0676b386b4f9dccc7571295db52c081d37069d",
+    "lede": "The remote access software maker said it has implemented server-side changes but is asking users to still update their software to prevent intrusions.",
+    "outlet": "techcrunch",
+    "published": "2026-12-08T14:56:14Z",
+    "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+    "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+  },
+  "score": 0.62377
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "6decf2022111c41ecc88df318fcfa14f25f72e2b",
+    "lede": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T10:52:26Z",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+  },
+  "score": 0.732444
+}

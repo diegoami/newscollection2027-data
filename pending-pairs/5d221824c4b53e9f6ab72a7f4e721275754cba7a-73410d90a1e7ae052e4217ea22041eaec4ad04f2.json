@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5d221824c4b53e9f6ab72a7f4e721275754cba7a",
+    "lede": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T09:34:17Z",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  "b": {
+    "item_id": "73410d90a1e7ae052e4217ea22041eaec4ad04f2",
+    "lede": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+    "outlet": "theregister",
+    "published": "2026-12-10T16:35:34Z",
+    "title": "Frontier AI agents keep mum about past indiscretions",
+    "url": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839"
+  },
+  "score": 0.657783
+}

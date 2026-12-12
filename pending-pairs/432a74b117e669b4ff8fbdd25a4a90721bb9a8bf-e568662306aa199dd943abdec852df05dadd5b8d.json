@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "e568662306aa199dd943abdec852df05dadd5b8d",
+    "lede": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+    "outlet": "theregister",
+    "published": "2026-12-09T13:23:00Z",
+    "title": "Microsoft issues a hotpatch for a hotpatch on the same day",
+    "url": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+  },
+  "score": 0.582744
+}

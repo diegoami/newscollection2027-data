@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "02d9e4e0324b11e5a231cf76d69c0933be7393b9",
+    "lede": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T15:01:11Z",
+    "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
+  },
+  "b": {
+    "item_id": "5d221824c4b53e9f6ab72a7f4e721275754cba7a",
+    "lede": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T09:34:17Z",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  "score": 0.598382
+}

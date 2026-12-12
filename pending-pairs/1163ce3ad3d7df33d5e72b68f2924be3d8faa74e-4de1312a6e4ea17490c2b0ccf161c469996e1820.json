@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1163ce3ad3d7df33d5e72b68f2924be3d8faa74e",
+    "lede": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T09:57:06Z",
+    "title": "Australia Post discloses data breach affecting 5 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
+  },
+  "b": {
+    "item_id": "4de1312a6e4ea17490c2b0ccf161c469996e1820",
+    "lede": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T20:16:48Z",
+    "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+  },
+  "score": 0.674563
+}
