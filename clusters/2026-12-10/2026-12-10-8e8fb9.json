@@ -1,0 +1,24 @@
+{
+  "anchor": "cc573156c880c4bc0e0e40ec49a4fd2d19988b7f",
+  "id": "2026-12-10-8e8fb9",
+  "items": [
+    {
+      "item_id": "cc573156c880c4bc0e0e40ec49a4fd2d19988b7f",
+      "lede": "With help from partners like Samsung, Warby Parker and Gentle Monster, Google is taking ambient computing to a whole new level.",
+      "outlet": "engadget",
+      "published": "2026-12-10T14:00:00Z",
+      "title": "Google Intelligent Eyewear review: The best vessel for Gemini yet",
+      "url": "https://www.engadget.com/2341637/google-intelligent-eyewear-review/"
+    },
+    {
+      "item_id": "f7797b112beb8b4d1344f73a3d2d9ad4ddac9f9f",
+      "lede": "Samsung and Google\u2019s first smart glasses, branded \u201cIntelligent Eyewear,\u201d put the helpful Gemini assistant on your face. But you\u2019re still wearing a camera in public.",
+      "outlet": "wired",
+      "published": "2026-12-10T14:00:00Z",
+      "title": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
+      "url": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

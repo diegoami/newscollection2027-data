@@ -1,0 +1,24 @@
+{
+  "anchor": "5d93c3fbfd5ac9245d837ffa8428522eeddd5c3e",
+  "id": "2026-12-09-02f6d7",
+  "items": [
+    {
+      "item_id": "5d93c3fbfd5ac9245d837ffa8428522eeddd5c3e",
+      "lede": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "outlet": "arstechnica",
+      "published": "2026-12-09T19:24:38Z",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"
+    },
+    {
+      "item_id": "13b5ab3a3be6956902ae6a423695e5e98e0bade2",
+      "lede": "Backblaze gets caught with a tracking pixel leaking metadata in its user-private pages... again \u2014 an exercise in poor timing after an updated terms-of-service page raises questions about data harvesting",
+      "outlet": "tomshardware",
+      "published": "2026-12-11T10:05:00Z",
+      "title": "LinkedIn tracking pixel caught leaking private Backblaze B2 file names and IDs",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/linkedin-tracking-pixel-caught-leaking-private-backblaze-b2-file-names-and-ids-repeat-of-2021-facebook-mishap-lands-amid-tos-backlash-over-ad-sales-and-ai"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

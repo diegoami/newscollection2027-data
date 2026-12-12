@@ -1,0 +1,64 @@
+{
+  "anchor": "c64bdd6044aadc1070d9d4cc3acc4c84e741b43c",
+  "id": "2026-12-10-f9d503",
+  "items": [
+    {
+      "item_id": "c64bdd6044aadc1070d9d4cc3acc4c84e741b43c",
+      "lede": "This will be the CEO\u2019s fourth government committee appearance after reports of his affair with a businesswoman suspected of helping smuggle Nvidia chips to China Nvidia CEO Jensen Huang will appear before a classified hearing in Washington DC on Thursday amid intense scrutiny after becoming embroiled in what US intelligence believes to be an international espionage scandal. Huang will take",
+      "outlet": "theguardian",
+      "published": "2026-12-10T10:00:24Z",
+      "title": "Jensen Huang to testify before the House intelligence committee",
+      "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+    },
+    {
+      "item_id": "82d7d52331d07f482c200872fa1eb6affb30b44a",
+      "lede": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "outlet": "wired",
+      "published": "2026-12-10T20:31:32Z",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker\u2019s Business Model",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+    },
+    {
+      "item_id": "7c0c07d53168f8bf2b363886fb2c280c04194794",
+      "lede": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "outlet": "techcrunch",
+      "published": "2026-12-10T21:20:03Z",
+      "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+    },
+    {
+      "item_id": "2428f0133924e16a969319049ae8b94b128b4460",
+      "lede": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-10T21:28:16Z",
+      "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    },
+    {
+      "item_id": "fea973eff90ea535e7418a53f3b7a32ffa48b02e",
+      "lede": "The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.",
+      "outlet": "engadget",
+      "published": "2026-12-10T21:52:47Z",
+      "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+      "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/"
+    },
+    {
+      "item_id": "6ed573c85ce69fcdfa701bedeb35257be02c136d",
+      "lede": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-11T11:15:53Z",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+    },
+    {
+      "item_id": "5ac9edfd77066c7a1feae4c3a070bd8d4367b802",
+      "lede": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
+      "outlet": "tomshardware",
+      "published": "2026-12-11T17:49:54Z",
+      "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

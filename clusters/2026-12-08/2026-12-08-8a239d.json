@@ -25,8 +25,16 @@
       "published": "2026-12-10T08:01:11Z",
       "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
       "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+    },
+    {
+      "item_id": "8422aba5b4fc4d59d0d033e708c6e2b68fb543f9",
+      "lede": "Some of the states have taken the systems completely offline.",
+      "outlet": "engadget",
+      "published": "2026-12-10T19:11:08Z",
+      "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
+      "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

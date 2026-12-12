@@ -1,0 +1,24 @@
+{
+  "anchor": "e988c2266d7e0befac76512dd088b2fbd94a6c80",
+  "id": "2026-12-10-073d1f",
+  "items": [
+    {
+      "item_id": "e988c2266d7e0befac76512dd088b2fbd94a6c80",
+      "lede": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "outlet": "techcrunch",
+      "published": "2026-12-10T14:58:02Z",
+      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+    },
+    {
+      "item_id": "45bc32881a88434a578212c168061d82e18f29a6",
+      "lede": "Nvidia-backed company\u2019s \u2018temporary pause\u2019 at West Virginia site in US adds to fears about AI buildout funds A London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the global AI buildout is on shaky ground. Nscale, which is backed by the chip firm Nvidia, said it would \u201ctemporarily pause\u201d",
+      "outlet": "theguardian",
+      "published": "2026-12-10T15:14:45Z",
+      "title": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
+      "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

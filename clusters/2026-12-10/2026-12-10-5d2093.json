@@ -1,0 +1,24 @@
+{
+  "anchor": "e7debb1af93b211907c28e1f6f5bbb136ddb884e",
+  "id": "2026-12-10-5d2093",
+  "items": [
+    {
+      "item_id": "e7debb1af93b211907c28e1f6f5bbb136ddb884e",
+      "lede": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "outlet": "techcrunch",
+      "published": "2026-12-10T21:58:08Z",
+      "title": "Rocket Money promised subscription savings \u2014 now it\u2019s paying $27.5M to settle FTC claims",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"
+    },
+    {
+      "item_id": "e3c8a1bc4162232f7b0436d245eec39ecaf126a8",
+      "lede": "A federal judge must approve the settlement before customer refunds can be issued.",
+      "outlet": "zdnet",
+      "published": "2026-12-11T19:07:26Z",
+      "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics",
+      "url": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

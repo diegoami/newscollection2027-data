@@ -1,0 +1,40 @@
+{
+  "anchor": "62dc4d6d7314e9cbae56815909eedb57976de7d9",
+  "id": "2026-12-10-1c385e",
+  "items": [
+    {
+      "item_id": "62dc4d6d7314e9cbae56815909eedb57976de7d9",
+      "lede": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities\u2014and in some cases could have allowed attackers to alter information.",
+      "outlet": "wired",
+      "published": "2026-12-10T08:00:00Z",
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+    },
+    {
+      "item_id": "202b24d2af6a8dc52f15d396e23a10f6b3b3cceb",
+      "lede": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+      "outlet": "techcrunch",
+      "published": "2026-12-10T13:00:08Z",
+      "title": "Government immigration systems around the world exposed millions of people\u2019s passports and travel data",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+    },
+    {
+      "item_id": "a4134213e685841696e19b6da03818484434c67f",
+      "lede": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
+      "outlet": "arstechnica",
+      "published": "2026-12-11T11:00:59Z",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+    },
+    {
+      "item_id": "bcb63716c7a53b39e561c6694b7ec48773141e54",
+      "lede": "A researcher claimed to have accessed millions of passport and visa applications in vulnerable immigration systems.",
+      "outlet": "engadget",
+      "published": "2026-12-11T18:25:15Z",
+      "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+      "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
