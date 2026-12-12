@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "202b24d2af6a8dc52f15d396e23a10f6b3b3cceb",
+    "lede": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+    "outlet": "techcrunch",
+    "published": "2026-12-10T13:00:08Z",
+    "title": "Government immigration systems around the world exposed millions of people\u2019s passports and travel data",
+    "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/"
+  },
+  "b": {
+    "item_id": "f14eb58de81bcca38aad7e12974f62b476d995d0",
+    "lede": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+    "outlet": "theregister",
+    "published": "2026-12-11T14:01:00Z",
+    "title": "VIP passports exposed by Swiss cheese border security",
+    "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+  },
+  "score": 0.626012
+}

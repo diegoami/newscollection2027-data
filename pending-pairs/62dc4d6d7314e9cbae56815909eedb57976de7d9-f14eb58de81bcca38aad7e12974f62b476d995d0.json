@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "62dc4d6d7314e9cbae56815909eedb57976de7d9",
+    "lede": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities\u2014and in some cases could have allowed attackers to alter information.",
+    "outlet": "wired",
+    "published": "2026-12-10T08:00:00Z",
+    "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+    "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+  },
+  "b": {
+    "item_id": "f14eb58de81bcca38aad7e12974f62b476d995d0",
+    "lede": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
+    "outlet": "theregister",
+    "published": "2026-12-11T14:01:00Z",
+    "title": "VIP passports exposed by Swiss cheese border security",
+    "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
+  },
+  "score": 0.598764
+}

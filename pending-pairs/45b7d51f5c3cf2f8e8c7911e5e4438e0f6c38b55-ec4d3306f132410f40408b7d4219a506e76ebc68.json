@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "45b7d51f5c3cf2f8e8c7911e5e4438e0f6c38b55",
+    "lede": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-12T14:10:19Z",
+    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/"
+  },
+  "b": {
+    "item_id": "ec4d3306f132410f40408b7d4219a506e76ebc68",
+    "lede": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-09T20:11:08Z",
+    "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
+    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  "score": 0.571991
+}

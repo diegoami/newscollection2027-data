@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+    "lede": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+    "outlet": "tomshardware",
+    "published": "2026-12-12T16:20:00Z",
+    "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+    "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled"
+  },
+  "b": {
+    "item_id": "6decf2022111c41ecc88df318fcfa14f25f72e2b",
+    "lede": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-10T10:52:26Z",
+    "title": "Microsoft fixes printing issues triggered by security updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/"
+  },
+  "score": 0.583322
+}

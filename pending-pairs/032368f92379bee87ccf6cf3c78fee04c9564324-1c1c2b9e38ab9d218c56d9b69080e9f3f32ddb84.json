@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "032368f92379bee87ccf6cf3c78fee04c9564324",
+    "lede": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-08T18:41:02Z",
+    "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
+  },
+  "b": {
+    "item_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+    "lede": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+    "outlet": "tomshardware",
+    "published": "2026-12-12T16:20:00Z",
+    "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+    "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled"
+  },
+  "score": 0.618911
+}
