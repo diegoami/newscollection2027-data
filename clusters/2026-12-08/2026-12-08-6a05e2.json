@@ -57,8 +57,16 @@
       "published": "2026-12-11T08:23:15Z",
       "title": "Microsoft confirms Windows Hello issues after December updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+    },
+    {
+      "item_id": "1e7d355cad432365d807b705698f0071e65dab04",
+      "lede": "Phone Link loses its voice as Redmond's 'days since last incident' counter stays at zero",
+      "outlet": "theregister",
+      "published": "2026-12-11T12:30:00Z",
+      "title": "Microsoft admits Bluetooth hands-free calling problems after latest update",
+      "url": "https://www.theregister.com/os-platforms/2026/12/11/microsoft-admits-bluetooth-hands-free-calling-problems-after-latest-update/5316040"
     }
   ],
   "status": "analyzed",
-  "version": 3
+  "version": 4
 }

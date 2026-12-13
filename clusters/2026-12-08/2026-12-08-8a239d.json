@@ -33,8 +33,16 @@
       "published": "2026-12-10T19:11:08Z",
       "title": "Unemployment websites in at least 17 states have been hit by major cyberattacks",
       "url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/"
+    },
+    {
+      "item_id": "485471e41fc548fa537b79fa922e22d8b0665b99",
+      "lede": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland \u2019s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration",
+      "outlet": "theguardian",
+      "published": "2026-12-12T03:13:27Z",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }

@@ -57,8 +57,16 @@
       "published": "2026-12-11T16:27:12Z",
       "title": "Microsoft issues emergency Windows patch to business users after \u2018active exploitation\u2019",
       "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
+    },
+    {
+      "item_id": "dc365c7d681fbd856a2d67f136727dc4eb74c926",
+      "lede": "'One of the most dangerous vulnerabilities I\u2019ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "outlet": "theregister",
+      "published": "2026-12-11T19:31:02Z",
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+      "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }
