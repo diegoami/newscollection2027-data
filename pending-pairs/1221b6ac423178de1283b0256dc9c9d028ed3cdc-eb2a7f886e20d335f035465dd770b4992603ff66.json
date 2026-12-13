@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
+    "lede": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-12T19:13:02Z",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  "b": {
+    "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66",
+    "lede": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-12T15:16:54Z",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+  },
+  "score": 0.824337
+}

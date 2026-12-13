@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
+    "lede": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-12T19:13:02Z",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  "b": {
+    "item_id": "7f00cb24c582a134fecd6fc65c2152d2c3a5a99c",
+    "lede": "Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-11T16:21:44Z",
+    "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+    "url": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo"
+  },
+  "score": 0.585784
+}
