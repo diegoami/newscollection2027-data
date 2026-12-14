@@ -1,0 +1,36 @@
+{
+  "cluster_id": "2026-12-11-2a70ae",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-14T02:09:13Z",
+  "headline": "Voyager 1 resumes contact with engineers after reset",
+  "summary": "Voyager 1 stopped communicating, prompting a reset by turning it off and on again. The probe, now more than a light-day from Earth, has since resumed talking with engineers, though replies still take about two days given the distance.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Voyager 1 stopped communicating, and engineers responded by resetting it.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "ca0ca932a416d7e8d0e6bbd6e0ca65a448ba6375", "quote": "Voyager 1 stopped communicating"},
+        {"outlet": "theregister", "item_id": "972a9ce7ae63f7f8bd2eca2cc2e15dda569f3654", "quote": "turning it off and on again"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Voyager 1 has resumed communicating with engineers following the reset.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "972a9ce7ae63f7f8bd2eca2cc2e15dda569f3654", "quote": "Voyager 1 resumes talking to engineers after a computer reset"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Communication with Voyager 1 is slow because of its great distance from Earth.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "ca0ca932a416d7e8d0e6bbd6e0ca65a448ba6375", "quote": "more than one light-day from Earth"},
+        {"outlet": "theregister", "item_id": "972a9ce7ae63f7f8bd2eca2cc2e15dda569f3654", "quote": "Allow two days for a reply"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

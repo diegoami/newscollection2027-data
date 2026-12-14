@@ -1,0 +1,24 @@
+{
+  "anchor": "ca0ca932a416d7e8d0e6bbd6e0ca65a448ba6375",
+  "id": "2026-12-11-2a70ae",
+  "items": [
+    {
+      "item_id": "ca0ca932a416d7e8d0e6bbd6e0ca65a448ba6375",
+      "lede": "Voyager 1 is now more than one light-day from Earth.",
+      "outlet": "arstechnica",
+      "published": "2026-12-11T20:07:30Z",
+      "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+    },
+    {
+      "item_id": "972a9ce7ae63f7f8bd2eca2cc2e15dda569f3654",
+      "lede": "Have you tried turning it off and on again? Allow two days for a reply",
+      "outlet": "theregister",
+      "published": "2026-12-13T08:33:00Z",
+      "title": "Voyager 1 resumes talking to engineers after a computer reset",
+      "url": "https://www.theregister.com/offbeat/2026/12/13/voyager-1-resumes-talking-to-engineers-after-a-computer-reset/5316115"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-11-cb8974",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-14T02:09:13Z",
+  "headline": "FAA data show rising delivery drone noise complaints",
+  "summary": "FAA data show noise complaints about delivery drones rising as the drones reach more US cities. One outlet quantifies the increase as a tripling of complaints, while residents are building their own trackers to monitor how often drones pass near their homes.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "FAA data show delivery drone noise complaints have risen sharply.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "382ed8864a4999718cd7a09a9c0c8cb55cde6588", "quote": "Noise complaints soar as delivery drones reach more US cities"},
+        {"outlet": "tomshardware", "item_id": "662590492d7a0986bdf665098621193e991da5c4", "quote": "FAA drone noise complaints triple"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Residents are building their own devices to track delivery drones.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "662590492d7a0986bdf665098621193e991da5c4", "quote": "people are building their own drone trackers"},
+        {"outlet": "arstechnica", "item_id": "382ed8864a4999718cd7a09a9c0c8cb55cde6588", "quote": "how you can track it"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": ["c1"],
+      "explanation": "Tom's Hardware quantifies the rise as a tripling of complaints, while Ars Technica's text only says complaints are soaring without giving a figure.",
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "662590492d7a0986bdf665098621193e991da5c4", "quote": "FAA drone noise complaints triple"},
+        {"outlet": "arstechnica", "item_id": "382ed8864a4999718cd7a09a9c0c8cb55cde6588", "quote": "Noise complaints soar as delivery drones reach more US cities"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

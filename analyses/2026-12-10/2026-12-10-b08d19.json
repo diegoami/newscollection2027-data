@@ -1,1 +1,57 @@
-{"cluster_id": "2026-12-10-b08d19", "cluster_version": 1, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-12T02:18:24Z", "headline": "Cloudflare to remove 1.1.1.1 DNS resolver from Belgium", "summary": "Cloudflare is set to remove its 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms, with users relying on it in Belgium facing disruption from January. The Register frames the move as Cloudflare declining to act as a copyright enforcer.", "claims": [{"id": "c1", "statement": "Cloudflare is set to remove its 1.1.1.1 DNS resolver from Belgium", "sources": [{"outlet": "tomshardware", "item_id": "b96c7478292f013693d40b4f5f0b854b82dfb3de", "quote": "Cloudflare is set to remove the 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms."}, {"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "Users relying on 1.1.1.1 in Belgium face disruption from January"}]}, {"id": "c2", "statement": "The move follows complaints from soccer streaming firms", "sources": [{"outlet": "tomshardware", "item_id": "b96c7478292f013693d40b4f5f0b854b82dfb3de", "quote": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium following complaints from soccer streaming firms"}]}, {"id": "c3", "statement": "The Register frames it as Cloudflare declining to act as a copyright enforcer", "sources": [{"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "Cloudflare to ditch Belgian DNS service rather than play copyright cop"}]}, {"id": "c4", "statement": "Disruption for Belgian users relying on 1.1.1.1 begins in January", "sources": [{"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "Users relying on 1.1.1.1 in Belgium face disruption from January"}]}], "discrepancies": [], "agreement": "full"}
+{
+  "cluster_id": "2026-12-10-b08d19",
+  "cluster_version": 2,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-14T02:09:13Z",
+  "headline": "Cloudflare to withdraw 1.1.1.1 DNS service from Belgium",
+  "summary": "Cloudflare plans to stop offering its 1.1.1.1 public DNS resolver in Belgium, with outlets differing on the exact date and on whether soccer-streaming complaints or a court order to block copyright-infringing sites is the stated reason.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Cloudflare is removing its 1.1.1.1 DNS resolver from Belgium.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "Cloudflare to ditch Belgian DNS service"},
+        {"outlet": "tomshardware", "item_id": "b96c7478292f013693d40b4f5f0b854b82dfb3de", "quote": "Cloudflare set to remove 1.1.1.1 DNS resolver from Belgium"},
+        {"outlet": "bleepingcomputer", "item_id": "ee9febba20f1564cecdce628007f412494f3db9f", "quote": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The withdrawal is set to take effect on January 2, 2027.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "ee9febba20f1564cecdce628007f412494f3db9f", "quote": "on January 2, 2027"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Users of the service in Belgium will face disruption.",
+      "sources": [
+        {"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "face disruption from January"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "medium",
+      "claim_ids": ["c2", "c3"],
+      "explanation": "Bleeping Computer gives an exact withdrawal date, while The Register only says the disruption begins sometime in January.",
+      "quotes": [
+        {"outlet": "bleepingcomputer", "item_id": "ee9febba20f1564cecdce628007f412494f3db9f", "quote": "on January 2, 2027"},
+        {"outlet": "theregister", "item_id": "e6eba389c53f2ccb027732506dead42d18e78a86", "quote": "face disruption from January"}
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": ["c1"],
+      "explanation": "Tom's Hardware attributes the move to complaints from soccer streaming firms, while Bleeping Computer attributes it to a court order requiring site-blocking.",
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "b96c7478292f013693d40b4f5f0b854b82dfb3de", "quote": "following complaints from soccer streaming firms"},
+        {"outlet": "bleepingcomputer", "item_id": "ee9febba20f1564cecdce628007f412494f3db9f", "quote": "following a court order requiring it to block access to copyright-infringing websites"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

@@ -1,0 +1,24 @@
+{
+  "anchor": "382ed8864a4999718cd7a09a9c0c8cb55cde6588",
+  "id": "2026-12-11-cb8974",
+  "items": [
+    {
+      "item_id": "382ed8864a4999718cd7a09a9c0c8cb55cde6588",
+      "lede": "See where delivery drone noise is becoming a problem and how you can track it.",
+      "outlet": "arstechnica",
+      "published": "2026-12-11T19:25:36Z",
+      "title": "Noise complaints soar as delivery drones reach more US cities, FAA data shows",
+      "url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/"
+    },
+    {
+      "item_id": "662590492d7a0986bdf665098621193e991da5c4",
+      "lede": "As more delivery drones get deployed, more noise complaints are being filed, and people are building their own drone trackers showing how often the drones pass by their homes.",
+      "outlet": "tomshardware",
+      "published": "2026-12-12T21:05:00Z",
+      "title": "FAA drone noise complaints triple as residents build devices to track obnoxious 'flying leaf blower' delivery drones",
+      "url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

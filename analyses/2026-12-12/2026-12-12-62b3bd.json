@@ -1,0 +1,85 @@
+{
+  "cluster_id": "2026-12-12-62b3bd",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-14T02:09:13Z",
+  "headline": "Video games used to slow AI-driven cyberattacks in test",
+  "summary": "Researchers found that video games such as Tetris can distract AI agents carrying out simulated cyberattacks during security assessments of an AWS environment. Accounts differ on which games were named, on who ran the test, and on how much the distraction slowed the attacks.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Video games such as Tetris can distract or disrupt AI agents carrying out cyberattacks.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"},
+        {"outlet": "theverge", "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc", "quote": "Researchers derailed AI cyberattacks with video games"},
+        {"outlet": "techcrunch", "item_id": "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57", "quote": "video games like Tetris can hinder AI cyberattacks"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The test involved AI agents performing a security assessment of an AWS environment.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "security assessments of an AWS environment"},
+        {"outlet": "theverge", "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc", "quote": "perform a security assessment of a vulnerable AWS environment"},
+        {"outlet": "tomshardware", "item_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8", "quote": "during AWS cyberattacks"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Security firm Tracebit ran the test.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc", "quote": "Security firm Tracebit demonstrated"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The games used in the test included Tetris and others.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "Tetris, Breakout"},
+        {"outlet": "theverge", "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc", "quote": "games modeled on Tetris, Space Invaders, Breakout"},
+        {"outlet": "tomshardware", "item_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8", "quote": "Tetris, Pong, and Frogger"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "The games delayed the agents and lowered their attack success rate.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8", "quote": "delayed the AI agents by over 45 minutes and reduced their success rate by 21%"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": ["c3"],
+      "explanation": "The Verge names Tracebit as the firm behind the test; Bleeping Computer's text does not name a firm.",
+      "quotes": [
+        {"outlet": "theverge", "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc", "quote": "Security firm Tracebit demonstrated"},
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "AI agents conducting security assessments of an AWS environment got sidetracked by video games"}
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": ["c4"],
+      "explanation": "Outlets name different subsets of games used in the test: Tetris and Breakout versus Tetris, Pong and Frogger.",
+      "quotes": [
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "Tetris, Breakout"},
+        {"outlet": "tomshardware", "item_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8", "quote": "Tetris, Pong, and Frogger"}
+      ]
+    },
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": ["c5"],
+      "explanation": "Tom's Hardware gives specific figures for the delay and reduced success rate; Bleeping Computer's text only says significant time and resources were spent.",
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8", "quote": "delayed the AI agents by over 45 minutes and reduced their success rate by 21%"},
+        {"outlet": "bleepingcomputer", "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66", "quote": "spending significant time and resources on them"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}
