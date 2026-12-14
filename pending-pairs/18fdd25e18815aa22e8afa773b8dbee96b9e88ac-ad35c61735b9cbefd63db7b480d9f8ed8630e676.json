@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "18fdd25e18815aa22e8afa773b8dbee96b9e88ac",
+    "lede": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
+    "outlet": "tomshardware",
+    "published": "2026-12-14T10:05:00Z",
+    "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia\u2019s vGPU license",
+    "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance"
+  },
+  "b": {
+    "item_id": "ad35c61735b9cbefd63db7b480d9f8ed8630e676",
+    "lede": "The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.",
+    "outlet": "engadget",
+    "published": "2026-12-13T00:45:00Z",
+    "title": "Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple",
+    "url": "https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/"
+  },
+  "score": 0.589524
+}

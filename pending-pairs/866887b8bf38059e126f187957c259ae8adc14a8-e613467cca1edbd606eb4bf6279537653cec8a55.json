@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "866887b8bf38059e126f187957c259ae8adc14a8",
+    "lede": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T14:04:56Z",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.576504
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+    "lede": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "outlet": "arstechnica",
+    "published": "2026-12-10T21:02:53Z",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  "b": {
+    "item_id": "c7e8b7d3635479801b122358f721d874eea70144",
+    "lede": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+    "outlet": "theregister",
+    "published": "2026-12-14T14:31:00Z",
+    "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+  },
+  "score": 0.63676
+}

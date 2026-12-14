@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5d221824c4b53e9f6ab72a7f4e721275754cba7a",
+    "lede": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T09:34:17Z",
+    "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.595954
+}

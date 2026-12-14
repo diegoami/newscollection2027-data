@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
+    "lede": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-12T19:13:02Z",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.608907
+}

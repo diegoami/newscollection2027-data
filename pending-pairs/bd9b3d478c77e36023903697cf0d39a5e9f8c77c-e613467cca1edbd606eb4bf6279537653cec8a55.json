@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+    "lede": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+    "outlet": "arstechnica",
+    "published": "2026-12-10T21:02:53Z",
+    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+    "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.6536
+}

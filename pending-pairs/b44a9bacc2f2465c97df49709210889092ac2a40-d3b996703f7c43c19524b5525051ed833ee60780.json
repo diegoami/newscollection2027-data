@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b44a9bacc2f2465c97df49709210889092ac2a40",
+    "lede": "Looks like a bad update is the cause rather than an AI-powered cyberattack",
+    "outlet": "theregister",
+    "published": "2026-12-13T22:22:10Z",
+    "title": "Microsoft has broken its own cloud again \u2013 this time Azure storage, and a dozen downstream services",
+    "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+  },
+  "b": {
+    "item_id": "d3b996703f7c43c19524b5525051ed833ee60780",
+    "lede": "Bad update, not a cyberattack, was the cause of 11-hour SNAFU",
+    "outlet": "theregister",
+    "published": "2026-12-13T22:22:10Z",
+    "title": "Microsoft's latest outage is mostly over",
+    "url": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267"
+  },
+  "score": 0.642039
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "b": {
+    "item_id": "b498d000705fa838f19912472134c455db3974c8",
+    "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T11:46:23Z",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  "score": 0.739674
+}

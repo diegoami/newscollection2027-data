@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0701d8d2a0516ff339a587208a9228ddcc34294c",
+    "lede": "Kamil Skowron\u2019s open-source VRAMShare lets Nvidia and AMD Radeon GPUs in one Linux PC share VRAM directly, skipping system RAM.",
+    "outlet": "tomshardware",
+    "published": "2026-12-14T11:05:00Z",
+    "title": "Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+    "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
+  },
+  "b": {
+    "item_id": "18fdd25e18815aa22e8afa773b8dbee96b9e88ac",
+    "lede": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
+    "outlet": "tomshardware",
+    "published": "2026-12-14T10:05:00Z",
+    "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia\u2019s vGPU license",
+    "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance"
+  },
+  "score": 0.649715
+}

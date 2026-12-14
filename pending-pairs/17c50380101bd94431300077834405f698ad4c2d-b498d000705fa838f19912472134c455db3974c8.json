@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "17c50380101bd94431300077834405f698ad4c2d",
+    "lede": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T08:44:29Z",
+    "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/"
+  },
+  "b": {
+    "item_id": "b498d000705fa838f19912472134c455db3974c8",
+    "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T11:46:23Z",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  "score": 0.690575
+}

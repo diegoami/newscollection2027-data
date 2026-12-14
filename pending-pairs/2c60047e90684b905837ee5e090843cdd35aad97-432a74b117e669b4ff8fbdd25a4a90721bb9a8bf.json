@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2c60047e90684b905837ee5e090843cdd35aad97",
+    "lede": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T12:53:26Z",
+    "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/"
+  },
+  "b": {
+    "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+    "lede": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T08:23:15Z",
+    "title": "Microsoft confirms Windows Hello issues after December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/"
+  },
+  "score": 0.638147
+}
