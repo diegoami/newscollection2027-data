@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+    "lede": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T09:54:27Z",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+  },
+  "b": {
+    "item_id": "b498d000705fa838f19912472134c455db3974c8",
+    "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T11:46:23Z",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  "score": 0.772703
+}

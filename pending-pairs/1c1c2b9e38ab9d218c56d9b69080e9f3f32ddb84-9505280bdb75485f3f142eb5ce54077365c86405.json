@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+    "lede": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting.",
+    "outlet": "tomshardware",
+    "published": "2026-12-12T16:20:00Z",
+    "title": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update",
+    "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled"
+  },
+  "b": {
+    "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+    "lede": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T18:14:25Z",
+    "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+    "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/"
+  },
+  "score": 0.654214
+}

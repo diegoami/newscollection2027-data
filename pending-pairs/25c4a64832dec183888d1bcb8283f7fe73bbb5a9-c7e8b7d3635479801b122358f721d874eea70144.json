@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+    "lede": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:55:30Z",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+  },
+  "b": {
+    "item_id": "c7e8b7d3635479801b122358f721d874eea70144",
+    "lede": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+    "outlet": "theregister",
+    "published": "2026-12-14T14:31:00Z",
+    "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+  },
+  "score": 0.637978
+}

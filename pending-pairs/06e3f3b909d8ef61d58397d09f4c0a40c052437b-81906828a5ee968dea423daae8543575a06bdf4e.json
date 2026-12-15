@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "06e3f3b909d8ef61d58397d09f4c0a40c052437b",
+    "lede": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+    "outlet": "engadget",
+    "published": "2026-12-14T21:21:53Z",
+    "title": "Claude can build widgets for iOS and Android devices",
+    "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/"
+  },
+  "b": {
+    "item_id": "81906828a5ee968dea423daae8543575a06bdf4e",
+    "lede": "Claude now lets you create custom widgets for your iOS and Android devices \u2014 essentially mini-apps that run on your device that you don't have to submit to an app store.",
+    "outlet": "techcrunch",
+    "published": "2026-12-15T12:24:20Z",
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+  },
+  "score": 0.770607
+}

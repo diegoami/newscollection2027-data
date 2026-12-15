@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1221b6ac423178de1283b0256dc9c9d028ed3cdc",
+    "lede": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-12T19:13:02Z",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+  },
+  "b": {
+    "item_id": "ff3943f5f0cfde577d43991575fa880b274b3ec8",
+    "lede": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It\u2019s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or",
+    "outlet": "theguardian",
+    "published": "2026-12-15T09:00:16Z",
+    "title": "Even AI agents get distracted by video games, study finds",
+    "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong"
+  },
+  "score": 0.573885
+}

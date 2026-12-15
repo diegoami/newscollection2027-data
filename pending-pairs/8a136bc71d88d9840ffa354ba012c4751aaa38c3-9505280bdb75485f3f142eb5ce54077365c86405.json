@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+    "lede": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T09:54:27Z",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+  },
+  "b": {
+    "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+    "lede": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T18:14:25Z",
+    "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+    "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/"
+  },
+  "score": 0.65488
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+    "lede": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T18:14:25Z",
+    "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+    "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/"
+  },
+  "b": {
+    "item_id": "b498d000705fa838f19912472134c455db3974c8",
+    "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T11:46:23Z",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  "score": 0.764083
+}

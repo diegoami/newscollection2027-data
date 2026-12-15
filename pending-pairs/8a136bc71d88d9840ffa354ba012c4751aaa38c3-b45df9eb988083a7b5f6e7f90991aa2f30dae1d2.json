@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+    "lede": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T09:54:27Z",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+  },
+  "b": {
+    "item_id": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+    "lede": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:47:51Z",
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+  },
+  "score": 0.576017
+}

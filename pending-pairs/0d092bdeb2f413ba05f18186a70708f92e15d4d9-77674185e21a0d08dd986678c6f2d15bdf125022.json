@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0d092bdeb2f413ba05f18186a70708f92e15d4d9",
+    "lede": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T19:32:22Z",
+    "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
+  },
+  "b": {
+    "item_id": "77674185e21a0d08dd986678c6f2d15bdf125022",
+    "lede": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-11T17:48:35Z",
+    "title": "Unpatched critical orjson Python library flaws allow code execution",
+    "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+  },
+  "score": 0.631819
+}
