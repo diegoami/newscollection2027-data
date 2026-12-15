@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+  "item_id_b": "e613467cca1edbd606eb4bf6279537653cec8a55",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c-e613467cca1edbd606eb4bf6279537653cec8a55",
+  "reason": "Arstechnica reports broad mass exploitation of a Windows flaw; zdnet reports a specific, differently-scoped AI-tool breach of 81 agencies days later.",
+  "same_story": false
+}

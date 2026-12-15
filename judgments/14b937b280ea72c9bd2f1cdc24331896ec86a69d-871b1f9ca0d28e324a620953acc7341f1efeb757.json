@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "14b937b280ea72c9bd2f1cdc24331896ec86a69d",
+  "item_id_b": "871b1f9ca0d28e324a620953acc7341f1efeb757",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "14b937b280ea72c9bd2f1cdc24331896ec86a69d-871b1f9ca0d28e324a620953acc7341f1efeb757",
+  "reason": "Both quote Dario Amodei's same CBS 60 Minutes interview about AI unpredictability and extinction risk.",
+  "same_story": true
+}

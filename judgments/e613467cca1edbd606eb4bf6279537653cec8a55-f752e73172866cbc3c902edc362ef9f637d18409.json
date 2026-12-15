@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "e613467cca1edbd606eb4bf6279537653cec8a55",
+  "item_id_b": "f752e73172866cbc3c902edc362ef9f637d18409",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "e613467cca1edbd606eb4bf6279537653cec8a55-f752e73172866cbc3c902edc362ef9f637d18409",
+  "reason": "Both report the same AI-driven hack that hit dozens of US agencies via a Microsoft vulnerability, published minutes apart.",
+  "same_story": true
+}

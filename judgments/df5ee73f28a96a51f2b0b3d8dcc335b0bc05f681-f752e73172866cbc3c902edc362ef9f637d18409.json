@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+  "item_id_b": "f752e73172866cbc3c902edc362ef9f637d18409",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681-f752e73172866cbc3c902edc362ef9f637d18409",
+  "reason": "Bleepingcomputer reports the original IIS zero-day patch; techcrunch reports a separate AI-led hacking wave on government sites days later with no named link.",
+  "same_story": false
+}

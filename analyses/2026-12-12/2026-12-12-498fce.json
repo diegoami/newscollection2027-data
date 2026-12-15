@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-12-498fce",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:30:00Z",
+  "headline": "New study casts doubt on gases used to find signs of alien life",
+  "summary": "A new study finds that atmospheric gases long treated as signs of biological activity, a key tool in the search for extraterrestrial life, can give misleading readings on so-called 'zombie planets'. The research casts doubt on how scientists interpret a planet's atmosphere when looking for evidence of life elsewhere.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A new study suggests that gases used as biosignatures for extraterrestrial life can give misleading readings of a planet's atmosphere.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "7998cbc51d12625efeb9eaa264a8d1811a258952",
+          "quote": "our readings of a planet’s atmosphere can be deceiving"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "915bbf318b1cf463047cc2348fce8e6f7f2633cc",
+          "quote": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

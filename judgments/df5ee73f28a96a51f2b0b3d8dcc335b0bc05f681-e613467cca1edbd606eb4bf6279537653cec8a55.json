@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681",
+  "item_id_b": "e613467cca1edbd606eb4bf6279537653cec8a55",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "df5ee73f28a96a51f2b0b3d8dcc335b0bc05f681-e613467cca1edbd606eb4bf6279537653cec8a55",
+  "reason": "Bleepingcomputer reports the original IIS zero-day patch; zdnet reports a specific, differently-scoped AI-tool breach of 81 agencies days later with no named link.",
+  "same_story": false
+}

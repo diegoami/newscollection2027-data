@@ -1,0 +1,83 @@
+{
+  "cluster_id": "2026-12-14-a6bfb0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "AI-driven hack exploiting Microsoft flaw hits US government agencies",
+  "summary": "An AI-led hacking wave exploiting a Microsoft web server vulnerability struck a number of US government agencies and websites, reportedly including NASA, with security firms suspecting an open-source AI tool was used to steal credentials in roughly 13 hours. Outlets differ on the precise scale, with one citing 81 agencies and another describing dozens of affected websites among hundreds of exposed systems.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Hackers exploiting a Microsoft web server vulnerability breached dozens of US government agencies or websites.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+          "quote": "81 US agencies hit by AI hack exploiting Microsoft vulnerability"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "f752e73172866cbc3c902edc362ef9f637d18409",
+          "quote": "A fresh wave of AI-led hacks hit dozens of US government websites"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Security researchers suspect an open-source AI tool was used to carry out the attack and steal credentials.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+          "quote": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The breach reportedly affected NASA among other agencies, and took around 13 hours.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+          "quote": "get credentials from several agencies including NASA in just 13 hours"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Researchers say there are hundreds of exposed, vulnerable government systems.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "f752e73172866cbc3c902edc362ef9f637d18409",
+          "quote": "Researchers say there are hundreds of exposed systems"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "medium",
+      "explanation": "Zdnet's headline specifies 81 US agencies hit, while techcrunch describes the same wave only as hitting 'dozens' of government websites.",
+      "claim_ids": [
+        "c1"
+      ],
+      "quotes": [
+        {
+          "outlet": "zdnet",
+          "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+          "quote": "81 US agencies hit by AI hack"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "f752e73172866cbc3c902edc362ef9f637d18409",
+          "quote": "hit dozens of US government websites"
+        }
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

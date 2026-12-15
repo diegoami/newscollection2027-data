@@ -1,0 +1,88 @@
+{
+  "cluster_id": "2026-12-14-ed4418",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "Global operation disrupts Akira ransomware, seizes 300+ servers",
+  "summary": "An international law enforcement operation targeting the Akira ransomware gang, dubbed Operation Dystopia, led to the arrest of a suspected member in Romania and the seizure or disruption of more than 300 servers and domains. Authorities also seized several million in cryptocurrency and cash, though outlets state the amount in different currencies.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "An international law enforcement operation disrupted the Akira ransomware gang, seizing or taking down over 300 servers and domains.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+          "quote": "the seizure or disruption of more than 300 servers and domains"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "9da4237ce988ba63779d15a4e525b827b4241249",
+          "quote": "disrupt 300+ servers and domains in Akira crackdown"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "A suspected member of the gang was arrested in Romania.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+          "quote": "has led to the arrest of a suspected member in Romania"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Authorities seized more than €3 million in cryptocurrency and fiat currency.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+          "quote": "the seizure of more than €3 million in cryptocurrency and fiat currency"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "9da4237ce988ba63779d15a4e525b827b4241249",
+          "quote": "Cops seize $3M in ransoms"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The takedown, dubbed Operation Dystopia, followed a years-long international investigation.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "9da4237ce988ba63779d15a4e525b827b4241249",
+          "quote": "crackdown dubbed 'Operation Dystopia'"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "low",
+      "explanation": "Bleepingcomputer reports the seized funds in euros (over €3 million) while theregister's headline reports it in dollars ($3M), without clarifying whether these are the same conversion.",
+      "claim_ids": [
+        "c3"
+      ],
+      "quotes": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+          "quote": "more than €3 million in cryptocurrency and fiat currency"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "9da4237ce988ba63779d15a4e525b827b4241249",
+          "quote": "Cops seize $3M in ransoms"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

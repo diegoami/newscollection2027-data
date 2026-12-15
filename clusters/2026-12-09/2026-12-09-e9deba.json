@@ -65,8 +65,16 @@
       "published": "2026-12-11T19:31:02Z",
       "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
       "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+    },
+    {
+      "item_id": "c7e8b7d3635479801b122358f721d874eea70144",
+      "lede": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
+      "outlet": "theregister",
+      "published": "2026-12-14T14:31:00Z",
+      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
     }
   ],
   "status": "analyzed",
-  "version": 3
+  "version": 4
 }

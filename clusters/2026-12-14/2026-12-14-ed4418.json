@@ -1,0 +1,24 @@
+{
+  "anchor": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+  "id": "2026-12-14-ed4418",
+  "items": [
+    {
+      "item_id": "898ba13ce58d7a3c9aafa482cb6f5d251961df9e",
+      "lede": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than \u20ac3 million in cryptocurrency and fiat currency. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-14T16:36:17Z",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+      "item_id": "9da4237ce988ba63779d15a4e525b827b4241249",
+      "lede": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
+      "outlet": "theregister",
+      "published": "2026-12-14T17:10:38Z",
+      "title": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

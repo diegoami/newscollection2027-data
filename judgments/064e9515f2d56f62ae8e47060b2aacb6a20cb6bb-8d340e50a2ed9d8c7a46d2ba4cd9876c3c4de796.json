@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb",
+  "item_id_b": "8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb-8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+  "reason": "Both are Guardian live coverage of the same G20 Miami summit's push for AI safety standards against cyber-attacks.",
+  "same_story": true
+}

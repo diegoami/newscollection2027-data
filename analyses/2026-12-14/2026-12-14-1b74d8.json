@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-14-1b74d8",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "Microsoft investigates December Windows update installation failures",
+  "summary": "Microsoft is looking into reports that its December 2026 security update is failing to install on some PCs that previously installed updates released since October. One outlet reports that affected machines fail late in the process, around 99% complete, with October's preview release suspected as a contributing factor.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft is investigating reports that December's security update is failing to install on some Windows PCs.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b498d000705fa838f19912472134c455db3974c8",
+          "quote": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
+          "quote": "Users report December Windows 11 update falling at the final hurdle"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Affected PCs reportedly fail late in the installation process, with October's preview update suspected as a factor.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
+          "quote": "Some PCs reach 99% before failing, with October's preview release under suspicion"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

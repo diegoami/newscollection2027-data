@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+  "item_id_b": "b498d000705fa838f19912472134c455db3974c8",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf-b498d000705fa838f19912472134c455db3974c8",
+  "reason": "Both are bleepingcomputer on December update issues, but one is a Windows Hello sign-in failure and the other is a separate update installation failure.",
+  "same_story": false
+}

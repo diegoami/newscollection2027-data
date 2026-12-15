@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "9c625edf745daf761113b3a25ee273c890610847",
+  "item_id_b": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "9c625edf745daf761113b3a25ee273c890610847-beb531d9ede50fce0b384f953e8d5387aaf5278e",
+  "reason": "Both report Google's Gemini Agent revamp to compete with Meta's Muse, published the same minute.",
+  "same_story": true
+}

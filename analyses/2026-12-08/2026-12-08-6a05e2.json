@@ -1,1 +1,141 @@
-{"cluster_id": "2026-12-08-6a05e2", "cluster_version": 4, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-13T02:30:00Z", "headline": "December Patch Tuesday fixes bugs, breaks Bluetooth and Windows Hello", "summary": "Microsoft's December 2026 Patch Tuesday update fixed a large batch of Windows vulnerabilities and added new features, though outlets differ on the exact count of flaws and zero-days fixed. Microsoft also released a separate Windows 10 extended security update. The same update later broke Bluetooth hands-free calling and caused Windows Hello sign-in problems for some users, which Microsoft confirmed and is working to fix.", "claims": [{"id": "c1", "statement": "Microsoft released its December 2026 Patch Tuesday security updates.", "sources": [{"outlet": "bleepingcomputer", "item_id": "032368f92379bee87ccf6cf3c78fee04c9564324", "quote": "Windows 11 KB5135566 & KB5131087 cumulative updates released"}, {"outlet": "bleepingcomputer", "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd", "quote": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days"}, {"outlet": "zdnet", "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942", "quote": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited"}, {"outlet": "theregister", "item_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce", "quote": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days"}]}, {"id": "c2", "statement": "The update fixed 1,329 bugs, including two actively exploited zero-days, per some outlets.", "sources": [{"outlet": "zdnet", "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942", "quote": "1,329 Windows bugs – and 2 are being exploited"}, {"outlet": "theregister", "item_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce", "quote": "1,329 CVEs, 2 zero-days"}]}, {"id": "c3", "statement": "Bleeping Computer reported a higher count: 1,541 flaws fixed, including four zero-days.", "sources": [{"outlet": "bleepingcomputer", "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd", "quote": "fixes 1,541 flaws, four zero days"}]}, {"id": "c4", "statement": "Microsoft also released a separate Windows 10 extended security update bundling this month's fixes.", "sources": [{"outlet": "bleepingcomputer", "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a", "quote": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes."}]}, {"id": "c5", "statement": "This month's update also added new Windows 11 features, including an improved Search function.", "sources": [{"outlet": "zdnet", "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942", "quote": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes."}]}, {"id": "c6", "statement": "After the update, Microsoft confirmed it broke Bluetooth hands-free calling.", "sources": [{"outlet": "bleepingcomputer", "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7", "quote": "Microsoft confirms Bluetooth issues after December Windows updates"}, {"outlet": "bleepingcomputer", "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7", "quote": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices."}, {"outlet": "theregister", "item_id": "1e7d355cad432365d807b705698f0071e65dab04", "quote": "Microsoft admits Bluetooth hands-free calling problems after latest update"}]}, {"id": "c7", "statement": "The same update also broke Windows Hello sign-in for some users.", "sources": [{"outlet": "bleepingcomputer", "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf", "quote": "Microsoft confirms Windows Hello issues after December updates"}, {"outlet": "bleepingcomputer", "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf", "quote": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update."}]}], "discrepancies": [{"kind": "number", "severity": "high", "claim_ids": ["c2", "c3"], "explanation": "Outlets give different totals for the December Patch Tuesday: ZDNet and The Register say 1,329 bugs and two zero-days, while Bleeping Computer says 1,541 flaws and four zero-days.", "quotes": [{"outlet": "zdnet", "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942", "quote": "1,329 Windows bugs – and 2 are being exploited"}, {"outlet": "bleepingcomputer", "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd", "quote": "fixes 1,541 flaws, four zero days"}]}], "agreement": "conflicting"}
+{
+  "cluster_id": "2026-12-08-6a05e2",
+  "cluster_version": 5,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:30:00Z",
+  "headline": "December Patch Tuesday fixes zero-days, then breaks Bluetooth and Windows Hello",
+  "summary": "Microsoft's December 2026 Patch Tuesday update addressed a large batch of vulnerabilities, including two zero-days already under attack, though outlets differ on the total count fixed. The same cumulative update, KB5135566, went on to break Bluetooth hands-free calling and Windows Hello sign-in for some users. Microsoft later shipped an emergency fix for the Bluetooth problem.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft released its December 2026 Patch Tuesday security updates.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+          "quote": "Today is Microsoft's December 2026 Patch Tuesday"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "quote": "Microsoft’s December Patch Tuesday brings several new Windows 11 features"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce",
+          "quote": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The Windows 11 KB5135566 and KB5131087 cumulative updates were released as part of this.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "032368f92379bee87ccf6cf3c78fee04c9564324",
+          "quote": "Windows 11 KB5135566 & KB5131087 cumulative updates released"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "A Windows 10 extended security update (KB5134642) was also released alongside the Patch Tuesday fixes.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "4cbac8b793340025b44b9e9520a9a7de90498a2a",
+          "quote": "Microsoft released the Windows 10 KB5134642 extended security update"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The update fixed two zero-day vulnerabilities that were already being exploited in attacks.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+          "quote": "two zero-days exploited in attacks"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "quote": "2 are being exploited"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce",
+          "quote": "1,329 CVEs, 2 zero-days"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "The KB5135566 update caused a Bluetooth bug that broke hands-free calling.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "f42e019d3dca2558f4cf424f68b2758fcaf92db7",
+          "quote": "causing Bluetooth issues that prevent users from making calls using hands-free devices"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "1e7d355cad432365d807b705698f0071e65dab04",
+          "quote": "Microsoft admits Bluetooth hands-free calling problems after latest update"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "The same update also prevented some users from signing in with Windows Hello.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+          "quote": "prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "Microsoft later released an emergency update to fix the Bluetooth hands-free calling issue.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "17c50380101bd94431300077834405f698ad4c2d",
+          "quote": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "high",
+      "explanation": "Bleepingcomputer reports 1,541 vulnerabilities fixed in this Patch Tuesday, while zdnet and theregister both report 1,329.",
+      "claim_ids": [
+        "c1"
+      ],
+      "quotes": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "2ce83e887d1b3d25733a4ff422d99e5b7d022abd",
+          "quote": "record-breaking 1,541 vulnerabilities"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "2084b90dfc7060d33716421c2dbce700d2e5d942",
+          "quote": "Microsoft patches 1,329 Windows bugs"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "a0dec8ae2ca5da608ee7058d828467799ad19cce",
+          "quote": "1,329 CVEs"
+        }
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

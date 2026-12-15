@@ -1,0 +1,24 @@
+{
+  "anchor": "b498d000705fa838f19912472134c455db3974c8",
+  "id": "2026-12-14-1b74d8",
+  "items": [
+    {
+      "item_id": "b498d000705fa838f19912472134c455db3974c8",
+      "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-14T11:46:23Z",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+    },
+    {
+      "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
+      "lede": "Some PCs reach 99% before failing, with October's preview release under suspicion",
+      "outlet": "theregister",
+      "published": "2026-12-14T15:15:00Z",
+      "title": "Users report December Windows 11 update falling at the final hurdle",
+      "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

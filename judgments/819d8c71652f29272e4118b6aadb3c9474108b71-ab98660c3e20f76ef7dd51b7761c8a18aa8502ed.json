@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "819d8c71652f29272e4118b6aadb3c9474108b71",
+  "item_id_b": "ab98660c3e20f76ef7dd51b7761c8a18aa8502ed",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "819d8c71652f29272e4118b6aadb3c9474108b71-ab98660c3e20f76ef7dd51b7761c8a18aa8502ed",
+  "reason": "Both are evergreen how-to tips on MacBook pointer accessibility settings, not reports of a single identifiable event.",
+  "same_story": false
+}

@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-30a445",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "Microsoft lifts Xbox bans triggered by profane GTA VI achievement",
+  "summary": "Xbox suspended players after a crudely titled Grand Theft Auto VI achievement was automatically shared and reported for profanity. One outlet reports that trolls exploited Xbox's moderation system to get other players' accounts flagged. Microsoft has since lifted the suspensions and said it fixed the issue that incorrectly suspended players.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft suspended Xbox users who were reported for profanity after unlocking a crudely named GTA VI achievement.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "8df85858d7cbdabcf9b638139bcdc7add8b0abf0",
+          "quote": "Xbox users who had their accounts reported for profanity after unlocking a cheekily titled achievement in Grand Theft Auto VI"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Trolls exploited Xbox's moderation system to get the achievement reported and get other players suspended.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "ff08fb439bf1355d396c2824f18fc48248bd2413",
+          "quote": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Microsoft reversed the suspensions and said it fixed the underlying issue.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "8df85858d7cbdabcf9b638139bcdc7add8b0abf0",
+          "quote": "Microsoft is retracting suspensions issued to Xbox users"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "ff08fb439bf1355d396c2824f18fc48248bd2413",
+          "quote": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

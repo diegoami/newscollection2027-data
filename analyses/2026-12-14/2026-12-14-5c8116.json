@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-5c8116",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "Meta fixes outage that blocked Facebook, Instagram and WhatsApp access",
+  "summary": "Tens of thousands of users worldwide reported being unable to access Facebook, Instagram and WhatsApp. Meta says the issue has now been resolved, with a spokesperson saying the company fixed it as quickly as possible and apologising to affected users.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "An outage left tens of thousands of users unable to access Facebook, Instagram and WhatsApp.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "5be1c39669ebb75a25a2c55944594199bcab9214",
+          "quote": "More than 40,000 people reported issues accessing platforms"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Meta said the access problems have been resolved.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "5be1c39669ebb75a25a2c55944594199bcab9214",
+          "quote": "Instagram, Facebook and WhatsApp access problems fixed, says Meta"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "bbd04a14557fcd2da79cc88db32349caf412efdc",
+          "quote": "Meta resolves outage after Instagram, Facebook and WhatsApp go down"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "A Meta spokesperson said the issue was resolved as quickly as possible and apologised to users.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "bbd04a14557fcd2da79cc88db32349caf412efdc",
+          "quote": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

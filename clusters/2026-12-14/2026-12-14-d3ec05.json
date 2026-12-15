@@ -1,0 +1,24 @@
+{
+  "anchor": "14b937b280ea72c9bd2f1cdc24331896ec86a69d",
+  "id": "2026-12-14-d3ec05",
+  "items": [
+    {
+      "item_id": "14b937b280ea72c9bd2f1cdc24331896ec86a69d",
+      "lede": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-14T04:45:19Z",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    },
+    {
+      "item_id": "871b1f9ca0d28e324a620953acc7341f1efeb757",
+      "lede": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
+      "outlet": "tomshardware",
+      "published": "2026-12-14T12:18:07Z",
+      "title": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually \u2018much lower\u2019 than 10%, but warns AI is still unpredictable",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

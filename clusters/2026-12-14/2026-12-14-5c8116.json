@@ -1,0 +1,24 @@
+{
+  "anchor": "5be1c39669ebb75a25a2c55944594199bcab9214",
+  "id": "2026-12-14-5c8116",
+  "items": [
+    {
+      "item_id": "5be1c39669ebb75a25a2c55944594199bcab9214",
+      "lede": "More than 40,000 people reported issues accessing platforms, according to outage tracker Downdetector Business live \u2013 latest updates Meta has said an issue that left tens of thousands of users across the globe struggling to access Facebook, Instagram and WhatsApp has been fixed. More than 40,000 users reported problems with Instagram during the early hours of Monday, with users experiencing",
+      "outlet": "theguardian",
+      "published": "2026-12-14T11:20:45Z",
+      "title": "Instagram, Facebook and WhatsApp access problems fixed, says Meta",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+    },
+    {
+      "item_id": "bbd04a14557fcd2da79cc88db32349caf412efdc",
+      "lede": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-14T12:53:07Z",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

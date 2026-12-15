@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "17c50380101bd94431300077834405f698ad4c2d",
+  "item_id_b": "1e7d355cad432365d807b705698f0071e65dab04",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "17c50380101bd94431300077834405f698ad4c2d-1e7d355cad432365d807b705698f0071e65dab04",
+  "reason": "A Bluetooth hands-free calling bug from the December Windows update and Microsoft's emergency fix for it are one developing story.",
+  "same_story": true
+}

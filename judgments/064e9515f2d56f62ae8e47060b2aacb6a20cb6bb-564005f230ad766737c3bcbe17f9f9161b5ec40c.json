@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb",
+  "item_id_b": "564005f230ad766737c3bcbe17f9f9161b5ec40c",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "064e9515f2d56f62ae8e47060b2aacb6a20cb6bb-564005f230ad766737c3bcbe17f9f9161b5ec40c",
+  "reason": "Both are Guardian coverage of the same G20 Miami summit where leaders, including Albanese, urge AI companies to address cyber-attacks.",
+  "same_story": true
+}

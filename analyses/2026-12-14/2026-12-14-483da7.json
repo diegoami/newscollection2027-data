@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-14-483da7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-15T02:35:00Z",
+  "headline": "UK watchdog blocks £2bn nexfibre takeover of broadband rival Netomnia",
+  "summary": "The UK's Competition and Markets Authority has blocked a roughly £2bn takeover of broadband operator Netomnia by nexfibre, the venture backed by Virgin Media O2's owners. The deal was intended to create a stronger rival to BT's Openreach, but the regulator warned it could have led to higher prices and weaker competition.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The UK's competition watchdog blocked a roughly £2bn takeover of broadband operator Netomnia by Virgin Media O2's owners' nexfibre venture.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4f97bb760a715ca3b102141a62431f9d165a7b8e",
+          "quote": "The UK competition watchdog has blocked a £2bn takeover proposed by the owners of Virgin Media O2 to buy the country’s fourth largest broadband operator"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "f306b30854e6629533ac37532bf850ef2b68ad21",
+          "quote": "UK watchdog pulls the plug on £2B Netomnia takeover"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The deal was meant to create a stronger broadband rival to BT's Openreach.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4f97bb760a715ca3b102141a62431f9d165a7b8e",
+          "quote": "dashing plans to create a rival to challenge BT-owned Openreach"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The regulator warned the deal could have led to higher prices and weaker competition.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4f97bb760a715ca3b102141a62431f9d165a7b8e",
+          "quote": "Nexfibre’s takeover of Netomnia could have led to higher prices and worse services, says CMA"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "f306b30854e6629533ac37532bf850ef2b68ad21",
+          "quote": "warning of higher prices and weaker competition"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

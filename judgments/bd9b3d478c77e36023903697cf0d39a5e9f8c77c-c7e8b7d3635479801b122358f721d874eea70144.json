@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c",
+  "item_id_b": "c7e8b7d3635479801b122358f721d874eea70144",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bd9b3d478c77e36023903697cf0d39a5e9f8c77c-c7e8b7d3635479801b122358f721d874eea70144",
+  "reason": "Theregister explicitly continues the same NemesIIS exploitation story arstechnica reported, with ransomware crews joining and government compromises confirmed.",
+  "same_story": true
+}

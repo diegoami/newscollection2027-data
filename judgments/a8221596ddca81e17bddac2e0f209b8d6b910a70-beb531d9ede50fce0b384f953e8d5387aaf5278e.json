@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "a8221596ddca81e17bddac2e0f209b8d6b910a70",
+  "item_id_b": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "a8221596ddca81e17bddac2e0f209b8d6b910a70-beb531d9ede50fce0b384f953e8d5387aaf5278e",
+  "reason": "Both report Google's Gemini Agent launch taking on Meta's Muse, published within a minute of each other.",
+  "same_story": true
+}

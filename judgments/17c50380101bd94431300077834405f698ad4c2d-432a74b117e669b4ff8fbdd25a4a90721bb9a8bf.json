@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "17c50380101bd94431300077834405f698ad4c2d",
+  "item_id_b": "432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "17c50380101bd94431300077834405f698ad4c2d-432a74b117e669b4ff8fbdd25a4a90721bb9a8bf",
+  "reason": "Both are bleepingcomputer on December update issues, but one is a Bluetooth hands-free bug and the other is a separate Windows Hello sign-in failure.",
+  "same_story": false
+}

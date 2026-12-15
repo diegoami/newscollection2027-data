@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "1bea0156f764223971467af63c98c8db7bef5db4",
+  "item_id_b": "9c625edf745daf761113b3a25ee273c890610847",
+  "judged_at": "2026-12-15T02:08:46Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "1bea0156f764223971467af63c98c8db7bef5db4-9c625edf745daf761113b3a25ee273c890610847",
+  "reason": "Both report the same Gemini Agent rollout, published the same minute.",
+  "same_story": true
+}
