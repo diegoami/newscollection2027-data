@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "650a8d19d1a514a32d7f7dcd0651178ffed2c02a",
+  "item_id_b": "c4d283eb67132a0e971a7ed19fe216c73563beb6",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "650a8d19d1a514a32d7f7dcd0651178ffed2c02a-c4d283eb67132a0e971a7ed19fe216c73563beb6",
+  "reason": "Both are opinion columns reflecting on AI entertainment trends generally, not reports of a single event.",
+  "same_story": false
+}

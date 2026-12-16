@@ -1,0 +1,67 @@
+{
+  "cluster_id": "2026-12-15-10ae25",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Sainsbury's cyber-attack exposes customers' personal data",
+  "summary": "Sainsbury's says a cyber-attack linked to its Christmas food pre-order site exposed thousands of customers' names and addresses, though it says food orders themselves will still be fulfilled, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Sainsbury's suffered a cyber-attack that exposed customers' personal data.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
+          "quote": "Hackers access Sainsbury’s customers’ personal data after cyber-attack"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "3f7ff0ea0f217ef74854335fb9238895188a7ef1",
+          "quote": "Data-grabbing grinches target Sainsbury's Christmas food orders"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The breach is linked to Sainsbury's specialist site used to pre-order Christmas food.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
+          "quote": "breach linked to specialist site used to pre-order Christmas food"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "3f7ff0ea0f217ef74854335fb9238895188a7ef1",
+          "quote": "Sainsbury's Christmas food orders"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Exposed data includes customers' names and addresses.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
+          "quote": "thousands of customers’ personal data accessed including names and addresses"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Sainsbury's says customers will still receive their Christmas food orders despite the breach.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "3f7ff0ea0f217ef74854335fb9238895188a7ef1",
+          "quote": "you'll still get your turkey, says supermarket"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

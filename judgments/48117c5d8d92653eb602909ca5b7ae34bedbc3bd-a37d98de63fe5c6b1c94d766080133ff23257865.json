@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd",
+  "item_id_b": "a37d98de63fe5c6b1c94d766080133ff23257865",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd-a37d98de63fe5c6b1c94d766080133ff23257865",
+  "reason": "Both report Burnham's 10-year plan to embed AI across UK public services, unveiled the same day.",
+  "same_story": true
+}

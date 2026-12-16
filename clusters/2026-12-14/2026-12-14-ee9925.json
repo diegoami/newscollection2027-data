@@ -1,0 +1,24 @@
+{
+  "anchor": "c2e665a36abdcab8d28cb76969a7378348932257",
+  "id": "2026-12-14-ee9925",
+  "items": [
+    {
+      "item_id": "c2e665a36abdcab8d28cb76969a7378348932257",
+      "lede": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive and other services.",
+      "outlet": "techcrunch",
+      "published": "2026-12-14T17:49:03Z",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+    },
+    {
+      "item_id": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef",
+      "lede": "Issues affected Word, Teams, Powerpoint and Outlook in Europe while India\u2019s largest airline cancelled 287 flights Microsoft service outages in India and western Europe hit business operations and forced India\u2019s largest airline to cancel nearly 300 flights on Monday. In India, the tech giant\u2019s Azure cloud computing service suffered outages. In Europe, \u201cnetwork-level issues\u201d affected Microsoft\u2019s 365 services, which include",
+      "outlet": "theguardian",
+      "published": "2026-12-14T18:26:54Z",
+      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

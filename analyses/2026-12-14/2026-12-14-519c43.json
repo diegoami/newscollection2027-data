@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-519c43",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "OpenAI launches Skydive for voice-controlled computer use",
+  "summary": "OpenAI has launched Skydive, letting users control their computer by speaking to its AI model, which streams the user's screen and operates the machine on their behalf, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI launched Skydive, a tool that lets its AI model take control of a user's computer.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+          "quote": "OpenAI’s Skydive offers high-speed voice-controlled computer use"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "605b9112f39c06db7cb7ea70547d94162a4a2be9",
+          "quote": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Users can control their computer by speaking directly to OpenAI's model.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+          "quote": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The tool works by streaming the user's screen to the AI model, which then operates the computer.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "605b9112f39c06db7cb7ea70547d94162a4a2be9",
+          "quote": "We'll stream your screen to our AI model and operate your computer for you"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

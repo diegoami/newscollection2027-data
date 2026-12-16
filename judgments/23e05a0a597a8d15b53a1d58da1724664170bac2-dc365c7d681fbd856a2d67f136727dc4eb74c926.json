@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "23e05a0a597a8d15b53a1d58da1724664170bac2",
+  "item_id_b": "dc365c7d681fbd856a2d67f136727dc4eb74c926",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "23e05a0a597a8d15b53a1d58da1724664170bac2-dc365c7d681fbd856a2d67f136727dc4eb74c926",
+  "reason": "Both are general continuing-coverage pieces on NemesIIS attacks, three days apart, with no shared specific new development named.",
+  "same_story": false
+}

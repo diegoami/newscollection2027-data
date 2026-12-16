@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "item_id_b": "c7e8b7d3635479801b122358f721d874eea70144",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9-c7e8b7d3635479801b122358f721d874eea70144",
+  "reason": "Different specific NemesIIS developments: a self-spreading exploit worm vs ransomware crews and government compromises.",
+  "same_story": false
+}

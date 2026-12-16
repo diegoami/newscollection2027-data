@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "28fb32eadc6e51e322823d331728f467d96ece48",
+  "item_id_b": "3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "28fb32eadc6e51e322823d331728f467d96ece48-3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+  "reason": "Both report the UK CMA ordering Meta to open WhatsApp to rival AI agents.",
+  "same_story": true
+}

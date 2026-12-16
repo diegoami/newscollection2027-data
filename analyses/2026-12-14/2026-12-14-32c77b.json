@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-14-32c77b",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Apple launches redesigned Health app with more insights",
+  "summary": "Apple has released a redesigned Health app, shipping with iOS 27.3, that outlets say adds more actionable, AI-powered insights to a previously bare-bones app.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Apple has launched a redesigned Health app.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "a87391f1ddff503c46247d28a9a7a4a4ba081d6a",
+          "quote": "Apple just launched a revamped Health app"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "c9162da1140472400c107551154cea7a3dc0f561",
+          "quote": "Apple's redesigned Health app is here as iOS 27.3 goes live"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The new Health app offers more actionable, AI-powered insights into users' health data.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "a87391f1ddff503c46247d28a9a7a4a4ba081d6a",
+          "quote": "Health now has more actionable insights"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "c9162da1140472400c107551154cea7a3dc0f561",
+          "quote": "With AI-powered insights, Apple's aiming to help you make more sense of your health data."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The redesign ships as part of iOS 27.3.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "c9162da1140472400c107551154cea7a3dc0f561",
+          "quote": "as iOS 27.3 goes live"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "719d57edb44b3d20aa262947c4c7a0b12c1036d8",
+  "item_id_b": "ff3943f5f0cfde577d43991575fa880b274b3ec8",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "719d57edb44b3d20aa262947c4c7a0b12c1036d8-ff3943f5f0cfde577d43991575fa880b274b3ec8",
+  "reason": "Both report the same study finding AI hacking agents got distracted playing Tetris, Pong and Frogger.",
+  "same_story": true
+}

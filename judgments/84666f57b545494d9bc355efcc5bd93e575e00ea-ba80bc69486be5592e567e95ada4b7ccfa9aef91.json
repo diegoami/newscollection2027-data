@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+  "item_id_b": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "84666f57b545494d9bc355efcc5bd93e575e00ea-ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+  "reason": "Both report the EU approving Tesla's self-driving/FSD system for rollout.",
+  "same_story": true
+}

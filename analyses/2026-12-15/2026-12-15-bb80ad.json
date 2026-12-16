@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-15-bb80ad",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Microsoft issues emergency hotpatch for Windows startup failures",
+  "summary": "Microsoft is rolling out an emergency hotpatch, delivered without a restart, to fix Windows startup failures that its December hotpatch updates left on some devices, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft is rolling out an emergency hotpatch to fix Windows startup failures caused by its December hotpatch updates.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+          "quote": "Microsoft pushes emergency hotpatch for Windows startup issues"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "46cff3a93a203c886af6fd9615da7d522a513c75",
+          "quote": "Microsoft hotpatches a hotpatch again"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The faulty December update left some devices unable to boot.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+          "quote": "address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "46cff3a93a203c886af6fd9615da7d522a513c75",
+          "quote": "December update left some internal enterprise devices unable to boot"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The new fix is delivered without requiring a restart.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "46cff3a93a203c886af6fd9615da7d522a513c75",
+          "quote": "fix rolls out without a restart"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

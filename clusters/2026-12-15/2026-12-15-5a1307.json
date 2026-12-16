@@ -1,0 +1,24 @@
+{
+  "anchor": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+  "id": "2026-12-15-5a1307",
+  "items": [
+    {
+      "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+      "lede": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-15T14:06:38Z",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo"
+    },
+    {
+      "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+      "lede": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" and that rollout will begin once formal [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-15T14:57:35Z",
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

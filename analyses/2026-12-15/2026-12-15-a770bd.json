@@ -1,0 +1,72 @@
+{
+  "cluster_id": "2026-12-15-a770bd",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "UK orders Meta to reopen WhatsApp to rival AI agents",
+  "summary": "The UK's Competition and Markets Authority has ordered Meta to allow rival AI agents back onto WhatsApp while its investigation continues, with one outlet warning of hefty fines if Meta keeps competitors locked out.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The UK's CMA has ordered Meta to let rival AI agents access WhatsApp again.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "28fb32eadc6e51e322823d331728f467d96ece48",
+          "quote": "UK orders Meta to open WhatsApp to third-party AI agents"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+          "quote": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "102350082356f59952a0c556299e86e006885ef4",
+          "quote": "Brit competition cops order Meta to let rival AI agents back into WhatsApp"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The order comes while the CMA's investigation into Meta continues.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "28fb32eadc6e51e322823d331728f467d96ece48",
+          "quote": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp."
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+          "quote": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Meta could face significant fines if it keeps rival agents locked out.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "102350082356f59952a0c556299e86e006885ef4",
+          "quote": "Zuckercorp faces hefty fines if it keeps competitors locked out"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The rival agent Meta had blocked was called Instinct.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+          "quote": "after it blocked Instinct"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

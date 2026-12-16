@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "5ac9edfd77066c7a1feae4c3a070bd8d4367b802",
+  "item_id_b": "809a3077f821aaeada790544894c3aa9caa5a158",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "5ac9edfd77066c7a1feae4c3a070bd8d4367b802-809a3077f821aaeada790544894c3aa9caa5a158",
+  "reason": "Different Nvidia China events: leasing chips to regional cloud providers vs pausing chip shipments to China.",
+  "same_story": false
+}

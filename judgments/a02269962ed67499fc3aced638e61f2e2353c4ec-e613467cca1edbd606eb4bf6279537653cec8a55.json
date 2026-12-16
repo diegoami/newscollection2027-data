@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "a02269962ed67499fc3aced638e61f2e2353c4ec",
+  "item_id_b": "e613467cca1edbd606eb4bf6279537653cec8a55",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "a02269962ed67499fc3aced638e61f2e2353c4ec-e613467cca1edbd606eb4bf6279537653cec8a55",
+  "reason": "Both report the same AI-driven hack of dozens of US agencies, including NASA, exploiting the NemesIIS flaw.",
+  "same_story": true
+}

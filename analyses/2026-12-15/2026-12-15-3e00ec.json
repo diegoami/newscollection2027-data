@@ -1,0 +1,78 @@
+{
+  "cluster_id": "2026-12-15-3e00ec",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Burnham unveils 10-year plan to embed AI in UK public services",
+  "summary": "Andy Burnham's 10-year plan would embed AI across NHS, schools and councils with promised human oversight, while warning a dangerous AI incident could be weeks away and pushing for a G20 deal on AI, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Andy Burnham has unveiled a 10-year plan to embed AI across UK public services and the economy.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a37d98de63fe5c6b1c94d766080133ff23257865",
+          "quote": "Burnham plans to embed AI across UK public services and economy"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd",
+          "quote": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The plan promises human oversight of AI use.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a37d98de63fe5c6b1c94d766080133ff23257865",
+          "quote": "10-year plan that also seeks to ensure human oversight"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd",
+          "quote": "Burnham promises human oversight"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The plan pitches specific uses including cancer screening, tailored tuition and faster planning decisions.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd",
+          "quote": "as government pitches cancer screening, tailored tuition, and faster planning decisions"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Burnham warns that a dangerous AI incident could occur within weeks.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "48117c5d8d92653eb602909ca5b7ae34bedbc3bd",
+          "quote": "UK PM warns dangerous AI incident could be weeks away"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Burnham is also pushing for a G20 deal on AI, though getting the US and China onboard will be a challenge.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a37d98de63fe5c6b1c94d766080133ff23257865",
+          "quote": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

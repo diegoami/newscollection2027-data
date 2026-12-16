@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "24023f19a71e7d7147f6b1d5af42dc923247dc14",
+  "item_id_b": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "24023f19a71e7d7147f6b1d5af42dc923247dc14-91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+  "reason": "Different Apple events: Siri arriving on HomePod mini 2 vs Siri Recap and Live Rewind being delayed.",
+  "same_story": false
+}

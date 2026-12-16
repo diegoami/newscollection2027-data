@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-c75d40",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "DeepSeek's newest model trained on both Nvidia and Huawei chips",
+  "summary": "DeepSeek says its new V4.1-Flash model was trained jointly on Nvidia GPUs and Huawei hardware, which one outlet identifies as the Ascend 950DT chip, while adding computer-use capability at the same price.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "DeepSeek trained its new V4.1-Flash model on a combination of Nvidia GPUs and Huawei chips.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "b40f306baa9a529020ac5395d71768dd0dafa143",
+          "quote": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "ffcae9a673479db5d644eb7e9efca1e0ae17e8e2",
+          "quote": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The Huawei hardware used is specifically the Ascend 950DT chip.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "ffcae9a673479db5d644eb7e9efca1e0ae17e8e2",
+          "quote": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The new model adds computer-use capability at the same price as its predecessor.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "ffcae9a673479db5d644eb7e9efca1e0ae17e8e2",
+          "quote": "adds computer use at the same price"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

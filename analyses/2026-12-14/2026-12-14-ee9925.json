@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-ee9925",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Microsoft 365 outage disrupts Teams and other services in Europe",
+  "summary": "Microsoft investigated a new outage affecting Microsoft 365 services such as Teams, SharePoint and OneDrive, concentrated in Europe, while one outlet also reported related Azure disruption in India that led to flight cancellations.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft 365 services including Teams suffered an outage, with most reports coming from Europe.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c2e665a36abdcab8d28cb76969a7378348932257",
+          "quote": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef",
+          "quote": "Issues affected Word, Teams, Powerpoint and Outlook in Europe"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Microsoft was working to restore access to Teams, SharePoint and OneDrive.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c2e665a36abdcab8d28cb76969a7378348932257",
+          "quote": "as it works to restore access to Teams, SharePoint, OneDrive and other services"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The disruption also affected Azure cloud services in India, contributing to flight cancellations by the country's largest airline.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef",
+          "quote": "Microsoft outages cancel flights in India and disrupt range of services in Europe"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

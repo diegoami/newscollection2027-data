@@ -1,0 +1,24 @@
+{
+  "anchor": "b40f306baa9a529020ac5395d71768dd0dafa143",
+  "id": "2026-12-14-c75d40",
+  "items": [
+    {
+      "item_id": "b40f306baa9a529020ac5395d71768dd0dafa143",
+      "lede": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
+      "outlet": "theregister",
+      "published": "2026-12-14T19:15:00Z",
+      "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510"
+    },
+    {
+      "item_id": "ffcae9a673479db5d644eb7e9efca1e0ae17e8e2",
+      "lede": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
+      "outlet": "tomshardware",
+      "published": "2026-12-15T11:05:00Z",
+      "title": "China's DeepSeek trained its newest AI on Huawei\u2019s Ascend 950DT alongside Nvidia GPUs",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

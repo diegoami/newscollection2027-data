@@ -1,0 +1,95 @@
+{
+  "cluster_id": "2026-12-15-5a1307",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Tesla's self-driving system approved for EU-wide rollout",
+  "summary": "EU countries voted to approve Tesla's self-driving system for rollout across the bloc, which Tesla calls a step towards UK release, though campaigners have raised safety concerns and outlets differ on what to call the technology.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Tesla's self-driving system has been approved for rollout across the EU.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+          "quote": "Tesla's self-driving system approved for whole of EU"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+          "quote": "Tesla gets the green light for FSD rollout in Europe"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Tesla says the approval is a positive step towards releasing the system in the UK.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+          "quote": "positive step towards UK release"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Campaigners have raised safety concerns about the technology.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+          "quote": "campaigners have raised safety concerns"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "EU countries voted to broadly approve the technology, clearing a regulatory hurdle for Tesla to roll it out across the bloc.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+          "quote": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Tesla said on X that the software is ready to go, with rollout beginning once formal steps are complete.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+          "quote": "Tesla announced on X that the software is \"ready to go,\""
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "BBC describes the technology as a 'self-driving system' while The Verge calls it Tesla's 'Assisted Driving' system.",
+      "quotes": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
+          "quote": "Tesla's self-driving system approved for whole of EU"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+          "quote": "Tesla's Assisted Driving system has secured European Union backing"
+        }
+      ],
+      "claim_ids": [
+        "c1",
+        "c4"
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

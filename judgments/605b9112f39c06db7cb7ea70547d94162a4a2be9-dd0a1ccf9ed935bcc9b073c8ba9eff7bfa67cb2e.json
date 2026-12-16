@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "605b9112f39c06db7cb7ea70547d94162a4a2be9",
+  "item_id_b": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "605b9112f39c06db7cb7ea70547d94162a4a2be9-dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+  "reason": "Both report OpenAI launching Skydive, its computer-use/agentic PC control tool.",
+  "same_story": true
+}

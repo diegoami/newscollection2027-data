@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-f8cf71",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Kodiak AI begins daily driverless trucking on Texas highways",
+  "summary": "Kodiak AI has removed the human safety driver from its long-haul trucks, running daily driverless freight for Ikea between Dallas and Houston after four years of supervised testing, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Kodiak AI is now running daily driverless freight trucks for Ikea on public highways in Texas without a human safety driver.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "7b20c8fa65c988591e438d3a77564e5488ed95a9",
+          "quote": "Kodiak launches daily driverless freight runs in Texas"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "2d11116426ae93ee8d78b68e30b05b194dc614c3",
+          "quote": "Kodiak AI makes the leap to commercial driverless trucking on public highways"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The trucks run between Dallas and Houston.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "7b20c8fa65c988591e438d3a77564e5488ed95a9",
+          "quote": "launching daily driverless freight operations for Ikea between Dallas and Houston"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The milestone follows four years of supervised testing across 800,000 miles and nearly 1,400 loads.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "7b20c8fa65c988591e438d3a77564e5488ed95a9",
+          "quote": "capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

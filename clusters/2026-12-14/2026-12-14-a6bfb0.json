@@ -17,8 +17,16 @@
       "published": "2026-12-14T16:38:52Z",
       "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    },
+    {
+      "item_id": "a02269962ed67499fc3aced638e61f2e2353c4ec",
+      "lede": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
+      "outlet": "theregister",
+      "published": "2026-12-14T21:15:00Z",
+      "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

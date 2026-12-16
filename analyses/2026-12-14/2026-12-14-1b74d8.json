@@ -1,36 +1,73 @@
 {
   "cluster_id": "2026-12-14-1b74d8",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-15T02:35:00Z",
-  "headline": "Microsoft investigates December Windows update installation failures",
-  "summary": "Microsoft is looking into reports that its December 2026 security update is failing to install on some PCs that previously installed updates released since October. One outlet reports that affected machines fail late in the process, around 99% complete, with October's preview release suspected as a contributing factor.",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Microsoft's December Windows 11 update fails to install on some PCs",
+  "summary": "Microsoft says its December 2026 security update is failing on PCs that previously installed updates since October, though user forum reports suggest the problem reaches further than that, outlets say.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Microsoft is investigating reports that December's security update is failing to install on some Windows PCs.",
+      "statement": "Microsoft's December 2026 Windows update is failing to install on some PCs.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
           "item_id": "b498d000705fa838f19912472134c455db3974c8",
-          "quote": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October"
+          "quote": "Microsoft says December security updates may fail on some PCs"
         },
         {
           "outlet": "theregister",
           "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
           "quote": "Users report December Windows 11 update falling at the final hurdle"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+          "quote": "If your latest Windows 11 update failed, here’s why"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Affected PCs reportedly fail late in the installation process, with October's preview update suspected as a factor.",
+      "statement": "Microsoft says the failures are limited to systems that had already installed updates released since October, including the October preview.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b498d000705fa838f19912472134c455db3974c8",
+          "quote": "affecting systems after installing updates released since October"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
+          "quote": "with October's preview release under suspicion"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+          "quote": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Some affected PCs fail near the very end of the installation process.",
       "sources": [
         {
           "outlet": "theregister",
           "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
-          "quote": "Some PCs reach 99% before failing, with October's preview release under suspicion"
+          "quote": "Some PCs reach 99% before failing"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "User forum reports suggest the failures are not limited to the PCs Microsoft identifies.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+          "quote": "user forum reports suggest otherwise"
         }
       ]
     }

@@ -1,0 +1,76 @@
+{
+  "cluster_id": "2026-12-14-bd39bb",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Apple delays Siri Recap and Live Rewind features",
+  "summary": "Apple is postponing release of its always-listening Siri Recap and Live Rewind features for the Apple Watch Series 12 and Ultra 4, saying it needs more time to refine them and address customer feedback, outlets report.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Apple is delaying the release of its Siri Recap and Live Rewind features.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+          "quote": "Apple is delaying Siri Recap and Live Rewind"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+          "quote": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "9968d874200be4a2a9dd8dc88077ce1decd18499",
+          "quote": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "46cfa8a489dc2a43282a10a19a40d75387e02329",
+          "quote": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The features would turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+          "quote": "two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "9968d874200be4a2a9dd8dc88077ce1decd18499",
+          "quote": "these features will eventually turn the Series 12 and Ultra 4 into always-listening devices"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Apple says it is delaying the features to keep refining them and address customer feedback.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+          "quote": "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+          "quote": "Apple says it’s continuing to refine its Audio Intelligence features"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "46cfa8a489dc2a43282a10a19a40d75387e02329",
+          "quote": "address feedback"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

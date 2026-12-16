@@ -17,8 +17,16 @@
       "published": "2026-12-14T15:15:00Z",
       "title": "Users report December Windows 11 update falling at the final hurdle",
       "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324"
+    },
+    {
+      "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+      "lede": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+      "outlet": "zdnet",
+      "published": "2026-12-14T18:14:25Z",
+      "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

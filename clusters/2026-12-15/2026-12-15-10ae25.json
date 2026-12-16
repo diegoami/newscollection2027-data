@@ -1,0 +1,24 @@
+{
+  "anchor": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
+  "id": "2026-12-15-10ae25",
+  "items": [
+    {
+      "item_id": "56ce82c4ff785fb53598a396a79a17d8cb668ea8",
+      "lede": "UK\u2019s second biggest supermarket says breach linked to specialist site used to pre-order Christmas food Business live \u2013 latest updates Sainsbury\u2019s has become the latest large retailer to be hit by a cyber-attack, with thousands of customers\u2019 personal data accessed including names and addresses. The UK\u2019s second biggest supermarket said the hack was linked to its specialist food pre-ordering site,",
+      "outlet": "theguardian",
+      "published": "2026-12-15T13:29:26Z",
+      "title": "Hackers access Sainsbury\u2019s customers\u2019 personal data after cyber-attack",
+      "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+    },
+    {
+      "item_id": "3f7ff0ea0f217ef74854335fb9238895188a7ef1",
+      "lede": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
+      "outlet": "theregister",
+      "published": "2026-12-15T14:51:57Z",
+      "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

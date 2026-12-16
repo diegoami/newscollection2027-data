@@ -1,0 +1,32 @@
+{
+  "anchor": "28fb32eadc6e51e322823d331728f467d96ece48",
+  "id": "2026-12-15-a770bd",
+  "items": [
+    {
+      "item_id": "28fb32eadc6e51e322823d331728f467d96ece48",
+      "lede": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+      "outlet": "engadget",
+      "published": "2026-12-15T02:44:35Z",
+      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    },
+    {
+      "item_id": "3d0dfa0d47c3b9f84caaa121a669081efe405a1e",
+      "lede": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "outlet": "techcrunch",
+      "published": "2026-12-15T12:41:58Z",
+      "title": "UK\u2019s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+      "item_id": "102350082356f59952a0c556299e86e006885ef4",
+      "lede": "Zuckercorp faces hefty fines if it keeps competitors locked out",
+      "outlet": "theregister",
+      "published": "2026-12-15T13:29:00Z",
+      "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+      "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

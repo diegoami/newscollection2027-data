@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+  "item_id_b": "b498d000705fa838f19912472134c455db3974c8",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3-b498d000705fa838f19912472134c455db3974c8",
+  "reason": "Different Windows update problems: TPM-less freeze issue from November updates vs December update install failures.",
+  "same_story": false
+}

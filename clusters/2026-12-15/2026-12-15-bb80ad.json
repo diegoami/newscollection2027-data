@@ -1,0 +1,24 @@
+{
+  "anchor": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+  "id": "2026-12-15-bb80ad",
+  "items": [
+    {
+      "item_id": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+      "lede": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-15T08:47:51Z",
+      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+    },
+    {
+      "item_id": "46cff3a93a203c886af6fd9615da7d522a513c75",
+      "lede": "December update left some internal enterprise devices unable to boot \u2013 fix rolls out without a restart",
+      "outlet": "theregister",
+      "published": "2026-12-15T12:02:00Z",
+      "title": "Microsoft hotpatches a hotpatch again",
+      "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

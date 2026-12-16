@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "9505280bdb75485f3f142eb5ce54077365c86405",
+  "item_id_b": "b498d000705fa838f19912472134c455db3974c8",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "9505280bdb75485f3f142eb5ce54077365c86405-b498d000705fa838f19912472134c455db3974c8",
+  "reason": "Both report December 2026 Windows update install failures on PCs that installed updates since October.",
+  "same_story": true
+}

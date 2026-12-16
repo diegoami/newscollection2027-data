@@ -33,8 +33,16 @@
       "published": "2026-12-13T15:00:00Z",
       "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+    },
+    {
+      "item_id": "ff3943f5f0cfde577d43991575fa880b274b3ec8",
+      "lede": "Retro titles including Tetris, Pong and Frogger sidetracked some tech models assigned hacking tasks, researchers say It\u2019s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris , Pong or",
+      "outlet": "theguardian",
+      "published": "2026-12-15T09:00:16Z",
+      "title": "Even AI agents get distracted by video games, study finds",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

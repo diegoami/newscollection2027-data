@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-62f454",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Windows Server 2016 reaches end of support next month",
+  "summary": "Microsoft has reminded admins that Windows Server 2016, and Windows 10 LTSC 2021 according to one outlet, lose free security updates next month, with paid extended updates available for eligible systems.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Windows Server 2016 reaches end of support next month.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "2c60047e90684b905837ee5e090843cdd35aad97",
+          "quote": "Microsoft: Windows Server 2016 reaches end of support next month"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "971239805b166836f527cb3256ccea5c73d96eec",
+          "quote": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Windows 10 LTSC 2021 also reaches end of support the same month.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "971239805b166836f527cb3256ccea5c73d96eec",
+          "quote": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Paid extended security updates remain available for up to three years for eligible systems.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "971239805b166836f527cb3256ccea5c73d96eec",
+          "quote": "paid security updates are available for up to three years for eligible systems"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

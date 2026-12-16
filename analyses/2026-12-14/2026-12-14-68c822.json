@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-14-68c822",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Claude adds widget-building for iOS and Android",
+  "summary": "Claude can now build custom widgets for iOS and Android that run as on-device mini-apps without app-store submission, though outlets note the feature is still in beta.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Claude now lets users build custom widgets for iOS and Android devices.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "06e3f3b909d8ef61d58397d09f4c0a40c052437b",
+          "quote": "Claude can build widgets for iOS and Android devices"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "81906828a5ee968dea423daae8543575a06bdf4e",
+          "quote": "Claude now lets you create widgets on iOS and Android"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The widgets are mini-apps that run on the device without being submitted to an app store.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "81906828a5ee968dea423daae8543575a06bdf4e",
+          "quote": "essentially mini-apps that run on your device that you don't have to submit to an app store"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The feature is in beta, and its usefulness may depend on the user's plan usage limits.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "06e3f3b909d8ef61d58397d09f4c0a40c052437b",
+          "quote": "The feature is in beta, but its utility may vary depending on your plan's usage limits."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

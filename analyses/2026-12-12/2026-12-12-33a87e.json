@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-12-33a87e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-16T02:10:00Z",
+  "headline": "Windows update leaves Task Manager misreporting CPU clock speed",
+  "summary": "Microsoft has confirmed a Windows preview update distorts how Task Manager reports CPU clock speed, though outlets say the actual performance of affected machines is not changed.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A recent Windows update caused Task Manager to misreport or lose track of CPU clock speed.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+          "quote": "Microsoft admits Task Manager might misreport CPU clocks after the November Windows update"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
+          "quote": "Windows Task Manager loses track of CPU speed after update"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The update responsible is the preview update KB5132057.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "1c1c2b9e38ab9d218c56d9b69080e9f3f32ddb84",
+          "quote": "Microsoft has admitted that the Windows preview update KB5132057 has distorted Task Manager's CPU speed reporting."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Actual CPU performance is unaffected; only the reporting is wrong.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
+          "quote": "Actual performance is unaffected"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

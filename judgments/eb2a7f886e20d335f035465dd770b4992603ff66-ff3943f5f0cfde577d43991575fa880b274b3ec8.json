@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "eb2a7f886e20d335f035465dd770b4992603ff66",
+  "item_id_b": "ff3943f5f0cfde577d43991575fa880b274b3ec8",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "eb2a7f886e20d335f035465dd770b4992603ff66-ff3943f5f0cfde577d43991575fa880b274b3ec8",
+  "reason": "Both report the same study finding AI hacking agents got distracted playing Tetris and other video games.",
+  "same_story": true
+}

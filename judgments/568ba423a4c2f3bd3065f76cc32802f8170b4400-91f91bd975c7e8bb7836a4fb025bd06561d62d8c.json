@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+  "item_id_b": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400-91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
+  "reason": "Both report Apple delaying the Siri Recap and Live Rewind features.",
+  "same_story": true
+}

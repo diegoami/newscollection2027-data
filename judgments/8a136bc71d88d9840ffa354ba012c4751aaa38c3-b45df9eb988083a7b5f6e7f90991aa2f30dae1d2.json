@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+  "item_id_b": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3-b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+  "reason": "Different Windows issues: TPM-less freeze problem from November updates vs a startup-failure hotpatch for specific December KBs.",
+  "same_story": false
+}

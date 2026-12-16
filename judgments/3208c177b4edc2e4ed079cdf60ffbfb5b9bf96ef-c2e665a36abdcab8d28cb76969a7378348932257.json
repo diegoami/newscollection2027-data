@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef",
+  "item_id_b": "c2e665a36abdcab8d28cb76969a7378348932257",
+  "judged_at": "2026-12-16T02:07:21Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "3208c177b4edc2e4ed079cdf60ffbfb5b9bf96ef-c2e665a36abdcab8d28cb76969a7378348932257",
+  "reason": "Both report the same 14 December Microsoft 365 outage affecting Teams and other services in Europe.",
+  "same_story": true
+}

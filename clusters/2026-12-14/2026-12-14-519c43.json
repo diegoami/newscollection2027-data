@@ -1,0 +1,24 @@
+{
+  "anchor": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+  "id": "2026-12-14-519c43",
+  "items": [
+    {
+      "item_id": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+      "lede": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "outlet": "techcrunch",
+      "published": "2026-12-14T19:38:11Z",
+      "title": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+      "item_id": "605b9112f39c06db7cb7ea70547d94162a4a2be9",
+      "lede": "We'll stream your screen to our AI model and operate your computer for you",
+      "outlet": "theregister",
+      "published": "2026-12-15T00:02:29Z",
+      "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
