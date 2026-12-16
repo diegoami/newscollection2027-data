@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "244b9197c2f15eb2b1155693700f059e5a9b31d9",
+    "lede": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "outlet": "techcrunch",
+    "published": "2026-12-15T23:48:41Z",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+  },
+  "b": {
+    "item_id": "eb2a7f886e20d335f035465dd770b4992603ff66",
+    "lede": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-12T15:16:54Z",
+    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+  },
+  "score": 0.620324
+}

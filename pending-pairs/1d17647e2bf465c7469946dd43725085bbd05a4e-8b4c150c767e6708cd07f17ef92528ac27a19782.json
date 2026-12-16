@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+    "lede": "Email client maker patches supply chain compromise but can't rule out data theft",
+    "outlet": "theregister",
+    "published": "2026-12-15T17:33:00Z",
+    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
+  },
+  "b": {
+    "item_id": "8b4c150c767e6708cd07f17ef92528ac27a19782",
+    "lede": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T20:59:49Z",
+    "title": "Official Windows Mailbird installer compromised to push malware",
+    "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+  },
+  "score": 0.737629
+}

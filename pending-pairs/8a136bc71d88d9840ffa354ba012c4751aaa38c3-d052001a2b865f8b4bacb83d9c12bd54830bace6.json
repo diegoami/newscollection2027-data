@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+    "lede": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T09:54:27Z",
+    "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
+  },
+  "b": {
+    "item_id": "d052001a2b865f8b4bacb83d9c12bd54830bace6",
+    "lede": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes",
+    "outlet": "theregister",
+    "published": "2026-12-15T16:28:00Z",
+    "title": "Windows 11 throws a TPM tantrum after November update",
+    "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678"
+  },
+  "score": 0.66651
+}

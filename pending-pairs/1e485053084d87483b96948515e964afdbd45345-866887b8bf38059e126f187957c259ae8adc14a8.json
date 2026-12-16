@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1e485053084d87483b96948515e964afdbd45345",
+    "lede": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T16:18:25Z",
+    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
+  },
+  "b": {
+    "item_id": "866887b8bf38059e126f187957c259ae8adc14a8",
+    "lede": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T14:04:56Z",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+  },
+  "score": 0.587449
+}
