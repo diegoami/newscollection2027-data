@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+    "lede": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:55:30Z",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+  },
+  "b": {
+    "item_id": "bded8154ecec102d6cf15cb97e3362303753742f",
+    "lede": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T15:28:51Z",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+  },
+  "score": 0.635944
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "18fdd25e18815aa22e8afa773b8dbee96b9e88ac",
+    "lede": "Open-IOV-RS, a Rust fork of Open-IOV, lets four VMs share one GeForce RTX 3090 with stock Nvidia drivers and no vGPU license.",
+    "outlet": "tomshardware",
+    "published": "2026-12-14T10:05:00Z",
+    "title": "Open-source project splits one GeForce RTX 3090 between four virtual machines without Nvidia\u2019s vGPU license",
+    "url": "https://www.tomshardware.com/pc-components/gpus/open-source-project-splits-one-geforce-rtx-3090-between-four-virtual-machines-without-nvidias-vgpu-license-developers-tests-show-near-passthrough-cuda-speed-but-a-third-less-opengl-performance"
+  },
+  "b": {
+    "item_id": "e489e2d3e515117acb8bf7fccbe14f0c056143a7",
+    "lede": "Generated Computers\u2019 open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+    "outlet": "tomshardware",
+    "published": "2026-12-16T15:00:00Z",
+    "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+  },
+  "score": 0.603535
+}

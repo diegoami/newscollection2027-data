@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+    "lede": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T16:00:30Z",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+  },
+  "b": {
+    "item_id": "bded8154ecec102d6cf15cb97e3362303753742f",
+    "lede": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T15:28:51Z",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+  },
+  "score": 0.665284
+}

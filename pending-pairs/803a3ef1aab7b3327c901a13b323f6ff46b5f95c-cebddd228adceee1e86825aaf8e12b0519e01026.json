@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
+    "lede": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+    "outlet": "theregister",
+    "published": "2026-12-15T22:21:04Z",
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.690158
+}

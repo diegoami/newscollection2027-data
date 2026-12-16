@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.636615
+}

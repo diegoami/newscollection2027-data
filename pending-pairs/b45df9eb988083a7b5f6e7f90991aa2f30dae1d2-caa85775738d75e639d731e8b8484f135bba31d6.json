@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2",
+    "lede": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:47:51Z",
+    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/"
+  },
+  "b": {
+    "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
+    "lede": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T10:54:04Z",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+  },
+  "score": 0.577614
+}

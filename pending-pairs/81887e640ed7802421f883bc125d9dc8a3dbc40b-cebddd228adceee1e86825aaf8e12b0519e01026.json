@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "81887e640ed7802421f883bc125d9dc8a3dbc40b",
+    "lede": "Confused about the difference between malware, spyware and ransomware? Learn how each threat works, how to spot them and how to clean an infected device.",
+    "outlet": "engadget",
+    "published": "2026-12-13T20:00:00Z",
+    "title": "What's the difference between malware, spyware and ransomware?",
+    "url": "https://www.engadget.com/2338989/malware-spyware-ransomware-differences/"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.618351
+}

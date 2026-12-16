@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b8d645fae3361806bc38f3c1ef4bfa3f36156d31",
+    "lede": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T19:04:36Z",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "d48dfdfb3e97620cac362bd29cadec86fc01dafb",
+    "lede": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T18:15:05Z",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+  },
+  "score": 0.584974
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b498d000705fa838f19912472134c455db3974c8",
+    "lede": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T11:46:23Z",
+    "title": "Microsoft says December security updates may fail on some PCs",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/"
+  },
+  "b": {
+    "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
+    "lede": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T10:54:04Z",
+    "title": "Microsoft fixes Windows Hello issues caused by December updates",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+  },
+  "score": 0.772024
+}

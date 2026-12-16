@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "ac973f7f9b22022d7543330aee20551abf88bc1f",
+    "lede": "An intrepid developer has released a version of Microsoft Word for Windows 1.0 that runs 'entirely inside WebGPU WGSL shaders.'",
+    "outlet": "tomshardware",
+    "published": "2026-12-13T11:35:00Z",
+    "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader",
+    "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser"
+  },
+  "b": {
+    "item_id": "e489e2d3e515117acb8bf7fccbe14f0c056143a7",
+    "lede": "Generated Computers\u2019 open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+    "outlet": "tomshardware",
+    "published": "2026-12-16T15:00:00Z",
+    "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+  },
+  "score": 0.606684
+}
