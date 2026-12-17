@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9b73c2d3d6b9b0f050a2c16bfceb70a3d9f13f21",
+    "lede": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+    "outlet": "wired",
+    "published": "2026-12-17T18:16:09Z",
+    "title": "AI Insiders Want to Audit Frontier Labs Using\u2014You Guessed It\u2014More AI",
+    "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"
+  },
+  "b": {
+    "item_id": "fe75d1ac1587818b7308dd74f8f9a42c6e00c3d6",
+    "lede": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person team by a factor of 8 to 1. It puts the progress of 2026 into perspective, but it also raises questions about what corporate employment will change",
+    "outlet": "tomshardware",
+    "published": "2026-12-15T17:05:00Z",
+    "title": "AI agents at Anthropic now outnumber employees 8 to 1",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages"
+  },
+  "score": 0.582315
+}

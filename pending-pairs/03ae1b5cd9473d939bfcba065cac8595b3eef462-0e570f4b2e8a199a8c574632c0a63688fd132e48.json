@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "03ae1b5cd9473d939bfcba065cac8595b3eef462",
+    "lede": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T20:19:23Z",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+  },
+  "b": {
+    "item_id": "0e570f4b2e8a199a8c574632c0a63688fd132e48",
+    "lede": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T21:37:40Z",
+    "title": "Hostelworld data breach exposes guest bookings, contact details",
+    "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+  },
+  "score": 0.612911
+}

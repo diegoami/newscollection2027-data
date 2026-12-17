@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2dd4c3192c332eabb412d12582873621815816d8",
+    "lede": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T19:24:00Z",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+  },
+  "b": {
+    "item_id": "4941ee6ec4763a8e1e31bebfb007b8eba6d36469",
+    "lede": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T07:29:12Z",
+    "title": "Barnes & Noble discloses data breach exposing customer info",
+    "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+  },
+  "score": 0.581844
+}

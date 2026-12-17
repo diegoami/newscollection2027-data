@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2dd4c3192c332eabb412d12582873621815816d8",
+    "lede": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T19:24:00Z",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+  },
+  "b": {
+    "item_id": "b8d645fae3361806bc38f3c1ef4bfa3f36156d31",
+    "lede": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T19:04:36Z",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  "score": 0.57549
+}

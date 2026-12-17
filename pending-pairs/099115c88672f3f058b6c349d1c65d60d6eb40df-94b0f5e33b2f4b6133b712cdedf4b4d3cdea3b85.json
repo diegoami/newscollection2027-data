@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "099115c88672f3f058b6c349d1c65d60d6eb40df",
+    "lede": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T17:32:37Z",
+    "title": "Germany sends Android device alerts to Keenadu malware victims",
+    "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+  },
+  "b": {
+    "item_id": "94b0f5e33b2f4b6133b712cdedf4b4d3cdea3b85",
+    "lede": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T10:00:00Z",
+    "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+  },
+  "score": 0.573559
+}
