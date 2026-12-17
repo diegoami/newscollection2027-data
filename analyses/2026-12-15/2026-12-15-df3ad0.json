@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-15-df3ad0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Microsoft warns of freezes on PCs without TPM after November update",
+  "summary": "Microsoft warned that PCs lacking a Trusted Platform Module 2.0 may experience performance issues and freezes after installing the November 2026 security updates. The Register links the issue to missing security modules and some virtual configurations, also causing CPU spikes and slow sign-ins.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft warned that PCs without a TPM 2.0 module may experience performance issues and freezes after installing the November 2026 security updates.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+          "quote": "Microsoft warns of freezes, performance issues on PCs without TPM"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "8a136bc71d88d9840ffa354ba012c4751aaa38c3",
+          "quote": "may experience performance issues and freezes after installing the November 2026 security updates"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "d052001a2b865f8b4bacb83d9c12bd54830bace6",
+          "quote": "Windows 11 throws a TPM tantrum after November update"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The Register links the issues to missing security modules and some virtual configurations, causing CPU spikes and slow sign-ins as well as freezes.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "d052001a2b865f8b4bacb83d9c12bd54830bace6",
+          "quote": "Missing security modules and some virtual configurations linked to CPU spikes, slow sign-ins, and freezes"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

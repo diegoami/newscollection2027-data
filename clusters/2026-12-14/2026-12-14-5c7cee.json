@@ -1,0 +1,24 @@
+{
+  "anchor": "ea08f0eeeb30c4e1d40ea6627e2061a65e2174bf",
+  "id": "2026-12-14-5c7cee",
+  "items": [
+    {
+      "item_id": "ea08f0eeeb30c4e1d40ea6627e2061a65e2174bf",
+      "lede": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-14T23:29:12Z",
+      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+    },
+    {
+      "item_id": "4eafc3202637e1e1ef71ee4609d6f9142276f762",
+      "lede": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
+      "outlet": "arstechnica",
+      "published": "2026-12-15T17:39:31Z",
+      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
+      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

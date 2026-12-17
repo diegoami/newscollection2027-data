@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-16-488574",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "California police recover $200 million in stolen Nvidia chips",
+  "summary": "California police recovered two stolen tractor-trailer loads of Nvidia chips worth a combined $200 million, with two men arrested and the investigation ongoing. The Register reports a 'sophisticated criminal syndicate' is believed to be behind the theft.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "California police recovered two stolen tractor-trailers of Nvidia chips worth over $200 million combined.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+          "quote": "Over $200 million of stolen Nvidia chips recovered from cargo heist"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
+          "quote": "Two stolen trailers containing $200 million in Nvidia chips recovered in California"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
+          "quote": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Two men have been arrested, and police say the investigation is ongoing with more arrests possible.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
+          "quote": "Two men have been arrested as part of this investigation, and police suggest that more arrests may come"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
+          "quote": "investigation is ongoing"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Register reports a 'sophisticated criminal syndicate' is believed to be behind the theft.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
+          "quote": "Sophisticated criminal syndicate"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

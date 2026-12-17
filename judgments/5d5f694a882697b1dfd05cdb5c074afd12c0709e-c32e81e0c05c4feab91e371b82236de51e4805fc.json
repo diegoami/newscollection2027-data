@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "5d5f694a882697b1dfd05cdb5c074afd12c0709e",
+  "item_id_b": "c32e81e0c05c4feab91e371b82236de51e4805fc",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "5d5f694a882697b1dfd05cdb5c074afd12c0709e-c32e81e0c05c4feab91e371b82236de51e4805fc",
+  "reason": "One reports former researchers' sworn statements against OpenAI and Anthropic; the other reports a separate state AGs' group lawsuit.",
+  "same_story": false
+}

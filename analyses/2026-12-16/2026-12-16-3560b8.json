@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-16-3560b8",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Apple Vision Pro availability dries up at Apple's own stores",
+  "summary": "Apple Vision Pro availability has reportedly dried up at nearly all of Apple's US retail stores, with TechCrunch reporting only 3 of 269 stores still stock it. The Verge says this may signal Apple is scaling back the headset to focus on smart glasses instead.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Apple Vision Pro availability has dropped sharply at Apple's US retail stores.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "db265855994373128337d03389a0f801d69a4a0f",
+          "quote": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "fee296bf719f510aecfa6defc12f0c57f0d8b4dd",
+          "quote": "feels like a dead product"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Only 3 of Apple's 269 stores still stock the Vision Pro.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "fee296bf719f510aecfa6defc12f0c57f0d8b4dd",
+          "quote": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Verge reports this may signal Apple is scaling back the Vision Pro to focus on smart glasses instead.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "db265855994373128337d03389a0f801d69a4a0f",
+          "quote": "signaling Apple may be"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "db265855994373128337d03389a0f801d69a4a0f",
+          "quote": "turning its attention to smart glasses instead"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

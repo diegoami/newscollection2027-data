@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
+  "item_id_b": "bded8154ecec102d6cf15cb97e3362303753742f",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c-bded8154ecec102d6cf15cb97e3362303753742f",
+  "reason": "Both report CISA's warning that the VMware vCenter auth-bypass flaw is under active exploitation.",
+  "same_story": true
+}

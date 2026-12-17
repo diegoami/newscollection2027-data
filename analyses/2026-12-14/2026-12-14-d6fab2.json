@@ -1,0 +1,78 @@
+{
+  "cluster_id": "2026-12-14-d6fab2",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "UK blames Russia for major energy-sector cyberattack; novelty claim questioned",
+  "summary": "The UK says Russia, through a hacking group linked to FSB Centre 16, launched a major cyberattack on its energy sector, calling it the first known strike of its kind and promising a robust response. The Register notes the UK has previously attributed similar energy-sector intrusions to the same FSB unit, raising questions about that claim.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The UK says Russia, via a hacking group linked to the FSB, launched a major cyberattack on its energy sector.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "b3df49464b5163695cf92a32141857c0221ae17e",
+          "quote": "UK accuses Russia of launching major cyber-attack on energy sector"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "8ff3cf494e0193d390db246ee1d507b4cb5a39cc",
+          "quote": "has escalated Russian cyber-attacks against the UK"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "b3df49464b5163695cf92a32141857c0221ae17e",
+          "quote": "Russia launched a major cyber-attack on British energy systems, the UK has said"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The UK's prime minister promised a robust response, calling it the first known strike of its kind against Britain by this group.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "b3df49464b5163695cf92a32141857c0221ae17e",
+          "quote": "to first known attack of its kind against Britain by hacking group linked to FSB"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Register notes the UK has previously attributed energy-sector intrusions to the same FSB unit.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "733c287799f3e71ee54746c8b19abd0ba4815b29",
+          "quote": "UK has previously attributed energy sector intrusions to the same FSB unit"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "contradiction",
+      "severity": "high",
+      "explanation": "The Guardian reports the UK's claim that this is the first known attack of its kind by this FSB-linked group, while The Register notes the UK has previously attributed energy-sector intrusions to the same unit.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "b3df49464b5163695cf92a32141857c0221ae17e",
+          "quote": "the first known strike of its kind against Britain"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "733c287799f3e71ee54746c8b19abd0ba4815b29",
+          "quote": "UK has previously attributed energy sector intrusions to the same FSB unit"
+        }
+      ],
+      "claim_ids": [
+        "c2",
+        "c3"
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

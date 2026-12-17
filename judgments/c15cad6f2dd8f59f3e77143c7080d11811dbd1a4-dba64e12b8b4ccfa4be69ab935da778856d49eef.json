@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "c15cad6f2dd8f59f3e77143c7080d11811dbd1a4",
+  "item_id_b": "dba64e12b8b4ccfa4be69ab935da778856d49eef",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "c15cad6f2dd8f59f3e77143c7080d11811dbd1a4-dba64e12b8b4ccfa4be69ab935da778856d49eef",
+  "reason": "Both report the same group of US states suing OpenAI, Anthropic and Google over AI safety.",
+  "same_story": true
+}

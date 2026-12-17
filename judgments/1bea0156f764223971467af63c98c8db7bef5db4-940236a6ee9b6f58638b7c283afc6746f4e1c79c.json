@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "1bea0156f764223971467af63c98c8db7bef5db4",
+  "item_id_b": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "1bea0156f764223971467af63c98c8db7bef5db4-940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+  "reason": "Both report Google's Gemini Agent, including its computer-use capability, becoming free to use.",
+  "same_story": true
+}

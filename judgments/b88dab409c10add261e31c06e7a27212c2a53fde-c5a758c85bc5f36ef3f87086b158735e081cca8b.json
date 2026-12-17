@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "b88dab409c10add261e31c06e7a27212c2a53fde",
+  "item_id_b": "c5a758c85bc5f36ef3f87086b158735e081cca8b",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "b88dab409c10add261e31c06e7a27212c2a53fde-c5a758c85bc5f36ef3f87086b158735e081cca8b",
+  "reason": "Both report the EU's approval of Tesla's assisted-driving software.",
+  "same_story": true
+}

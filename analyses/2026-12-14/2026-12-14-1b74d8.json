@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-14-1b74d8",
-  "cluster_version": 2,
+  "cluster_version": 3,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-16T02:10:00Z",
-  "headline": "Microsoft's December Windows 11 update fails to install on some PCs",
-  "summary": "Microsoft says its December 2026 security update is failing on PCs that previously installed updates since October, though user forum reports suggest the problem reaches further than that, outlets say.",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Microsoft probes December Windows update failures, fixes related Hello bug",
+  "summary": "Microsoft is investigating reports that December 2026 Windows 11 security updates are failing to install on some PCs, with several outlets linking the problem to systems that previously installed the October preview update, though user forum reports dispute that scope. Microsoft separately resolved a related Windows Hello sign-in issue caused by the same December updates.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Microsoft's December 2026 Windows update is failing to install on some PCs.",
+      "statement": "Microsoft is investigating reports that December 2026 Windows 11 security updates are failing to install on some PCs.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
@@ -24,54 +24,69 @@
         {
           "outlet": "zdnet",
           "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
-          "quote": "If your latest Windows 11 update failed, here’s why"
+          "quote": "If your latest Windows 11 update failed"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Microsoft says the failures are limited to systems that had already installed updates released since October, including the October preview.",
+      "statement": "Microsoft links the failures to PCs that had previously installed the October 2026 preview update.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
           "item_id": "b498d000705fa838f19912472134c455db3974c8",
-          "quote": "affecting systems after installing updates released since October"
+          "quote": "installing updates released since October"
         },
         {
           "outlet": "theregister",
           "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
-          "quote": "with October's preview release under suspicion"
+          "quote": "October's preview release under suspicion"
         },
         {
           "outlet": "zdnet",
           "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
-          "quote": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview"
+          "quote": "the installation error has been seen only on PCs that previously installed the October 2026 preview"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Some affected PCs fail near the very end of the installation process.",
+      "statement": "Microsoft separately resolved a Windows Hello sign-in issue caused by the December updates.",
       "sources": [
         {
-          "outlet": "theregister",
-          "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
-          "quote": "Some PCs reach 99% before failing"
+          "outlet": "bleepingcomputer",
+          "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
+          "quote": "Microsoft fixes Windows Hello issues caused by December updates"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
+          "quote": "resolved a known issue that caused Windows Hello sign-in problems"
         }
       ]
-    },
+    }
+  ],
+  "discrepancies": [
     {
-      "id": "c4",
-      "statement": "User forum reports suggest the failures are not limited to the PCs Microsoft identifies.",
-      "sources": [
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "Bleepingcomputer frames the failures as affecting systems that installed updates since October broadly, while ZDNet reports user forum reports dispute Microsoft's claim that only PCs with the October preview are affected.",
+      "quotes": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b498d000705fa838f19912472134c455db3974c8",
+          "quote": "installing updates released since October"
+        },
         {
           "outlet": "zdnet",
           "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
           "quote": "user forum reports suggest otherwise"
         }
+      ],
+      "claim_ids": [
+        "c2"
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "agreement": "partial"
 }

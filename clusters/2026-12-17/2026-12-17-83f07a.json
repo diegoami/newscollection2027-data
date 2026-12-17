@@ -1,0 +1,24 @@
+{
+  "anchor": "55f179308b66dd865f161fa0e37b1f6309bed291",
+  "id": "2026-12-17-83f07a",
+  "items": [
+    {
+      "item_id": "55f179308b66dd865f161fa0e37b1f6309bed291",
+      "lede": "The AI agent's image generation tools have also gotten an upgrade.",
+      "outlet": "engadget",
+      "published": "2026-12-17T00:09:42Z",
+      "title": "Muse can now create and edit longer videos",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/"
+    },
+    {
+      "item_id": "624cc6e8f0812054774f8f5f0305fd49eb4b7e07",
+      "lede": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "outlet": "techcrunch",
+      "published": "2026-12-17T01:09:22Z",
+      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

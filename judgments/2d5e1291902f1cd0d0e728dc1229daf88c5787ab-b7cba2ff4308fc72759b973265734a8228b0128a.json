@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+  "item_id_b": "b7cba2ff4308fc72759b973265734a8228b0128a",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab-b7cba2ff4308fc72759b973265734a8228b0128a",
+  "reason": "Both report Google's FTC settlement letting schools opt out of AI features like overviews and Gemini in search.",
+  "same_story": true
+}

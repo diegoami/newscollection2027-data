@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
+  "item_id_b": "ffd59187653eb80215f2cbc9bc526c310c770f7a",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "beb531d9ede50fce0b384f953e8d5387aaf5278e-ffd59187653eb80215f2cbc9bc526c310c770f7a",
+  "reason": "Both report Google's new free agentic makeover of Gemini, positioned against Meta's Muse and OpenAI's Dots.",
+  "same_story": true
+}

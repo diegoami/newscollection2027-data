@@ -1,93 +1,81 @@
 {
   "cluster_id": "2026-12-14-eb8ebe",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-15T02:35:00Z",
-  "headline": "Google launches free Gemini Agent to rival Meta's Muse",
-  "summary": "Google has launched a new Gemini Agent, a free AI agent living in a single continuous chat thread across mobile, web, macOS and Windows, initially available in the US, Canada, Australia and South Korea. Outlets frame the launch differently: one calls it the end of the traditional chatbot era, while another describes Google as playing catch-up to Meta's Muse.",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Google launches free Gemini Agent, makes Mac computer use free",
+  "summary": "Google rolled out a new Gemini Agent, a free AI agent positioned against Meta's Muse, that lives in a single continuous chat across mobile, web, macOS and Windows and is initially available in the US, Canada, Australia and South Korea. Google also made the agent's computer-use feature on Mac free, letting it handle repetitive desktop tasks.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Google launched a new Gemini Agent, positioning it against Meta's Muse and other AI agents.",
+      "statement": "Google rolled out a new, free Gemini Agent positioned as a rival to Meta's Muse.",
       "sources": [
         {
           "outlet": "techcrunch",
           "item_id": "9c625edf745daf761113b3a25ee273c890610847",
-          "quote": "Google’s new Gemini agent takes on Muse and Instinct"
-        },
-        {
-          "outlet": "wired",
-          "item_id": "a8221596ddca81e17bddac2e0f209b8d6b910a70",
-          "quote": "Google Takes on Meta’s Muse With Gemini Agent"
+          "quote": "new Gemini agent takes on Muse and Instinct"
         },
         {
           "outlet": "theverge",
           "item_id": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
-          "quote": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse"
+          "quote": "Gemini AI is getting a Muse-like agentic makeover"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "1bea0156f764223971467af63c98c8db7bef5db4",
+          "quote": "The free Gemini Agent begins rolling out in Gemini app today"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "a8221596ddca81e17bddac2e0f209b8d6b910a70",
+          "quote": "Gemini Agent is free"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "ffd59187653eb80215f2cbc9bc526c310c770f7a",
+          "quote": "Google’s answer to Meta Muse and OpenAI Dots is here"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "The Gemini Agent is free and lives in a single continuous chat thread across platforms.",
+      "statement": "The agent lives in a single continuous chat across mobile, web, macOS, and Windows, and is initially available in the US, Canada, Australia and South Korea.",
       "sources": [
         {
           "outlet": "arstechnica",
           "item_id": "1bea0156f764223971467af63c98c8db7bef5db4",
-          "quote": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows"
+          "quote": "lives in a single continuous chat across mobile, web, macOS, and Windows"
         },
         {
-          "outlet": "wired",
-          "item_id": "a8221596ddca81e17bddac2e0f209b8d6b910a70",
-          "quote": "Gemini Agent is free, lives in a continuous thread"
+          "outlet": "techcrunch",
+          "item_id": "9c625edf745daf761113b3a25ee273c890610847",
+          "quote": "available to users in the U.S., Canada, Australia, and South Korea"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "The agent is initially rolling out to the US, Canada, Australia and South Korea.",
-      "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "9c625edf745daf761113b3a25ee273c890610847",
-          "quote": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea"
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "statement": "One outlet frames the launch as Google playing catch-up, noting its earlier Gemini Spark agent was gated behind a paid plan.",
+      "statement": "Google also made the Gemini Agent's computer-use feature on Mac free, letting it handle tasks like pulling specs from a PDF to fill out a web form.",
       "sources": [
         {
           "outlet": "theverge",
-          "item_id": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
-          "quote": "Google is playing a little catch-up here"
-        }
-      ]
-    }
-  ],
-  "discrepancies": [
-    {
-      "kind": "framing",
-      "severity": "low",
-      "explanation": "Wired frames the launch as marking 'the end of the traditional chatbot era', while theverge frames it as Google 'playing catch-up' to Meta rather than leading a new era.",
-      "claim_ids": [
-        "c1"
-      ],
-      "quotes": [
-        {
-          "outlet": "wired",
-          "item_id": "a8221596ddca81e17bddac2e0f209b8d6b910a70",
-          "quote": "marking the end of the traditional chatbot era"
+          "item_id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+          "quote": "Gemini’s computer use is now free on Mac"
         },
         {
           "outlet": "theverge",
-          "item_id": "beb531d9ede50fce0b384f953e8d5387aaf5278e",
-          "quote": "Google is playing a little catch-up here"
+          "item_id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+          "quote": "computer use is available for free in the macOS Gemini app"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "307cb72895df260c0618442e160e8377edb3c82c",
+          "quote": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users"
         }
       ]
     }
   ],
-  "agreement": "partial"
+  "discrepancies": [],
+  "agreement": "full"
 }

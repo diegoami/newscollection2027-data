@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-15-f8286d",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Trend Micro discloses data breach after NemesIIS exploitation",
+  "summary": "Trend Micro disclosed a data breach after attackers exploited the NemesIIS vulnerability against its Japanese operation, stealing customer information including partner portal credentials. The Register reports Trend Micro had fixed 50,000 vulnerable servers but attackers found one it missed.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Trend Micro disclosed a data breach after attackers exploited the NemesIIS vulnerability.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+          "quote": "Trend Micro discloses data breach after NemesIIS attacks"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+          "quote": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The breach let attackers steal customer information, including partner portal credentials.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+          "quote": "steal customer information, including partner portal credentials"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Register reports Trend Micro's Japanese operation had fixed 50,000 vulnerable servers but attackers found one it missed.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+          "quote": "Fixed 50,000 vulnerable servers"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+          "quote": "Attackers found one it missed"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

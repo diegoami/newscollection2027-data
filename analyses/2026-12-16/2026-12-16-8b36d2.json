@@ -1,0 +1,83 @@
+{
+  "cluster_id": "2026-12-16-8b36d2",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Jensen Huang admits to more undisclosed affairs in Congress hearing",
+  "summary": "Nvidia CEO Jensen Huang reportedly admitted to more affairs with foreign nationals than he had previously acknowledged, during a closed-door hearing with a US congressional intelligence committee. BBC reports this is likely to intensify scrutiny of Huang, who was recently reinstated as CEO, while Engadget specifies the undisclosed affairs involved foreign women.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Jensen Huang reportedly admitted to more affairs with foreign nationals than previously disclosed, in a closed-door hearing with a US congressional committee.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+          "quote": "Nvidia’s Jensen Huang"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+          "quote": "admitted to having more affairs with foreign nationals than previously acknowledged in public"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "468d0ec93efff492a927425e180ff59c41762734",
+          "quote": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Engadget reports the newly disclosed affairs specifically involved foreign women that Huang had not disclosed to Congress.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "fba9b0a929cb97d8665d8cc8dfa9bad807683421",
+          "quote": "more affairs involving foreign women"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "fba9b0a929cb97d8665d8cc8dfa9bad807683421",
+          "quote": "at least two other affairs that he didn't disclose to Congress"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "BBC reports the revelations are likely to intensify scrutiny of Huang, who was recently reinstated as Nvidia's CEO.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "468d0ec93efff492a927425e180ff59c41762734",
+          "quote": "intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "Engadget specifies the affairs involved foreign women, while The Guardian describes them only as involving foreign nationals without specifying gender.",
+      "quotes": [
+        {
+          "outlet": "engadget",
+          "item_id": "fba9b0a929cb97d8665d8cc8dfa9bad807683421",
+          "quote": "more affairs involving foreign women"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+          "quote": "more affairs with foreign nationals"
+        }
+      ],
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

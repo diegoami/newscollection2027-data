@@ -1,0 +1,24 @@
+{
+  "anchor": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+  "id": "2026-12-15-f8286d",
+  "items": [
+    {
+      "item_id": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+      "lede": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-15T16:00:30Z",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+    },
+    {
+      "item_id": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+      "lede": "Fixed 50,000 vulnerable servers. Attackers found one it missed",
+      "outlet": "theregister",
+      "published": "2026-12-16T03:50:45Z",
+      "title": "Security vendor Trend Micro\u2019s Japanese operation succumbs to NemesIIS attack",
+      "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

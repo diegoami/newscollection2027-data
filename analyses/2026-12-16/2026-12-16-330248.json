@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-16-330248",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Meta rolls out teen safety features after $18 billion settlement",
+  "summary": "Following an $18 billion settlement, Meta is rolling out new teen safety features on Instagram and Facebook, including screen-break reminders every 15 minutes, partial parental control over feeds, and a two-hour daily usage limit starting next year.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Meta is adding new teen safety features to Instagram and Facebook following an $18 billion settlement.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "255ea578dc5411c533c8845b6cc752ed314a3095",
+          "quote": "Meta launches changes for teens in US following $18bn settlement"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "389fc7a5346d3435882eab8a276acb6ad26effda",
+          "quote": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Teens will be told to take screen breaks, and parents will be able to partly control their feeds.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "255ea578dc5411c533c8845b6cc752ed314a3095",
+          "quote": "Teens will be told to take screen breaks and parents will be able to partly control their feeds"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "389fc7a5346d3435882eab8a276acb6ad26effda",
+          "quote": "limit teens to two hours of usage across Instagram and Facebook starting next year"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

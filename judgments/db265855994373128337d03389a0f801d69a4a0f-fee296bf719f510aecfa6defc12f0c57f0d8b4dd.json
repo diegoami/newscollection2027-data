@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "db265855994373128337d03389a0f801d69a4a0f",
+  "item_id_b": "fee296bf719f510aecfa6defc12f0c57f0d8b4dd",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "db265855994373128337d03389a0f801d69a4a0f-fee296bf719f510aecfa6defc12f0c57f0d8b4dd",
+  "reason": "Both report Apple Vision Pro disappearing from most Apple retail stores.",
+  "same_story": true
+}

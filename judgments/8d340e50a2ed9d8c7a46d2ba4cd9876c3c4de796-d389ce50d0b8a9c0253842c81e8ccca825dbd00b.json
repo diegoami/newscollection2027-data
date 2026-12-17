@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+  "item_id_b": "d389ce50d0b8a9c0253842c81e8ccca825dbd00b",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796-d389ce50d0b8a9c0253842c81e8ccca825dbd00b",
+  "reason": "Both are chapters of the same developing story: Burnham's G20 AI safety pact push and the US pushback that followed.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "14dc9c22096096ac3d026c2980744e105bfce824",
+  "item_id_b": "719d57edb44b3d20aa262947c4c7a0b12c1036d8",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "14dc9c22096096ac3d026c2980744e105bfce824-719d57edb44b3d20aa262947c4c7a0b12c1036d8",
+  "reason": "One reports a virus targeting coding agents via config files; the other reports game-based defender traps slowing AI hacking agents during AWS attacks, a different event.",
+  "same_story": false
+}

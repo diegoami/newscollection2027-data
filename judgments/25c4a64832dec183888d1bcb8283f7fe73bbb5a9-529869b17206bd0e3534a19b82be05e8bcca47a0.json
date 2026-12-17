@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "item_id_b": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9-529869b17206bd0e3534a19b82be05e8bcca47a0",
+  "reason": "One reports a general self-spreading NemesIIS malware campaign; the other is a specific Trend Micro Japan breach, a different event.",
+  "same_story": false
+}

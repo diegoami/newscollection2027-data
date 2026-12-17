@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+  "item_id_b": "f752e73172866cbc3c902edc362ef9f637d18409",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "af19ba0e8c96608c6e9b457a05342909df0f161c-f752e73172866cbc3c902edc362ef9f637d18409",
+  "reason": "One is Trend Micro's specific breach disclosure; the other is a broader, earlier report on a wave of hacks hitting dozens of US government websites.",
+  "same_story": false
+}

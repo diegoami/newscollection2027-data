@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-14-d6ce4c",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Wikimedia says AI-driven demand tripled its hardware costs to $13 million",
+  "summary": "Wikimedia reports that hardware costs needed to run its roughly 2,500 servers have tripled over the past year, reaching about $13 million, which it attributes to demand from the AI data center boom as well as AI bots and scrapers straining its infrastructure.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Wikimedia says AI-driven demand has tripled its hardware costs over the past year, to about $13 million.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "345ffd7e8d24b23b9964d8d9baadc0a46601b077",
+          "quote": "Wikipedia owner says hardware costs have tripled in one year, pushing $13 million"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "901a18ca3a600a7fc80c59fcb8d371be0f6d3597",
+          "quote": "Hardware demand triples costs, while scraping strains servers"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "AI bots and scrapers are putting a strain on Wikimedia's roughly 2,500 servers.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "345ffd7e8d24b23b9964d8d9baadc0a46601b077",
+          "quote": "due to the AI data center craze"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "901a18ca3a600a7fc80c59fcb8d371be0f6d3597",
+          "quote": "must now pay more to operate 2,500 of its own servers"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

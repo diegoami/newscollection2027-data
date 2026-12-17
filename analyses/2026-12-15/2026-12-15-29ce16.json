@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-15-29ce16",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "New York Times strikes multiyear AI licensing deal with Google",
+  "summary": "The New York Times has reached a multiyear AI content licensing deal with Google, under which Google can train its AI models on NYT articles and display real-time summaries and excerpts from the paper. The Verge reports it is the second such AI licensing agreement of its kind.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The New York Times reached a multiyear AI content licensing deal with Google.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "feb5e5cbc1a5d8dc360bca25676ae2c339bbebba",
+          "quote": "New York Times enters AI content partnership with Google"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "4c8e7aa07bec6362cc97fb92236066f425dc6794",
+          "quote": "The New York Times reaches AI licensing deal with Google"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Under the deal, Google can display real-time summaries and excerpts from the Times and train its AI models on NYT articles.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "feb5e5cbc1a5d8dc360bca25676ae2c339bbebba",
+          "quote": "display real-time summaries and short excerpts from the newspaper"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "4c8e7aa07bec6362cc97fb92236066f425dc6794",
+          "quote": "Google can train its AI models on the NYT's articles"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Verge reports this is the second such AI licensing agreement of its kind.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "4c8e7aa07bec6362cc97fb92236066f425dc6794",
+          "quote": "This marks the second AI licensing agreement"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

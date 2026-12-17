@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-15-7a98c0",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Apple begins shipping Mac minis assembled in Houston",
+  "summary": "Apple has begun shipping Mac minis assembled at its Houston campus, with the first units expected to reach customers next week.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Apple has begun shipping Mac minis assembled in Houston.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "83bd69f52e5ae68abba6f72508b950638ff73f67",
+          "quote": "Apple begins shipping Mac Minis assembled in Houston"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "8159285e23c83a978ee96014f0d6a70bb949d231",
+          "quote": "Apple starts shipping Mac minis assembled at its Houston campus"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The first units are expected to reach customers next week.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "83bd69f52e5ae68abba6f72508b950638ff73f67",
+          "quote": "are starting to ship and are expected to reach customers next week"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "8159285e23c83a978ee96014f0d6a70bb949d231",
+          "quote": "The first units will arrive next week"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

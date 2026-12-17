@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "25817a02b56c0938c60a2826af2eddff1089355c",
+  "item_id_b": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "25817a02b56c0938c60a2826af2eddff1089355c-25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "reason": "One is the DOJ's specific confirmed breach; the other is an earlier report on a general self-spreading NemesIIS malware campaign.",
+  "same_story": false
+}

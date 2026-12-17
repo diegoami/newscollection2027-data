@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "55f179308b66dd865f161fa0e37b1f6309bed291",
+  "item_id_b": "624cc6e8f0812054774f8f5f0305fd49eb4b7e07",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "55f179308b66dd865f161fa0e37b1f6309bed291-624cc6e8f0812054774f8f5f0305fd49eb4b7e07",
+  "reason": "Both report Meta's Muse gaining the ability to create and edit images and longer videos.",
+  "same_story": true
+}

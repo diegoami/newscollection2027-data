@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "b498d000705fa838f19912472134c455db3974c8",
+  "item_id_b": "caa85775738d75e639d731e8b8484f135bba31d6",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "b498d000705fa838f19912472134c455db3974c8-caa85775738d75e639d731e8b8484f135bba31d6",
+  "reason": "A problem and its fix: Microsoft's December update failures and its subsequent fix for the Windows Hello issue they caused.",
+  "same_story": true
+}

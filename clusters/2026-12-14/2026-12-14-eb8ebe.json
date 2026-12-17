@@ -33,8 +33,32 @@
       "published": "2026-12-14T17:01:57Z",
       "title": "Google Takes on Meta\u2019s Muse With Gemini Agent",
       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+    },
+    {
+      "item_id": "ffd59187653eb80215f2cbc9bc526c310c770f7a",
+      "lede": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here\u2019s how.",
+      "outlet": "zdnet",
+      "published": "2026-12-15T21:23:38Z",
+      "title": "Google\u2019s answer to Meta Muse and OpenAI Dots is here \u2013 and it\u2019s free",
+      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/"
+    },
+    {
+      "item_id": "940236a6ee9b6f58638b7c283afc6746f4e1c79c",
+      "lede": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-15T21:45:14Z",
+      "title": "Gemini\u2019s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+    },
+    {
+      "item_id": "307cb72895df260c0618442e160e8377edb3c82c",
+      "lede": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
+      "outlet": "engadget",
+      "published": "2026-12-16T03:15:56Z",
+      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
+      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,32 @@
+{
+  "anchor": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
+  "id": "2026-12-16-0909cb",
+  "items": [
+    {
+      "item_id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
+      "lede": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "outlet": "techcrunch",
+      "published": "2026-12-16T14:00:00Z",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "item_id": "abd11cb3bd40f8e353072d28a02d823f58596a00",
+      "lede": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-16T15:45:27Z",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
+    },
+    {
+      "item_id": "5f6b94d7cd6f8d0715cd064ae8ea07f923e69090",
+      "lede": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+      "outlet": "engadget",
+      "published": "2026-12-16T17:10:53Z",
+      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+      "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

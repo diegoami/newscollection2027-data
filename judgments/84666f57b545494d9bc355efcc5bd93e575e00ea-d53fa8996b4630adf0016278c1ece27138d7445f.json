@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "84666f57b545494d9bc355efcc5bd93e575e00ea",
+  "item_id_b": "d53fa8996b4630adf0016278c1ece27138d7445f",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "84666f57b545494d9bc355efcc5bd93e575e00ea-d53fa8996b4630adf0016278c1ece27138d7445f",
+  "reason": "Both report the EU green light for Tesla's assisted-driving/FSD rollout.",
+  "same_story": true
+}

@@ -17,8 +17,32 @@
       "published": "2026-12-15T14:57:35Z",
       "title": "Tesla gets the green light for FSD rollout in Europe",
       "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"
+    },
+    {
+      "item_id": "b88dab409c10add261e31c06e7a27212c2a53fde",
+      "lede": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "outlet": "techcrunch",
+      "published": "2026-12-15T17:25:56Z",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+    },
+    {
+      "item_id": "c5a758c85bc5f36ef3f87086b158735e081cca8b",
+      "lede": "The software could start showing up in cars next month.",
+      "outlet": "engadget",
+      "published": "2026-12-15T17:36:52Z",
+      "title": "Tesla wins preliminary approval to deploy assisted driving in the EU",
+      "url": "https://www.engadget.com/2346897/tesla-wins-preliminary-approval-to-deploy-assisted-driving-in-the-eu/"
+    },
+    {
+      "item_id": "d53fa8996b4630adf0016278c1ece27138d7445f",
+      "lede": "The automaker\u2019s \u201cFull Self-Driving (Supervised)\u201d feature can\u2019t drive itself. So it\u2019s now called \u201cAssisted Driving\u201d in Europe.",
+      "outlet": "wired",
+      "published": "2026-12-15T19:03:50Z",
+      "title": "Tesla Driver Assistance Gets the Green Light in Europe\u2014With a More Honest Name",
+      "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

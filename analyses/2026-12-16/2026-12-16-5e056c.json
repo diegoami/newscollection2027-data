@@ -1,0 +1,50 @@
+{
+  "cluster_id": "2026-12-16-5e056c",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "LG to show next Micro RGB TV with cyan backlight at CES 2027",
+  "summary": "LG will debut its next Micro RGB TV technology at CES 2027, headlined by a 116-inch display. The new model adds a cyan, sky-blue light source to its backlight, expanding on the red, green and blue LEDs used in last year's model.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "LG will showcase its next Micro RGB TV technology, including a 116-inch display, at CES 2027.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "7609debfc51e530fc5d9c0d11cdc39100b818cbe",
+          "quote": "LG debuts its next Micro RGB TV tech coming to CES 2027"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "7609debfc51e530fc5d9c0d11cdc39100b818cbe",
+          "quote": "showcase peak color performance in a 116-inch display"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "ea8c565ef7dbc83de7f3daf917bedeea1d82d991",
+          "quote": "The 116-inch Quad Color Micro RGB AI MRGB99 TV"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The new model adds a cyan, sky-blue light source to its backlight, expanding on last year's red, green and blue LEDs.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "ea8c565ef7dbc83de7f3daf917bedeea1d82d991",
+          "quote": "Sky blue is the future of LG"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "ea8c565ef7dbc83de7f3daf917bedeea1d82d991",
+          "quote": "will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

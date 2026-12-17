@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "24e793dbe03aa6fcfb35e7862ed61580f95f4dbf",
+  "item_id_b": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "24e793dbe03aa6fcfb35e7862ed61580f95f4dbf-3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+  "reason": "Both report Meta's Muse arriving/rolling out on Meta's AI smart glasses in the US.",
+  "same_story": true
+}

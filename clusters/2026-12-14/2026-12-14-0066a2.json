@@ -17,8 +17,16 @@
       "published": "2026-12-14T20:55:53Z",
       "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
       "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/"
+    },
+    {
+      "item_id": "89e5c34f5b2b599d07c749ac6418641747f771d0",
+      "lede": "Tech company\u2019s \u2018destructive scanning\u2019 project allegedly aimed to digitise as many as 20m books Meta drew up plans to strip millions of printed books of their spines and scan them to train its artificial intelligence systems, according to documents unsealed in a lawsuit brought against the company by authors and publishers. Under the project, codenamed Project Vellum, the company allegedly",
+      "outlet": "theguardian",
+      "published": "2026-12-16T18:39:55Z",
+      "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

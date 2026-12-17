@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "67a290627e59e0055a777b0b51f7788d993bed87",
+  "item_id_b": "a29e39098485ff679db6bd9227a6200bb048c26c",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "67a290627e59e0055a777b0b51f7788d993bed87-a29e39098485ff679db6bd9227a6200bb048c26c",
+  "reason": "Both report the same finding that 50 million phones will use refurbished RAM in 2027.",
+  "same_story": true
+}

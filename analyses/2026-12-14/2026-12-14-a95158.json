@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-14-a95158",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Mailbird's official installer compromised in supply-chain malware attack",
+  "summary": "A supply-chain attack modified Mailbird's official Windows installer and update packages to deliver malware that gave attackers access to victims' systems. Mailbird has patched the compromise and is telling affected Windows users to reinstall their operating system, saying it cannot rule out data theft.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Mailbird's official Windows installer and update packages were modified in a supply-chain attack to deliver malware.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "8b4c150c767e6708cd07f17ef92528ac27a19782",
+          "quote": "Official Windows Mailbird installer compromised to push malware"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+          "quote": "patches supply chain compromise"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Mailbird is telling Windows users to reinstall their OS after the malware was found in official downloads.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+          "quote": "Mailbird tells Windows users to reinstall OS after malware found in official downloads"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The malware gave attackers access to victims' Windows systems, and Mailbird cannot rule out data theft.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "8b4c150c767e6708cd07f17ef92528ac27a19782",
+          "quote": "provided attackers with access to Windows systems"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+          "quote": "can't rule out data theft"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

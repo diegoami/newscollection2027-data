@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "158640d8aea63d0637c4b5b59ecd5666507ef88d",
+  "item_id_b": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "158640d8aea63d0637c4b5b59ecd5666507ef88d-a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+  "reason": "Both report PM Andy Burnham's warning after the G20 summit that a catastrophic AI/cyber incident could occur within weeks.",
+  "same_story": true
+}

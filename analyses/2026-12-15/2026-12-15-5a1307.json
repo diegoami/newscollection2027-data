@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-15-5a1307",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-16T02:10:00Z",
-  "headline": "Tesla's self-driving system approved for EU-wide rollout",
-  "summary": "EU countries voted to approve Tesla's self-driving system for rollout across the bloc, which Tesla calls a step towards UK release, though campaigners have raised safety concerns and outlets differ on what to call the technology.",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "EU approves Tesla's assisted-driving system across the bloc",
+  "summary": "The European Union voted to approve Tesla's assisted-driving software for use across the bloc, a step that could help Elon Musk toward a goal tied to his $1 trillion pay package, with the software possibly appearing in cars as soon as next month. Wired notes Tesla renamed the feature from 'Full Self-Driving (Supervised)' to 'Assisted Driving' in Europe, while other outlets still call it a self-driving system.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Tesla's self-driving system has been approved for rollout across the EU.",
+      "statement": "The EU approved Tesla's assisted-driving software for use across the bloc.",
       "sources": [
         {
           "outlet": "bbc-technology",
@@ -20,50 +20,43 @@
           "outlet": "theverge",
           "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
           "quote": "Tesla gets the green light for FSD rollout in Europe"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "b88dab409c10add261e31c06e7a27212c2a53fde",
+          "quote": "Tesla gets green light to sell its assisted-driving software across the EU"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "c5a758c85bc5f36ef3f87086b158735e081cca8b",
+          "quote": "Tesla wins preliminary approval to deploy assisted driving in the EU"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "d53fa8996b4630adf0016278c1ece27138d7445f",
+          "quote": "Gets the Green Light in Europe"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Tesla says the approval is a positive step towards releasing the system in the UK.",
+      "statement": "The approval helps Elon Musk toward a goal tied to his $1 trillion pay package.",
       "sources": [
         {
-          "outlet": "bbc-technology",
-          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
-          "quote": "positive step towards UK release"
+          "outlet": "techcrunch",
+          "item_id": "b88dab409c10add261e31c06e7a27212c2a53fde",
+          "quote": "helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Campaigners have raised safety concerns about the technology.",
+      "statement": "The software could start showing up in cars as soon as next month.",
       "sources": [
         {
-          "outlet": "bbc-technology",
-          "item_id": "ba80bc69486be5592e567e95ada4b7ccfa9aef91",
-          "quote": "campaigners have raised safety concerns"
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "statement": "EU countries voted to broadly approve the technology, clearing a regulatory hurdle for Tesla to roll it out across the bloc.",
-      "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
-          "quote": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc."
-        }
-      ]
-    },
-    {
-      "id": "c5",
-      "statement": "Tesla said on X that the software is ready to go, with rollout beginning once formal steps are complete.",
-      "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
-          "quote": "Tesla announced on X that the software is \"ready to go,\""
+          "outlet": "engadget",
+          "item_id": "c5a758c85bc5f36ef3f87086b158735e081cca8b",
+          "quote": "could start showing up in cars next month"
         }
       ]
     }
@@ -72,7 +65,7 @@
     {
       "kind": "framing",
       "severity": "low",
-      "explanation": "BBC describes the technology as a 'self-driving system' while The Verge calls it Tesla's 'Assisted Driving' system.",
+      "explanation": "BBC calls Tesla's system a self-driving system, while Wired notes Tesla renamed its 'Full Self-Driving (Supervised)' feature to 'Assisted Driving' in Europe.",
       "quotes": [
         {
           "outlet": "bbc-technology",
@@ -80,14 +73,13 @@
           "quote": "Tesla's self-driving system approved for whole of EU"
         },
         {
-          "outlet": "theverge",
-          "item_id": "84666f57b545494d9bc355efcc5bd93e575e00ea",
-          "quote": "Tesla's Assisted Driving system has secured European Union backing"
+          "outlet": "wired",
+          "item_id": "d53fa8996b4630adf0016278c1ece27138d7445f",
+          "quote": "now called"
         }
       ],
       "claim_ids": [
-        "c1",
-        "c4"
+        "c1"
       ]
     }
   ],

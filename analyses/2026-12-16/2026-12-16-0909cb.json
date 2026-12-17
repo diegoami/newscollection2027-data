@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-16-0909cb",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Adobe adds setting to let Photoshop, Lightroom users disable generative AI",
+  "summary": "Adobe is introducing a setting that lets Photoshop and Lightroom users turn off generative AI features entirely, with the toggle also coming to Illustrator, InDesign, Premiere and After Effects. The move follows complaints from photographers over AI editing tools and concerns about image authenticity.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Adobe is adding a setting that lets Photoshop and Lightroom users turn off generative AI features.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
+          "quote": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "abd11cb3bd40f8e353072d28a02d823f58596a00",
+          "quote": "Photoshop and Lightroom will let you disable generative AI"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "5f6b94d7cd6f8d0715cd064ae8ea07f923e69090",
+          "quote": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The move follows complaints from photographers about AI editing tools and concerns over image authenticity.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "df2fb08c2cf30894ef5e320d0a890cb5bcaa3eb1",
+          "quote": "follows complaints from photographers over AI editing tools and concerns about the authenticity of their images"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

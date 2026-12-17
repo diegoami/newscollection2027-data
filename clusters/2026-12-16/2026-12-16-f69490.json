@@ -1,0 +1,48 @@
+{
+  "anchor": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
+  "id": "2026-12-16-f69490",
+  "items": [
+    {
+      "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
+      "lede": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "outlet": "techcrunch",
+      "published": "2026-12-16T17:39:53Z",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+    },
+    {
+      "item_id": "0b0d32334bf42093c78be0a9b59abfda975f6004",
+      "lede": "FTC gets Google to cave to parents\u2019 demands on AI search in schools.",
+      "outlet": "arstechnica",
+      "published": "2026-12-16T17:49:10Z",
+      "title": "Google\u2019s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+    },
+    {
+      "item_id": "b7cba2ff4308fc72759b973265734a8228b0128a",
+      "lede": "It will also let parents and schools use its search engine without Gemini and overviews.",
+      "outlet": "engadget",
+      "published": "2026-12-16T18:06:54Z",
+      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
+    },
+    {
+      "item_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+      "lede": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-16T18:20:59Z",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    },
+    {
+      "item_id": "cefe6658d20530274b3f823b88e5cf9da014d399",
+      "lede": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-16T21:15:58Z",
+      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

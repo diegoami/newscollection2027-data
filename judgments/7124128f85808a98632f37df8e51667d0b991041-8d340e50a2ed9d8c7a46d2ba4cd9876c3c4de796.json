@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "7124128f85808a98632f37df8e51667d0b991041",
+  "item_id_b": "8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "7124128f85808a98632f37df8e51667d0b991041-8d340e50a2ed9d8c7a46d2ba4cd9876c3c4de796",
+  "reason": "Both are chapters of the same developing G20 AI-safety negotiation story between the US, China and the UK.",
+  "same_story": true
+}

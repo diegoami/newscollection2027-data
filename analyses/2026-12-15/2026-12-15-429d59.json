@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-15-429d59",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "MetLife confirms data breach of group benefits portals",
+  "summary": "MetLife, which has over 100 million customers worldwide, confirmed a data breach of its US group benefits portals following a cyberattack in November, and was forced to take some systems offline as a result.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "MetLife confirmed a data breach of its group benefits portals following a November cyberattack.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "f680211e8f167a697d4c8a5be6ccb4af878002bf",
+          "quote": "MetLife confirms data breach after November cyberattack"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "1a7483ef2441f01814e13e8a7d2c0553ff8256eb",
+          "quote": "Insurance giant MetLife discloses breach of groups benefits portals"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "MetLife was forced to take some of its systems offline as a result of the breach.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "1a7483ef2441f01814e13e8a7d2c0553ff8256eb",
+          "quote": "forced to take some of its systems offline"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "MetLife has over 100 million customers worldwide.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "f680211e8f167a697d4c8a5be6ccb4af878002bf",
+          "quote": "has over 100 million customers worldwide"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

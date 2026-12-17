@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "733c287799f3e71ee54746c8b19abd0ba4815b29",
+  "item_id_b": "b3df49464b5163695cf92a32141857c0221ae17e",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "733c287799f3e71ee54746c8b19abd0ba4815b29-b3df49464b5163695cf92a32141857c0221ae17e",
+  "reason": "Both concern the UK's attribution of a major Russian FSB-linked cyberattack on the energy sector, the second questioning details of the first's announcement.",
+  "same_story": true
+}

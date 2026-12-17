@@ -1,0 +1,66 @@
+{
+  "cluster_id": "2026-12-15-b74f7f",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Spotify launches new Audiobooks Plus add-on for Premium subscribers",
+  "summary": "Spotify introduced a new Audiobooks Plus add-on for Premium subscribers, along with new audiobook subscriptions for families and students. Outlets differ on the size of the increase: The Verge reports an extra 30 hours of listening per month, while Engadget reports the add-on provides 15 more hours.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Spotify introduced a new Audiobooks Plus add-on plan for Premium subscribers.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+          "quote": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "6178591b3f14714ffcd52bb4717772df2d094744",
+          "quote": "Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "795986ca4e86f9dcd487fbae29188f03f948611f",
+          "quote": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "TechCrunch reports Spotify is also introducing new audiobook subscriptions for families and students.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "6178591b3f14714ffcd52bb4717772df2d094744",
+          "quote": "also introducing new audiobook subscriptions for families and students"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "high",
+      "explanation": "The Verge reports the new add-on provides an extra 30 hours of listening, while Engadget reports it adds only 15 more hours per month.",
+      "quotes": [
+        {
+          "outlet": "theverge",
+          "item_id": "a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+          "quote": "an extra 30 hours of listening"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "795986ca4e86f9dcd487fbae29188f03f948611f",
+          "quote": "15 more hours of Audiobooks+ per month"
+        }
+      ],
+      "claim_ids": [
+        "c1"
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

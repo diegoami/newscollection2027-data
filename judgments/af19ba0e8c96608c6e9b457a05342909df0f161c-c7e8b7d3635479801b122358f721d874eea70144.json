@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+  "item_id_b": "c7e8b7d3635479801b122358f721d874eea70144",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "af19ba0e8c96608c6e9b457a05342909df0f161c-c7e8b7d3635479801b122358f721d874eea70144",
+  "reason": "One is Trend Micro's specific breach disclosure; the other is a broader report on ransomware crews exploiting NemesIIS government-wide, a different event.",
+  "same_story": false
+}

@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-16-ef32b7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "British Sign Language adds 100 new AI-related terms",
+  "summary": "British Sign Language has been updated with 100 new AI-related terms, including 'deepfake' and 'AI slop'. Previously, users had to fingerspell such terms letter by letter.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "100 new AI-related terms, including 'deepfake' and 'AI slop', have been added to British Sign Language.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "6e82a0514e68ae7da8c6018d3d86ebf9362f509e",
+          "quote": "'Deepfake' among 100 new AI terms developed for BSL users"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "d9443923fe83ab546b1b633ed08d20d288077fb9",
+          "quote": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Previously, BSL users had to fingerspell these terms letter by letter.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "d9443923fe83ab546b1b633ed08d20d288077fb9",
+          "quote": "had to fingerspell these terms, letter by letter"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-14-5c7cee",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "States sue to block federal rule allowing sports betting on prediction markets",
+  "summary": "A group of 24 state attorneys general filed a lawsuit to block a federal rule that would let prediction markets such as Kalshi and Polymarket offer sports betting, arguing the Commodity Futures Trading Commission is overstepping its authority to rewrite gambling law.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A group of 24 state attorneys general sued to block a federal rule that would let prediction markets offer sports betting.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "ea08f0eeeb30c4e1d40ea6627e2061a65e2174bf",
+          "quote": "A group of 24 state attorneys general is suing to block a federal rule"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "4eafc3202637e1e1ef71ee4609d6f9142276f762",
+          "quote": "24 states challenge Trump admin's"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The lawsuit argues the prediction-markets regulator is overstepping its authority over sports betting.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "4eafc3202637e1e1ef71ee4609d6f9142276f762",
+          "quote": "cannot rewrite law to take control of sports betting"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-15-fb8d42",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Up to 50 million phones in 2027 to use refurbished RAM",
+  "summary": "Some smartphone OEMs are melting used memory chips off discarded devices to reuse in new phones, a cost-saving practice expected to put refurbished RAM in up to 50 million new phones in 2027.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Up to 50 million smartphones in 2027 are expected to use refurbished RAM.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "a29e39098485ff679db6bd9227a6200bb048c26c",
+          "quote": "50 million phones will run on refurbished RAM in 2027"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "67a290627e59e0055a777b0b51f7788d993bed87",
+          "quote": "build over 50 million new phones in 2027"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Some OEM manufacturers are melting used RAM chips off discarded devices to reuse in new phones to save costs.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "67a290627e59e0055a777b0b51f7788d993bed87",
+          "quote": "Some OEM manufacturers are putting used memory chips on new phones to save on costs"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

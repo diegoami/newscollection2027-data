@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-17-83f07a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Meta's Muse AI agent gains longer video and image tools",
+  "summary": "Meta's Muse AI agent can now create and edit longer videos and has gained upgraded image generation tools, letting users generate and share images and video across Meta's various apps.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Meta's Muse AI agent can now create and edit longer videos, and its image generation tools have also been upgraded.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "55f179308b66dd865f161fa0e37b1f6309bed291",
+          "quote": "Muse can now create and edit longer videos"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "55f179308b66dd865f161fa0e37b1f6309bed291",
+          "quote": "image generation tools have also gotten an upgrade"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "624cc6e8f0812054774f8f5f0305fd49eb4b7e07",
+          "quote": "Meta’s Muse can now make images and videos"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Users can generate images and video with Muse and share them across Meta's various apps.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "624cc6e8f0812054774f8f5f0305fd49eb4b7e07",
+          "quote": "generate images and video and share them across the social media's giants various apps"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-14-bd39bb",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-16T02:10:00Z",
-  "headline": "Apple delays Siri Recap and Live Rewind features",
-  "summary": "Apple is postponing release of its always-listening Siri Recap and Live Rewind features for the Apple Watch Series 12 and Ultra 4, saying it needs more time to refine them and address customer feedback, outlets report.",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Apple delays Watch always-listening AI features amid privacy concerns",
+  "summary": "Apple is delaying the release of Siri Recap and Live Rewind, features that would let the Apple Watch Series 12 and Ultra 4 always listen and record or recall nearby conversations. Apple says it is refining the features and addressing feedback, while The Register ties the delay to a New Hampshire review of consent and privacy concerns, and the Guardian reports 'serious' privacy objections.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Apple is delaying the release of its Siri Recap and Live Rewind features.",
+      "statement": "Apple is delaying the release of the Siri Recap and Live Rewind features for the Apple Watch.",
       "sources": [
         {
           "outlet": "theverge",
@@ -19,7 +19,7 @@
         {
           "outlet": "techcrunch",
           "item_id": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
-          "quote": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update"
+          "quote": "Siri Recap and Live Rewind won’t ship with its latest software update"
         },
         {
           "outlet": "engadget",
@@ -29,48 +29,97 @@
         {
           "outlet": "zdnet",
           "item_id": "46cfa8a489dc2a43282a10a19a40d75387e02329",
-          "quote": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’"
+          "quote": "Apple just delayed Siri Recap and Live Rewind release"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "20b1a4cf70e1166721ed5e52846d5b4b12def6d2",
+          "quote": "Apple delays Watch features that overheard more than wearers bargained for"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+          "quote": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "The features would turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
+      "statement": "The features would let the Apple Watch Series 12 and Ultra 4 continuously listen and record or recall nearby conversations.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
-          "quote": "two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices"
+          "quote": "turn the Apple Watch Series 12 and Ultra 4 into always-listening devices"
         },
         {
           "outlet": "engadget",
           "item_id": "9968d874200be4a2a9dd8dc88077ce1decd18499",
-          "quote": "these features will eventually turn the Series 12 and Ultra 4 into always-listening devices"
+          "quote": "turn the Series 12 and Ultra 4 into always-listening devices"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+          "quote": "record AI summaries of nearby conversations"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Apple says it is delaying the features to keep refining them and address customer feedback.",
+      "statement": "Apple's stated reason for delaying is to keep refining the features and address customer feedback.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
-          "quote": "We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community"
-        },
+          "quote": "while we continue to refine them and address feedback from customers and the broader community"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "New Hampshire is reviewing consent and privacy concerns tied to the features.",
+      "sources": [
         {
-          "outlet": "techcrunch",
-          "item_id": "91f91bd975c7e8bb7836a4fb025bd06561d62d8c",
-          "quote": "Apple says it’s continuing to refine its Audio Intelligence features"
-        },
+          "outlet": "theregister",
+          "item_id": "20b1a4cf70e1166721ed5e52846d5b4b12def6d2",
+          "quote": "New Hampshire reviews consent and privacy concerns"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "The Guardian reports 'serious' privacy concerns were raised, including that Live Rewind would allow transcripts of the last 15 seconds of conversations to be saved.",
+      "sources": [
         {
-          "outlet": "zdnet",
-          "item_id": "46cfa8a489dc2a43282a10a19a40d75387e02329",
-          "quote": "address feedback"
+          "outlet": "theguardian",
+          "item_id": "ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+          "quote": "privacy concerns raised about features including Live Rewind, which allows transcripts of last 15 seconds of conversations to be saved"
         }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "attribution",
+      "severity": "medium",
+      "explanation": "The Verge reports Apple's own stated reason as ongoing refinement and feedback, while The Register ties the delay to a New Hampshire regulatory review of consent and privacy concerns.",
+      "quotes": [
+        {
+          "outlet": "theverge",
+          "item_id": "568ba423a4c2f3bd3065f76cc32802f8170b4400",
+          "quote": "while we continue to refine them and address feedback from customers and the broader community"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "20b1a4cf70e1166721ed5e52846d5b4b12def6d2",
+          "quote": "New Hampshire reviews consent and privacy concerns"
+        }
+      ],
+      "claim_ids": [
+        "c3",
+        "c4"
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

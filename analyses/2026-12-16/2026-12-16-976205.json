@@ -1,0 +1,66 @@
+{
+  "cluster_id": "2026-12-16-976205",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Meta rolls out Muse AI assistant to its smart glasses in US",
+  "summary": "Meta is rolling out its Muse AI assistant to its smart glasses in the US, letting wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word. Engadget notes users must choose between Muse and Meta's other assistant, Meta AI, as the glasses cannot run both.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Meta is rolling out its Muse AI assistant to its smart glasses in the US.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+          "quote": "You can talk to Muse on Meta’s AI smart glasses now"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+          "quote": "Meta is starting to roll out Muse on its AI smart glasses in the US"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "24e793dbe03aa6fcfb35e7862ed61580f95f4dbf",
+          "quote": "Muse arrives on Meta AI glasses in the US"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+          "quote": "Muse is starting to roll out to Meta's smart glasses"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The feature lets wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "24e793dbe03aa6fcfb35e7862ed61580f95f4dbf",
+          "quote": "let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Users have to choose between Meta's two AI assistants, Muse and Meta AI, on the glasses.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+          "quote": "but it can't do everything Meta AI can"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+          "quote": "You'll have to choose between Meta's two AI assistants on the company's smartglasses"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

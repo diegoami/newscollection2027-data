@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162",
+  "item_id_b": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "3e92e4dfdfe49dcb5d9805fd887b7f5ead03c162-ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+  "reason": "Both report Meta rolling out the Muse AI assistant to its smart glasses.",
+  "same_story": true
+}

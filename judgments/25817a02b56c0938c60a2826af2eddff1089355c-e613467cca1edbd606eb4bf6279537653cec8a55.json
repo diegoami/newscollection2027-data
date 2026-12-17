@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "25817a02b56c0938c60a2826af2eddff1089355c",
+  "item_id_b": "e613467cca1edbd606eb4bf6279537653cec8a55",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "25817a02b56c0938c60a2826af2eddff1089355c-e613467cca1edbd606eb4bf6279537653cec8a55",
+  "reason": "One reports the DOJ's specific confirmed breach; the other is an earlier roundup of 81 agencies hit, a different claim.",
+  "same_story": false
+}

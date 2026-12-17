@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "20b1a4cf70e1166721ed5e52846d5b4b12def6d2",
+  "item_id_b": "ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "20b1a4cf70e1166721ed5e52846d5b4b12def6d2-ab84f88280bf595ba9093fdaf5b50f2579426e8d",
+  "reason": "Both report Apple delaying release of its Watch's Siri Recap and Live Rewind features over privacy concerns.",
+  "same_story": true
+}

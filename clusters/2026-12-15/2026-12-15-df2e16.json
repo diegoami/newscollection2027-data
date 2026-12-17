@@ -1,0 +1,24 @@
+{
+  "anchor": "f67efb7f4e4c3644f7ff04e9e878313da5728487",
+  "id": "2026-12-15-df2e16",
+  "items": [
+    {
+      "item_id": "f67efb7f4e4c3644f7ff04e9e878313da5728487",
+      "lede": "Hyperscaler appetite for smaller models pushes storage firm toward higher capacities",
+      "outlet": "theregister",
+      "published": "2026-12-15T14:07:00Z",
+      "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+      "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684"
+    },
+    {
+      "item_id": "cb703115971a3da688a6e4ed7c1506575a901dab",
+      "lede": "Hard drive shortage hits even large customers like Backblaze \u2014 firm says it was pushed to by 20+ TB models, though it was shifting to bigger drives anyway",
+      "outlet": "tomshardware",
+      "published": "2026-12-16T10:46:37Z",
+      "title": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages",
+      "url": "https://www.tomshardware.com/pc-components/storage/cloud-backup-firm-backblaze-forced-into-buying-hefty-20tb-hdds-by-ai-fuelled-hardware-shortages-96-percent-of-its-17-320-were-20tb-or-larger-in-q3"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "6178591b3f14714ffcd52bb4717772df2d094744",
+  "item_id_b": "a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "6178591b3f14714ffcd52bb4717772df2d094744-a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+  "reason": "Both report Spotify's new 30-hour Audiobooks Plus add-on announcement.",
+  "same_story": true
+}

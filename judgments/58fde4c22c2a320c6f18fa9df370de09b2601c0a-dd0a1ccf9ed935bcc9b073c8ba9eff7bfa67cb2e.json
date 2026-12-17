@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "58fde4c22c2a320c6f18fa9df370de09b2601c0a",
+  "item_id_b": "dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "58fde4c22c2a320c6f18fa9df370de09b2601c0a-dd0a1ccf9ed935bcc9b073c8ba9eff7bfa67cb2e",
+  "reason": "The Engadget piece is an opinion/risk analysis of OpenAI's already-announced Skydive feature, not itself reporting the launch event.",
+  "same_story": false
+}

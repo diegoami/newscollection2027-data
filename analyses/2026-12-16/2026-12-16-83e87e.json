@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-16-83e87e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Google launches Gemini Titanium, its first frontier cyber model",
+  "summary": "Google launched Gemini Titanium, its first dedicated frontier cyber model, which it says was used to help researchers uncover zero-day vulnerabilities in critical systems. Google is also introducing a 'stricter' access tier for the model.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Google launched Gemini Titanium, its first dedicated frontier cyber model.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "c4c6e284a1902995b39efa87a1ddbfe1bf51a84a",
+          "quote": "Google launches new Gemini Titanium cyber model"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "d475ccd61a368a39a50159b989fda692716ccbb9",
+          "quote": "Google launches Titanium, its first dedicated frontier cyber model"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The model was used to help researchers uncover zero-day vulnerabilities in critical systems.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "d475ccd61a368a39a50159b989fda692716ccbb9",
+          "quote": "used to help researchers uncover zero-day vulnerabilities in critical systems"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Google is also introducing a 'stricter' access tier for the model.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "c4c6e284a1902995b39efa87a1ddbfe1bf51a84a",
+          "quote": "stricter"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

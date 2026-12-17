@@ -1,0 +1,24 @@
+{
+  "anchor": "a29e39098485ff679db6bd9227a6200bb048c26c",
+  "id": "2026-12-15-fb8d42",
+  "items": [
+    {
+      "item_id": "a29e39098485ff679db6bd9227a6200bb048c26c",
+      "lede": "Your next phone may contain refurbished memory, and you\u2019ll never know.",
+      "outlet": "zdnet",
+      "published": "2026-12-15T16:09:14Z",
+      "title": "50 million phones will run on refurbished RAM in 2027 \u2013 here\u2019s why",
+      "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/"
+    },
+    {
+      "item_id": "67a290627e59e0055a777b0b51f7788d993bed87",
+      "lede": "Some OEM manufacturers are putting used memory chips on new phones to save on costs, with more considering engaging in the practice for the first time.",
+      "outlet": "tomshardware",
+      "published": "2026-12-16T11:55:00Z",
+      "title": "Smartphone makers are melting used RAM off discarded devices to build over 50 million new phones in 2027",
+      "url": "https://www.tomshardware.com/pc-components/dram/smartphone-makers-are-melting-used-ram-off-discarded-devices-to-build-over-50-million-new-phones-in-2027-reballed-memory-surges-150-percent-to-cover-4-9-percent-of-global-shipments"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

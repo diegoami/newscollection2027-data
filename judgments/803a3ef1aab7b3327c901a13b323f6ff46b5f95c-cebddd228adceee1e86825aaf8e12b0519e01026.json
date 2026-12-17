@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
+  "item_id_b": "cebddd228adceee1e86825aaf8e12b0519e01026",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c-cebddd228adceee1e86825aaf8e12b0519e01026",
+  "reason": "Both report the same VMware vCenter auth-bypass flaw being actively exploited by attackers.",
+  "same_story": true
+}

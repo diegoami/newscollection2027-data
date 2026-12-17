@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "795986ca4e86f9dcd487fbae29188f03f948611f",
+  "item_id_b": "a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "795986ca4e86f9dcd487fbae29188f03f948611f-a81d1105edfb5429e2249b4e8e1f3d64872025f6",
+  "reason": "Both report Spotify's new Audiobooks Plus add-on giving 30 hours of monthly audiobook listening.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "04eaf1bdfd0b15fdc549b0789eef0186df1c7229",
+  "item_id_b": "0c97236efba2e87f4614fb2ecf145f52c7766a1f",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "04eaf1bdfd0b15fdc549b0789eef0186df1c7229-0c97236efba2e87f4614fb2ecf145f52c7766a1f",
+  "reason": "One reports Trump and Xi's new chip cooperation agreement at the G20; the other is a retrospective explainer on the Jensen Huang scandal's origins.",
+  "same_story": false
+}

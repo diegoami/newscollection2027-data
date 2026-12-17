@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-15-df2e16",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "AI-driven hard drive shortage pushes Backblaze toward bigger drives",
+  "summary": "Backblaze says an AI-fuelled hard drive shortage is limiting its choice of drives and forcing it to buy larger-capacity models over 20TB, though the cloud backup firm says it was already shifting toward bigger drives for other reasons.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "AI-driven hard drive shortages are limiting Backblaze's choice of drives, pushing it toward larger-capacity models.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "f67efb7f4e4c3644f7ff04e9e878313da5728487",
+          "quote": "Backblaze says AI hard disk shortage limits its choice of drives"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "cb703115971a3da688a6e4ed7c1506575a901dab",
+          "quote": "Cloud backup firm Backblaze forced into buying hefty 20TB+ HDDs by AI-fuelled hardware shortages"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Backblaze says it was already shifting to bigger drives for other reasons too.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "cb703115971a3da688a6e4ed7c1506575a901dab",
+          "quote": "though it was shifting to bigger drives anyway"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

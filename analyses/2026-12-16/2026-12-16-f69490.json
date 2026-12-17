@@ -1,0 +1,66 @@
+{
+  "cluster_id": "2026-12-16-f69490",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Google to pay $1 billion, let schools opt out of AI search",
+  "summary": "Google agreed to pay $1 billion to settle an FTC case over pushing AI tools on children and schools, reversing a November stance that AI and Search were too integrated to separate. Schools and parents will now be able to use Google Search without Gemini and AI overviews. Arstechnica frames it as the FTC forcing Google to cave to parents' demands.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Google agreed to pay $1 billion to settle an FTC case over pushing AI tools on children and schools, and will let schools opt out of AI in Search.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
+          "quote": "Google will let schools switch off AI in Search after $1B FTC settlement"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "b7cba2ff4308fc72759b973265734a8228b0128a",
+          "quote": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+          "quote": "Google scraps plan to force schools to allow AI summaries to use search"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "cefe6658d20530274b3f823b88e5cf9da014d399",
+          "quote": "Google to pay record $1bn over 'pushing' AI tools on children and schools"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The settlement reverses an earlier Google stance from November that AI and Search were too integrated to separate.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
+          "quote": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "cefe6658d20530274b3f823b88e5cf9da014d399",
+          "quote": "a major reversal from its announcement in November"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Arstechnica frames the deal as the FTC forcing Google to cave to parents' demands on AI search in schools.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "0b0d32334bf42093c78be0a9b59abfda975f6004",
+          "quote": "FTC gets Google to cave to parents"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

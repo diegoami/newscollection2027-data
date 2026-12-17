@@ -1,0 +1,50 @@
+{
+  "cluster_id": "2026-12-15-837d21",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "Bluesky launches a post-editing tool in beta",
+  "summary": "Bluesky is testing a feature that lets users edit posts within five minutes of publishing. The tool only allows text corrections, and while images and videos cannot be added or removed, their alt text can still be edited.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Bluesky is testing a way for users to edit their posts after publishing.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "2dd5a532cfe023b96476249f845a4debc03b29f9",
+          "quote": "Bluesky gets an edit button"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "483e9cd3791b65d93ab68ce139f4302c9ca0d1ca",
+          "quote": "You can now edit your Bluesky posts"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The tool gives users five minutes to edit a post and only lets them correct text, though alt text on images can also be edited.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "2dd5a532cfe023b96476249f845a4debc03b29f9",
+          "quote": "gives you five minutes to edit a post after you publish it"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "2dd5a532cfe023b96476249f845a4debc03b29f9",
+          "quote": "You can only correct text in the post"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "483e9cd3791b65d93ab68ce139f4302c9ca0d1ca",
+          "quote": "Images and videos can't be added to or removed from posts, but alt text can be edited"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

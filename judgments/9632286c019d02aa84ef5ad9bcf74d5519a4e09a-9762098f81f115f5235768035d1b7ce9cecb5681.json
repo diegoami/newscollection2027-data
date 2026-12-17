@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+  "item_id_b": "9762098f81f115f5235768035d1b7ce9cecb5681",
+  "judged_at": "2026-12-17T02:09:00Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a-9762098f81f115f5235768035d1b7ce9cecb5681",
+  "reason": "One reports a specific new admission by Jensen Huang; the other is a general updated timeline piece, not a matching news event.",
+  "same_story": false
+}

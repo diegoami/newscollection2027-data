@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-15-184630",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-17T02:20:00Z",
+  "headline": "UK PM Andy Burnham warns of possible catastrophic AI or cyber incident",
+  "summary": "Speaking after the G20 summit in Miami, where he met AI company bosses, UK Prime Minister Andy Burnham warned a dangerous AI-related incident could occur within weeks. He said cyber-attacks could potentially cut off access to bank accounts in Britain, leaving people unable to withdraw cash.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "UK PM Andy Burnham warned a dangerous AI-related or catastrophic incident could happen within weeks.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "158640d8aea63d0637c4b5b59ecd5666507ef88d",
+          "quote": "Dangerous AI incident could be weeks away, warns PM"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+          "quote": "potential for a catastrophic event to happen within weeks"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Burnham made the comments after meeting AI bosses and speaking to reporters following the G20 summit in Miami.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "158640d8aea63d0637c4b5b59ecd5666507ef88d",
+          "quote": "after meeting AI bosses on the sidelines of the G20 summit in Miami"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+          "quote": "Speaking to reporters after the G20 summit in Miami"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Burnham specifically warned cyber-attacks could cut off access to bank accounts, leaving people unable to withdraw cash.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+          "quote": "cyber-attacks could cut off access to bank accounts"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "a95665c6cec7d1da48fa5a87319f45a85334e5ae",
+          "quote": "hackers could leave people unable to withdraw cash"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
