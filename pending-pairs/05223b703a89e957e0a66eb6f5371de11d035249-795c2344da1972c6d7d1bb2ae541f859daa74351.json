@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05223b703a89e957e0a66eb6f5371de11d035249",
+    "lede": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T20:42:34Z",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  "b": {
+    "item_id": "795c2344da1972c6d7d1bb2ae541f859daa74351",
+    "lede": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T13:01:09Z",
+    "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+    "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/"
+  },
+  "score": 0.641198
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+    "lede": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T01:34:34Z",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  "b": {
+    "item_id": "4d64bf9561c2cf8dee62e9adcefa2690bf17fa57",
+    "lede": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+    "outlet": "techcrunch",
+    "published": "2026-12-13T15:00:00Z",
+    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+  },
+  "score": 0.645839
+}

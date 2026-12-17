@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05223b703a89e957e0a66eb6f5371de11d035249",
+    "lede": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T20:42:34Z",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  "b": {
+    "item_id": "bded8154ecec102d6cf15cb97e3362303753742f",
+    "lede": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T15:28:51Z",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+  },
+  "score": 0.676576
+}
