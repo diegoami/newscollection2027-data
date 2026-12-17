@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+    "lede": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T15:01:11Z",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+  },
+  "b": {
+    "item_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+    "lede": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:55:30Z",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+  },
+  "score": 0.651066
+}

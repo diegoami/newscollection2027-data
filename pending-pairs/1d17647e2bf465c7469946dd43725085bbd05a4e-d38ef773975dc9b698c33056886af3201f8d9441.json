@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1d17647e2bf465c7469946dd43725085bbd05a4e",
+    "lede": "Email client maker patches supply chain compromise but can't rule out data theft",
+    "outlet": "theregister",
+    "published": "2026-12-15T17:33:00Z",
+    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+    "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
+  },
+  "b": {
+    "item_id": "d38ef773975dc9b698c33056886af3201f8d9441",
+    "lede": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T12:21:42Z",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+  },
+  "score": 0.57498
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45",
+    "lede": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T14:27:54Z",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  "b": {
+    "item_id": "e613467cca1edbd606eb4bf6279537653cec8a55",
+    "lede": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
+    "outlet": "zdnet",
+    "published": "2026-12-14T16:36:36Z",
+    "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+    "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/"
+  },
+  "score": 0.641399
+}

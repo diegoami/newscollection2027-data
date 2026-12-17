@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "46cff3a93a203c886af6fd9615da7d522a513c75",
+    "lede": "December update left some internal enterprise devices unable to boot \u2013 fix rolls out without a restart",
+    "outlet": "theregister",
+    "published": "2026-12-15T12:02:00Z",
+    "title": "Microsoft hotpatches a hotpatch again",
+    "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625"
+  },
+  "b": {
+    "item_id": "d38ef773975dc9b698c33056886af3201f8d9441",
+    "lede": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T12:21:42Z",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+  },
+  "score": 0.60439
+}

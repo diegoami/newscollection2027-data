@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45",
+    "lede": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T14:27:54Z",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  "b": {
+    "item_id": "67fa0ea4e1d35170c4e862f1367b03e530e176d2",
+    "lede": "Now-patched vulnerabilities potentially exposed WeChat\u2019s Android users to a remote attack that new research ties to the spyware firm Candiru.",
+    "outlet": "wired",
+    "published": "2026-12-17T12:00:00Z",
+    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+    "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+  },
+  "score": 0.607909
+}

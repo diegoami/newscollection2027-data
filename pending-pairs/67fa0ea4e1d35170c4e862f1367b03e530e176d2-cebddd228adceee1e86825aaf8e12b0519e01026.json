@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "67fa0ea4e1d35170c4e862f1367b03e530e176d2",
+    "lede": "Now-patched vulnerabilities potentially exposed WeChat\u2019s Android users to a remote attack that new research ties to the spyware firm Candiru.",
+    "outlet": "wired",
+    "published": "2026-12-17T12:00:00Z",
+    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+    "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.612265
+}

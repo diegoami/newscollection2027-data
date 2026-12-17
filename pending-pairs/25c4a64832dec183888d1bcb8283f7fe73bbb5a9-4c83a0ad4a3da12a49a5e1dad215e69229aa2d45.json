@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+    "lede": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T08:55:30Z",
+    "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
+  },
+  "b": {
+    "item_id": "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45",
+    "lede": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T14:27:54Z",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  "score": 0.588004
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "636ae393313c0e93bc4a166659c68a9817bfcc35",
+    "lede": "A newly-leaked render of the Intel Nova Lake desktop CPU appears to confirm rumors of a 144 MB \"BFC\" cache. This dramatic CPU upgrade should help Intel claw back the memory latency advantage that AMD gained with its X3D cache, providing a boost for gaming and other workloads.",
+    "outlet": "tomshardware",
+    "published": "2026-12-17T13:14:59Z",
+    "title": "Leaked Intel Nova Lake \u2018die shot\u2019 shows off massive 144 MB game-boosting L3 cache",
+    "url": "https://www.tomshardware.com/pc-components/cpus/leaked-intel-nova-lake-die-shot-shows-off-massive-144-mb-game-boosting-l3-cache-bfc-cache-and-tiled-cpu-layout-to-challenge-amds-stacked-x3d-tech"
+  },
+  "b": {
+    "item_id": "aa3a65869428ddb84e30e369b9fe07114bbc224d",
+    "lede": "Leaked motherboard diagram suggests next-generation Intel Nova Lake desktop processors will natively support DDR5-8000, meaning memory could easily cost more than the flagship SKU.",
+    "outlet": "tomshardware",
+    "published": "2026-12-14T20:00:00Z",
+    "title": "Intel Nova Lake CPUs unlock native DDR5-8000, but 32GB kits start at $710",
+    "url": "https://www.tomshardware.com/pc-components/cpus/intel-nova-lake-cpus-unlock-native-ddr5-8000-your-ram-could-cost-more-than-the-cpu"
+  },
+  "score": 0.657143
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "adc414a643e3d118671a6b9cf85032018afe2865",
+    "lede": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+    "outlet": "techcrunch",
+    "published": "2026-12-17T13:45:00Z",
+    "title": "Cybersecurity leaders are not alright",
+    "url": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.572777
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05223b703a89e957e0a66eb6f5371de11d035249",
+    "lede": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T20:42:34Z",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  "b": {
+    "item_id": "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45",
+    "lede": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T14:27:54Z",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  "score": 0.745408
+}

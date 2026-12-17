@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4c83a0ad4a3da12a49a5e1dad215e69229aa2d45",
+    "lede": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T14:27:54Z",
+    "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
+  },
+  "b": {
+    "item_id": "866887b8bf38059e126f187957c259ae8adc14a8",
+    "lede": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-14T14:04:56Z",
+    "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+  },
+  "score": 0.591279
+}

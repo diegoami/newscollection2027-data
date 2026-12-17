@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "971239805b166836f527cb3256ccea5c73d96eec",
+    "lede": "Redmond would like you to upgrade, but paid security updates are available for up to three years for eligible systems",
+    "outlet": "theregister",
+    "published": "2026-12-14T18:10:00Z",
+    "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+    "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490"
+  },
+  "b": {
+    "item_id": "d38ef773975dc9b698c33056886af3201f8d9441",
+    "lede": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T12:21:42Z",
+    "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+  },
+  "score": 0.594805
+}
