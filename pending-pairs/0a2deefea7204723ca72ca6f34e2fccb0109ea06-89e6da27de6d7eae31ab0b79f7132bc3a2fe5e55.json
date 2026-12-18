@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+    "lede": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T15:01:11Z",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+  },
+  "b": {
+    "item_id": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+    "lede": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+    "outlet": "arstechnica",
+    "published": "2026-12-18T20:48:59Z",
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+  },
+  "score": 0.588164
+}

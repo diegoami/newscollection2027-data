@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+    "lede": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+    "outlet": "arstechnica",
+    "published": "2026-12-18T20:48:59Z",
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+  },
+  "b": {
+    "item_id": "bded8154ecec102d6cf15cb97e3362303753742f",
+    "lede": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T15:28:51Z",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+  },
+  "score": 0.573292
+}

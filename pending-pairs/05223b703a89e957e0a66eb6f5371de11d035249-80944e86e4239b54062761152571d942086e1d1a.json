@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "05223b703a89e957e0a66eb6f5371de11d035249",
+    "lede": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T20:42:34Z",
+    "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  "b": {
+    "item_id": "80944e86e4239b54062761152571d942086e1d1a",
+    "lede": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T19:54:51Z",
+    "title": "Side-channel attack could leak 1Password vault data to any site",
+    "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+  },
+  "score": 0.586643
+}
