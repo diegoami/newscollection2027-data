@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "70b76dc05735757c9aef9a046d0c3262a4587299",
+    "lede": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+    "outlet": "theregister",
+    "published": "2026-12-17T22:02:00Z",
+    "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+    "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.586677
+}

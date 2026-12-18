@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "12df239d038e2da100f65dd4646b20bdeb6c9d73",
+    "lede": "One developer needed ten computers to fix a bug with a hardware body count",
+    "outlet": "theregister",
+    "published": "2026-12-18T10:15:00Z",
+    "title": "When changing a Windows network setting could set your laptop on fire",
+    "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284"
+  },
+  "b": {
+    "item_id": "2fb18c80dfa3ad83c8a18ef88382ffa4b7df2a45",
+    "lede": "Actual performance is unaffected, but the tool's original developer says the bug makes him wince",
+    "outlet": "theregister",
+    "published": "2026-12-14T18:41:58Z",
+    "title": "Windows Task Manager loses track of CPU speed after update",
+    "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436"
+  },
+  "score": 0.578397
+}

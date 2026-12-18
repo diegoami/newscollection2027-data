@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a41d3cb0e15f7b308d57774ded3423d4a84e29a",
+    "lede": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T09:16:32Z",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.627896
+}

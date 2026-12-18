@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
+    "lede": "One\u2019s a VM escape made possibly by a virtual SVGA device",
+    "outlet": "theregister",
+    "published": "2026-12-18T06:11:16Z",
+    "title": "Three critical VMware vulns allow attackers to execute code on the host",
+    "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.578837
+}

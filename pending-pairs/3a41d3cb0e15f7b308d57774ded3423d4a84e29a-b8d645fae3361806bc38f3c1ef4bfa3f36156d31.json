@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a41d3cb0e15f7b308d57774ded3423d4a84e29a",
+    "lede": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T09:16:32Z",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  "b": {
+    "item_id": "b8d645fae3361806bc38f3c1ef4bfa3f36156d31",
+    "lede": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T19:04:36Z",
+    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  "score": 0.647094
+}

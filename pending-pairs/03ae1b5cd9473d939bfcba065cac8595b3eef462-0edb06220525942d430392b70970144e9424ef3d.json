@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "03ae1b5cd9473d939bfcba065cac8595b3eef462",
+    "lede": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T20:19:23Z",
+    "title": "Booking.com warns of third-party breach exposing ID verification data",
+    "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+  },
+  "b": {
+    "item_id": "0edb06220525942d430392b70970144e9424ef3d",
+    "lede": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+    "outlet": "theregister",
+    "published": "2026-12-18T09:30:00Z",
+    "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+    "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
+  },
+  "score": 0.620578
+}

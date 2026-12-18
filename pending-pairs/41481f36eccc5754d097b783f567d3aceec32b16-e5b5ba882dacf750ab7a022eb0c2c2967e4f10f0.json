@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "41481f36eccc5754d097b783f567d3aceec32b16",
+    "lede": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+    "outlet": "theregister",
+    "published": "2026-12-16T18:26:52Z",
+    "title": "Critical Fortinet authentication bypass flaw under attack",
+    "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+  },
+  "b": {
+    "item_id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
+    "lede": "CVE-2026-131524 allows attackers to get root and run rampant",
+    "outlet": "theregister",
+    "published": "2026-12-17T23:32:20Z",
+    "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+    "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+  },
+  "score": 0.586239
+}

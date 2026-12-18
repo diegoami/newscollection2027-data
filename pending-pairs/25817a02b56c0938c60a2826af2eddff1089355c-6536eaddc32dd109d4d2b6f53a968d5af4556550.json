@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+    "lede": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T01:34:34Z",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  "b": {
+    "item_id": "6536eaddc32dd109d4d2b6f53a968d5af4556550",
+    "lede": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T11:24:48Z",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.591062
+}

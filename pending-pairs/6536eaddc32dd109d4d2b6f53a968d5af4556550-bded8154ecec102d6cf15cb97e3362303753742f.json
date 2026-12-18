@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6536eaddc32dd109d4d2b6f53a968d5af4556550",
+    "lede": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T11:24:48Z",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "bded8154ecec102d6cf15cb97e3362303753742f",
+    "lede": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T15:28:51Z",
+    "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/"
+  },
+  "score": 0.670059
+}

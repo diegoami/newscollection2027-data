@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+    "lede": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T15:01:11Z",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+  },
+  "b": {
+    "item_id": "6536eaddc32dd109d4d2b6f53a968d5af4556550",
+    "lede": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T11:24:48Z",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.581008
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2dd4c3192c332eabb412d12582873621815816d8",
+    "lede": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T19:24:00Z",
+    "title": "Redis suffers security breach exposing customer database backups",
+    "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+  },
+  "b": {
+    "item_id": "6536eaddc32dd109d4d2b6f53a968d5af4556550",
+    "lede": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T11:24:48Z",
+    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.590174
+}

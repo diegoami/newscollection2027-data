@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
+    "lede": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
+    "outlet": "theregister",
+    "published": "2026-12-17T17:35:00Z",
+    "title": "Oracle squashes critical database bug that's been lurking since 2002",
+    "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
+  },
+  "b": {
+    "item_id": "d48dfdfb3e97620cac362bd29cadec86fc01dafb",
+    "lede": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T18:15:05Z",
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+  },
+  "score": 0.707857
+}

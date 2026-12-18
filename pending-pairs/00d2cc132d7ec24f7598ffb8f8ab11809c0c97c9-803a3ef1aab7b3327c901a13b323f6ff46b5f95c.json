@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
+    "lede": "One\u2019s a VM escape made possibly by a virtual SVGA device",
+    "outlet": "theregister",
+    "published": "2026-12-18T06:11:16Z",
+    "title": "Three critical VMware vulns allow attackers to execute code on the host",
+    "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+  },
+  "b": {
+    "item_id": "803a3ef1aab7b3327c901a13b323f6ff46b5f95c",
+    "lede": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
+    "outlet": "theregister",
+    "published": "2026-12-15T22:21:04Z",
+    "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+    "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
+  },
+  "score": 0.661261
+}

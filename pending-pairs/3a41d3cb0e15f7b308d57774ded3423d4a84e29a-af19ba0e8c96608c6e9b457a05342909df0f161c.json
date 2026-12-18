@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a41d3cb0e15f7b308d57774ded3423d4a84e29a",
+    "lede": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T09:16:32Z",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  "b": {
+    "item_id": "af19ba0e8c96608c6e9b457a05342909df0f161c",
+    "lede": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-15T16:00:30Z",
+    "title": "Trend Micro discloses data breach after NemesIIS attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+  },
+  "score": 0.604855
+}
