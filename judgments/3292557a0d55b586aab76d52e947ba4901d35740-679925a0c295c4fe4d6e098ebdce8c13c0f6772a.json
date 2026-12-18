@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "3292557a0d55b586aab76d52e947ba4901d35740",
+  "item_id_b": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "3292557a0d55b586aab76d52e947ba4901d35740-679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
+  "reason": "Both report the same stolen Nvidia chip trailer recovery and the resulting arrests.",
+  "same_story": true
+}

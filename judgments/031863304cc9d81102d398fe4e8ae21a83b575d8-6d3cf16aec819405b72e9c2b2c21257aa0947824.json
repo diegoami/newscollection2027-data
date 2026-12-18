@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "031863304cc9d81102d398fe4e8ae21a83b575d8",
+  "item_id_b": "6d3cf16aec819405b72e9c2b2c21257aa0947824",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "031863304cc9d81102d398fe4e8ae21a83b575d8-6d3cf16aec819405b72e9c2b2c21257aa0947824",
+  "reason": "Both report ESA member states approving funding steps toward a European human spaceflight program.",
+  "same_story": true
+}

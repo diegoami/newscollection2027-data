@@ -1,0 +1,24 @@
+{
+  "anchor": "0e8558c48165a782c01e23a5fe0d38d671e2fea9",
+  "id": "2026-12-15-5b8009",
+  "items": [
+    {
+      "item_id": "0e8558c48165a782c01e23a5fe0d38d671e2fea9",
+      "lede": "The company is working on treating Parkinson\u2019s disease with a device that has living brain cells and electronic components.",
+      "outlet": "wired",
+      "published": "2026-12-15T16:00:00Z",
+      "title": "Science Corp. Is Making a \u2018Living\u2019 Brain Implant",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/"
+    },
+    {
+      "item_id": "c599312145e4e73603ac55791037be1f40b90de8",
+      "lede": "Company is working on device to treat Parkinson\u2019s with living brain cells, electronic components.",
+      "outlet": "arstechnica",
+      "published": "2026-12-17T13:00:01Z",
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

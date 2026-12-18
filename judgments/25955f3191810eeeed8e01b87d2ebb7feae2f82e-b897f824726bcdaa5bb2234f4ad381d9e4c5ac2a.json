@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
+  "item_id_b": "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e-b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
+  "reason": "Both quote Lutnick's same Senate hearing testimony on chip smuggling to China.",
+  "same_story": true
+}

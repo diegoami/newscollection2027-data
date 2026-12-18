@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
+  "item_id_b": "31d6cf965263295cda1e9c3af1f6921a521c2f04",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751-31d6cf965263295cda1e9c3af1f6921a521c2f04",
+  "reason": "Both report the same EU Commission fine on TikTok over addictive design under the DSA.",
+  "same_story": true
+}

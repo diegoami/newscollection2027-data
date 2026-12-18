@@ -1,0 +1,120 @@
+{
+  "cluster_id": "2026-12-17-76b682",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Lutnick testifies before Senate on Nvidia chip-smuggling scandal",
+  "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee on the Nvidia chip-smuggling scandal, facing questions about delayed sanctions on Megaspeed and when officials learned chips were reaching China. Lutnick repeatedly shifted blame to other Trump administration officials and companies including Dell and Supermicro, proposed requiring chipmakers to add software that disables smuggled chips, defended Nvidia's CEO, and rejected blame amid a combative hearing.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about the Nvidia chip-smuggling scandal.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+          "quote": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Senators questioned why Commerce delayed blacklisting Megaspeed and when officials first knew Nvidia chips were reaching China.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+          "quote": "senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "107786b0f1e0599df36596fb85dcf327731b1cbe",
+          "quote": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Lutnick repeatedly deflected blame to other members of the Trump administration.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "380b6839fda921ea672f8322473c8ce044c0afff",
+          "quote": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "6695558f76877299acecaa2f8a2e58c74cb3bc09",
+          "quote": "During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration."
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
+          "quote": "He also partially put the blame of export control failures to other members of the Trump administration."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Lutnick said he would require chipmakers to add software bricking export-controlled chips smuggled into banned locations.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
+          "quote": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "25955f3191810eeeed8e01b87d2ebb7feae2f82e",
+          "quote": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Tomshardware reports Lutnick said smuggled Nvidia chips reached China via Dell and Supermicro.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
+          "quote": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Lutnick defended Nvidia CEO Jensen Huang, drawing sharp pushback from a senator.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "1671aa9739a9aec7481d8dd563fde855eb360951",
+          "quote": "Lutnick stands by embattled Nvidia CEO Jensen Huang"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "1671aa9739a9aec7481d8dd563fde855eb360951",
+          "quote": "You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk."
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "Lutnick rejected blame for the chip smuggling and dismissed some senators' claims as 'fake news,' drawing a sharp Republican rebuke.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
+          "quote": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
+          "quote": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

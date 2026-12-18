@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-14-1b74d8",
-  "cluster_version": 3,
+  "cluster_version": 4,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-17T02:20:00Z",
-  "headline": "Microsoft probes December Windows update failures, fixes related Hello bug",
-  "summary": "Microsoft is investigating reports that December 2026 Windows 11 security updates are failing to install on some PCs, with several outlets linking the problem to systems that previously installed the October preview update, though user forum reports dispute that scope. Microsoft separately resolved a related Windows Hello sign-in issue caused by the same December updates.",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Windows update failures persist as Microsoft offers fixes and reinstall guidance",
+  "summary": "Microsoft investigated December 2026 security update installation failures, which some reports tied to PCs that had installed the October preview, though user forums disputed that link. Microsoft fixed a related Windows Hello sign-in issue and later said some users may need to reinstall Windows to resolve the ongoing installation failures.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Microsoft is investigating reports that December 2026 Windows 11 security updates are failing to install on some PCs.",
+      "statement": "Microsoft is investigating installation failures tied to the December 2026 security updates.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
@@ -20,48 +20,55 @@
           "outlet": "theregister",
           "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
           "quote": "Users report December Windows 11 update falling at the final hurdle"
-        },
-        {
-          "outlet": "zdnet",
-          "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
-          "quote": "If your latest Windows 11 update failed"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Microsoft links the failures to PCs that had previously installed the October 2026 preview update.",
+      "statement": "Some PCs fail near the end of installation, with the October preview release suspected as a cause.",
       "sources": [
-        {
-          "outlet": "bleepingcomputer",
-          "item_id": "b498d000705fa838f19912472134c455db3974c8",
-          "quote": "installing updates released since October"
-        },
         {
           "outlet": "theregister",
           "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
-          "quote": "October's preview release under suspicion"
+          "quote": "Some PCs reach 99% before failing, with October's preview release under suspicion"
         },
         {
           "outlet": "zdnet",
           "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
-          "quote": "the installation error has been seen only on PCs that previously installed the October 2026 preview"
+          "quote": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Microsoft separately resolved a Windows Hello sign-in issue caused by the December updates.",
+      "statement": "User forum reports dispute that the failures are limited to PCs that had installed the October preview.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
+          "quote": "but user forum reports suggest otherwise."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Microsoft separately fixed a Windows Hello sign-in problem caused by the December updates.",
       "sources": [
         {
           "outlet": "bleepingcomputer",
           "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
           "quote": "Microsoft fixes Windows Hello issues caused by December updates"
-        },
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Microsoft later said affected users may need to reinstall Windows to resolve the installation failures.",
+      "sources": [
         {
           "outlet": "bleepingcomputer",
-          "item_id": "caa85775738d75e639d731e8b8484f135bba31d6",
-          "quote": "resolved a known issue that caused Windows Hello sign-in problems"
+          "item_id": "d38ef773975dc9b698c33056886af3201f8d9441",
+          "quote": "Microsoft: Users may need to reinstall Windows to fix update failures"
         }
       ]
     }
@@ -69,22 +76,23 @@
   "discrepancies": [
     {
       "kind": "framing",
-      "severity": "medium",
-      "explanation": "Bleepingcomputer frames the failures as affecting systems that installed updates since October broadly, while ZDNet reports user forum reports dispute Microsoft's claim that only PCs with the October preview are affected.",
+      "severity": "low",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "explanation": "One outlet treats the October-preview link to the failures as unconfirmed, while another reports user forums disputing Microsoft's own claim that the issue is limited to those PCs.",
       "quotes": [
         {
-          "outlet": "bleepingcomputer",
-          "item_id": "b498d000705fa838f19912472134c455db3974c8",
-          "quote": "installing updates released since October"
+          "outlet": "theregister",
+          "item_id": "a36acffb864d7cf08364b7ee18fcff57dc45dc9b",
+          "quote": "with October's preview release under suspicion"
         },
         {
           "outlet": "zdnet",
           "item_id": "9505280bdb75485f3f142eb5ce54077365c86405",
-          "quote": "user forum reports suggest otherwise"
+          "quote": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise."
         }
-      ],
-      "claim_ids": [
-        "c2"
       ]
     }
   ],

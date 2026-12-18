@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "adc414a643e3d118671a6b9cf85032018afe2865",
+  "item_id_b": "b7862217bd52fba4b023b23c973ee467a5949408",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "adc414a643e3d118671a6b9cf85032018afe2865-b7862217bd52fba4b023b23c973ee467a5949408",
+  "reason": "One is a trend feature on CISO sentiment, the other about Microsoft and Amazon joining Trump's AI pact.",
+  "same_story": false
+}

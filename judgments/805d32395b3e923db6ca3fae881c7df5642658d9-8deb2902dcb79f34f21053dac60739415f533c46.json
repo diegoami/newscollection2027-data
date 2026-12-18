@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "805d32395b3e923db6ca3fae881c7df5642658d9",
+  "item_id_b": "8deb2902dcb79f34f21053dac60739415f533c46",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "805d32395b3e923db6ca3fae881c7df5642658d9-8deb2902dcb79f34f21053dac60739415f533c46",
+  "reason": "Both report Spotify's same local files update letting uploaded audio stream on other devices.",
+  "same_story": true
+}

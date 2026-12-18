@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bdbf3bef2122986912acf5b1f3384d31da0ea171",
+  "item_id_b": "c8730a398a65be67421c4165552a7563837214a7",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bdbf3bef2122986912acf5b1f3384d31da0ea171-c8730a398a65be67421c4165552a7563837214a7",
+  "reason": "One reports Muse's India rollout, the other a separate developer-API availability announcement.",
+  "same_story": false
+}

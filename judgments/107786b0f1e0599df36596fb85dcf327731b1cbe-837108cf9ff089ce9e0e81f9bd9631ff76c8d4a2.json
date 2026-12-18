@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "107786b0f1e0599df36596fb85dcf327731b1cbe",
+  "item_id_b": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "107786b0f1e0599df36596fb85dcf327731b1cbe-837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+  "reason": "Both concern Lutnick's Senate testimony on the Nvidia scandal, one previewing it and one reporting it.",
+  "same_story": true
+}

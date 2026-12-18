@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "5d5f694a882697b1dfd05cdb5c074afd12c0709e",
+  "item_id_b": "732feeeb3295e39908c18c3146a8485b094e4842",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "5d5f694a882697b1dfd05cdb5c074afd12c0709e-732feeeb3295e39908c18c3146a8485b094e4842",
+  "reason": "Whistleblower researcher allegations are not clearly tied to the specific state AG lawsuit in the other item.",
+  "same_story": false
+}

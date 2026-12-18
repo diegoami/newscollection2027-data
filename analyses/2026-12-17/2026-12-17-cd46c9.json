@@ -1,0 +1,77 @@
+{
+  "cluster_id": "2026-12-17-cd46c9",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Anthropic adds voice dictation, live translation to Claude chatbot",
+  "summary": "Anthropic updated Claude with a new 'quick write' feature that dictates text directly into other apps on Windows, Mac, and Linux, plus the ability to trigger tasks, write emails by voice, and live-translate conversations in more languages.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Anthropic added a 'quick write' feature that lets Claude dictate text directly into other apps.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "20ebba5fda50cfae84ed3b553fb5f426d95621f3",
+          "quote": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+          "quote": "You can use Claude to dictate text in other apps and websites now"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+          "quote": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The update also lets users trigger tasks and write emails by voice.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+          "quote": "Claude will now let you trigger tasks and write emails by voice"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The update adds live translation of conversations in more languages.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+          "quote": "Claude can also now live translate a conversation with another person"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+          "quote": "Anthropic adds live translation and more voice controls to its AI chatbot"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+          "quote": "Chat with Claude in more languages or quickly dictate text in this update."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Theverge reports the quick write feature works across Windows, Mac, and Linux.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+          "quote": "in other apps on Windows, Mac, and Linux"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

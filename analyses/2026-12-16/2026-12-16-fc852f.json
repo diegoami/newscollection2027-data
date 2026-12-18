@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-16-fc852f",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-17T02:20:00Z",
-  "headline": "Four states sue OpenAI, Anthropic, Google over 'ultrahazardous' AI",
-  "summary": "A group of four US states sued OpenAI, Anthropic, Meta, Google and other AI companies, alleging their technology poses dangers comparable to nuclear weapons and demanding courts mandate safety oversight, including holding AI firms liable for harms their models cause.",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Four US states sue major AI labs over frontier model safety risks",
+  "summary": "Four US states filed a lawsuit against OpenAI, Anthropic, Meta, Google and other AI developers, alleging their frontier models pose 'ultrahazardous' risks comparable to nuclear weapons and seeking safety measures including liability for harms. One outlet reports Chinese AI companies are also named as defendants, which other reports do not mention.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Four US states sued OpenAI, Anthropic, Google and other AI companies, alleging their technology poses risks similar to nuclear weapons and demanding safety oversight.",
+      "statement": "Four US states sued major AI developers including OpenAI, Anthropic, Meta, and Google, alleging their technology poses safety risks comparable to nuclear weapons.",
       "sources": [
         {
           "outlet": "theguardian",
@@ -19,7 +19,7 @@
         {
           "outlet": "theguardian",
           "item_id": "dba64e12b8b4ccfa4be69ab935da778856d49eef",
-          "quote": "alleging that the danger of their technology is similar to that of nuclear weapons"
+          "quote": "comparing AI to nuclear weapons"
         },
         {
           "outlet": "bbc-technology",
@@ -27,35 +27,77 @@
           "quote": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI"
         },
         {
-          "outlet": "theregister",
-          "item_id": "c32e81e0c05c4feab91e371b82236de51e4805fc",
-          "quote": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit"
+          "outlet": "engadget",
+          "item_id": "a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
+          "quote": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation."
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "The states want courts to mandate safety measures, such as holding AI firms liable for harms caused by their models.",
+      "statement": "The lawsuit alleges frontier AI models can cause 'ultrahazardous activity.'",
       "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
+          "quote": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'"
+        },
         {
           "outlet": "bbc-technology",
           "item_id": "c15cad6f2dd8f59f3e77143c7080d11811dbd1a4",
-          "quote": "slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause"
+          "quote": "to stop 'ultrahazardous' AI"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "The lawsuit names OpenAI, Anthropic, Meta and Google among the defendants.",
+      "statement": "The suit seeks safety measures such as holding AI firms liable for harms their models cause.",
       "sources": [
         {
-          "outlet": "engadget",
-          "item_id": "a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
-          "quote": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation"
+          "outlet": "bbc-technology",
+          "item_id": "c15cad6f2dd8f59f3e77143c7080d11811dbd1a4",
+          "quote": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "One outlet frames the suit as targeting labs' inability to self-regulate 'high-risk AI.'",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "732feeeb3295e39908c18c3146a8485b094e4842",
+          "quote": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "732feeeb3295e39908c18c3146a8485b094e4842",
+          "quote": "If OpenAI, Anthropic, and others can't manage 'high-risk AI' themselves, perhaps a court can make them"
         }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "medium",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "One outlet reports Chinese AI companies among the defendants, while others name only American firms such as OpenAI, Anthropic, Meta and Google.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "dba64e12b8b4ccfa4be69ab935da778856d49eef",
+          "quote": "leading American and Chinese AI"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
+          "quote": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation."
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

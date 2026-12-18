@@ -1,30 +1,25 @@
 {
   "cluster_id": "2026-12-16-f69490",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-17T02:20:00Z",
-  "headline": "Google to pay $1 billion, let schools opt out of AI search",
-  "summary": "Google agreed to pay $1 billion to settle an FTC case over pushing AI tools on children and schools, reversing a November stance that AI and Search were too integrated to separate. Schools and parents will now be able to use Google Search without Gemini and AI overviews. Arstechnica frames it as the FTC forcing Google to cave to parents' demands.",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Google reaches $1 billion FTC settlement over AI and children's privacy",
+  "summary": "Google agreed to a $1 billion settlement with the FTC over claims it violated children's privacy protections by pushing AI into Search for schools. The deal lets schools use a version of Search without Gemini or AI overviews, reversing Google's earlier stance that AI and Search were too integrated to separate. One outlet's headline frames the settlement as still being sought rather than finalized.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Google agreed to pay $1 billion to settle an FTC case over pushing AI tools on children and schools, and will let schools opt out of AI in Search.",
+      "statement": "Google agreed to a $1 billion settlement with the FTC over alleged children's privacy violations tied to AI.",
       "sources": [
-        {
-          "outlet": "techcrunch",
-          "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
-          "quote": "Google will let schools switch off AI in Search after $1B FTC settlement"
-        },
         {
           "outlet": "engadget",
           "item_id": "b7cba2ff4308fc72759b973265734a8228b0128a",
           "quote": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy"
         },
         {
-          "outlet": "theverge",
-          "item_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
-          "quote": "Google scraps plan to force schools to allow AI summaries to use search"
+          "outlet": "theguardian",
+          "item_id": "0f0c0fb8ebca91a44e0f7b0f7d46f0944e14d04c",
+          "quote": "Google has agreed to pay $1bn to settle claims brought by the US’s main trade regulator"
         },
         {
           "outlet": "bbc-technology",
@@ -35,32 +30,79 @@
     },
     {
       "id": "c2",
-      "statement": "The settlement reverses an earlier Google stance from November that AI and Search were too integrated to separate.",
+      "statement": "As part of the deal, schools will be able to use Google Search without Gemini or AI overviews.",
       "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "b7cba2ff4308fc72759b973265734a8228b0128a",
+          "quote": "It will also let parents and schools use its search engine without Gemini and overviews."
+        },
         {
           "outlet": "techcrunch",
           "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
-          "quote": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search"
+          "quote": "Google will let schools switch off AI in Search after $1B FTC settlement"
         },
         {
           "outlet": "bbc-technology",
           "item_id": "cefe6658d20530274b3f823b88e5cf9da014d399",
-          "quote": "a major reversal from its announcement in November"
+          "quote": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November."
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Arstechnica frames the deal as the FTC forcing Google to cave to parents' demands on AI search in schools.",
+      "statement": "The settlement concerns alleged violations of the Children's Online Privacy Protection Rule (COPPA) tied to AI features.",
       "sources": [
         {
-          "outlet": "arstechnica",
-          "item_id": "0b0d32334bf42093c78be0a9b59abfda975f6004",
-          "quote": "FTC gets Google to cave to parents"
+          "outlet": "bleepingcomputer",
+          "item_id": "9620e9e43540e5d530d4a14b3c9fd12ff554b572",
+          "quote": "FTC seeks $1 billion Google settlement over children’s Gemini privacy"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "9620e9e43540e5d530d4a14b3c9fd12ff554b572",
+          "quote": "violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Google had previously said AI and Search were too integrated to let schools disable AI without losing access to Search, before reversing course.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "db43181a3d671b1ec92ccc2cf2e37a2bdd2554c8",
+          "quote": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+          "quote": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC)."
         }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "Most outlets report the $1 billion settlement as already agreed, while one headlines it as the FTC still seeking the settlement.",
+      "quotes": [
+        {
+          "outlet": "engadget",
+          "item_id": "b7cba2ff4308fc72759b973265734a8228b0128a",
+          "quote": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "9620e9e43540e5d530d4a14b3c9fd12ff554b572",
+          "quote": "FTC seeks $1 billion Google settlement over children’s Gemini privacy"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

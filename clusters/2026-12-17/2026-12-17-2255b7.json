@@ -1,0 +1,24 @@
+{
+  "anchor": "060499324e547ab38476e6b50ab5be9f40ca8af9",
+  "id": "2026-12-17-2255b7",
+  "items": [
+    {
+      "item_id": "060499324e547ab38476e6b50ab5be9f40ca8af9",
+      "lede": "Anna's Archive ran afoul of rights holders after distributing copyrighted works.",
+      "outlet": "engadget",
+      "published": "2026-12-17T11:07:39Z",
+      "title": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action",
+      "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/"
+    },
+    {
+      "item_id": "0e33f29625c1186a86b836c5fd8f8ce846722588",
+      "lede": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it.",
+      "outlet": "tomshardware",
+      "published": "2026-12-17T14:50:51Z",
+      "title": "\u2018World\u2019s largest open library\u2019 goes offline unexpectedly, servers hit by mystery enforcement action",
+      "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

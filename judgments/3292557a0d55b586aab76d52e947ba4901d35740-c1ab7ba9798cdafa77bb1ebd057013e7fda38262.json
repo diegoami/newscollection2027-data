@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "3292557a0d55b586aab76d52e947ba4901d35740",
+  "item_id_b": "c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "3292557a0d55b586aab76d52e947ba4901d35740-c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+  "reason": "Both report the same Fontana, California recovery of stolen Nvidia chip-laden trailers worth over $200m.",
+  "same_story": true
+}

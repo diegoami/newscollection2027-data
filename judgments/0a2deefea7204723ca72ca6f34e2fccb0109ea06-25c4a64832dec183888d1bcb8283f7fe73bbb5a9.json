@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+  "item_id_b": "25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06-25c4a64832dec183888d1bcb8283f7fe73bbb5a9",
+  "reason": "Different NemesIIS articles about distinct aspects of the campaign days apart, not a single event.",
+  "same_story": false
+}

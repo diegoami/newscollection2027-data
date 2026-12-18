@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "107786b0f1e0599df36596fb85dcf327731b1cbe",
+  "item_id_b": "1671aa9739a9aec7481d8dd563fde855eb360951",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "107786b0f1e0599df36596fb85dcf327731b1cbe-1671aa9739a9aec7481d8dd563fde855eb360951",
+  "reason": "Both concern Lutnick's same Senate testimony, one previewing questions and one quoting his answers.",
+  "same_story": true
+}

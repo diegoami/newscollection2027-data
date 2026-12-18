@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "3ece145555000d3c4bf78f35c137d4b71c99493e",
+  "item_id_b": "e0b095d9946e3652dc85fac0293c79409c5dc34b",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "3ece145555000d3c4bf78f35c137d4b71c99493e-e0b095d9946e3652dc85fac0293c79409c5dc34b",
+  "reason": "One is a deal/price post, the other a separate hands-on review of the same monitor; not the same event.",
+  "same_story": false
+}

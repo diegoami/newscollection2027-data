@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+  "item_id_b": "529869b17206bd0e3534a19b82be05e8bcca47a0",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06-529869b17206bd0e3534a19b82be05e8bcca47a0",
+  "reason": "General NemesIIS escalation report versus a distinct Trend Micro Japan breach incident; different events.",
+  "same_story": false
+}

@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-17-cec1ef",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "GTA VI drives record video game sales in biggest-ever US launch",
+  "summary": "Analyst firm Circana found GTA VI had the biggest video game launch in US history by dollar sales. November's total video game spending reached $7.13 billion, lifted by the GTA VI and Ocarina of Time launches, while the Nintendo Switch 2 stayed the year's best-selling console.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "GTA VI had the biggest video game launch in US history in terms of dollar sales, according to analyst firm Circana.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bc5e14e13c7647dfe7df4185ab23e5f67e7c3ed4",
+          "quote": "GTA VI had the biggest game launch in US history"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "bc5e14e13c7647dfe7df4185ab23e5f67e7c3ed4",
+          "quote": "According to analyst firm Circana, GTA VI had the biggest video game launch in US history in terms of dollar sales"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "November's video game spending hit $7.13 billion, driven by the GTA VI and Ocarina of Time launches.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7",
+          "quote": "Grand Theft Auto and Ocarina of Time broke video game records in November, spending hits $7.13 billion"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7",
+          "quote": "Video game sales rebounded after an otherwise stagnant year due to the launch of Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time in November."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The Nintendo Switch 2 remained the best-selling console of 2026 even as overall console and accessory sales rose.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "9d8a2de7b4ff44c2fb7439605a1d7b19572edce7",
+          "quote": "Console and accessory sales also increased year-over-year, though the Nintendo Switch 2 maintained its title as the best-selling console of 2026."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

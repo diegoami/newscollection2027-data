@@ -1,0 +1,24 @@
+{
+  "anchor": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+  "id": "2026-12-17-8c41ce",
+  "items": [
+    {
+      "item_id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+      "lede": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "outlet": "techcrunch",
+      "published": "2026-12-17T18:29:37Z",
+      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "item_id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+      "lede": "The just-released models aren\u2019t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "outlet": "wired",
+      "published": "2026-12-17T18:42:51Z",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China\u2019s",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

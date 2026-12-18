@@ -1,0 +1,39 @@
+{
+  "cluster_id": "2026-12-15-5b8009",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Science Corp. developing living brain implant to treat Parkinson's",
+  "summary": "Science Corp. is developing a 'living' brain implant that combines living brain cells with electronic components, aimed at treating Parkinson's disease, according to two reports describing the device in nearly identical terms.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Science Corp. is developing a 'living' brain implant combining living brain cells with electronic components to treat Parkinson's disease.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "0e8558c48165a782c01e23a5fe0d38d671e2fea9",
+          "quote": "Science Corp. Is Making a"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "0e8558c48165a782c01e23a5fe0d38d671e2fea9",
+          "quote": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components."
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "c599312145e4e73603ac55791037be1f40b90de8",
+          "quote": "Science Corp. is making a \"living\" brain implant"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "c599312145e4e73603ac55791037be1f40b90de8",
+          "quote": "Company is working on device to treat Parkinson’s with living brain cells, electronic components."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

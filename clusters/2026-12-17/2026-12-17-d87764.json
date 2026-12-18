@@ -1,0 +1,24 @@
+{
+  "anchor": "875e692bbd6a7f3b58f0ff4b1151f213f6bb9f9c",
+  "id": "2026-12-17-d87764",
+  "items": [
+    {
+      "item_id": "875e692bbd6a7f3b58f0ff4b1151f213f6bb9f9c",
+      "lede": "This upgrade sets the stage for Meta\u2019s VR Glasses launch next spring.",
+      "outlet": "zdnet",
+      "published": "2026-12-17T16:00:00Z",
+      "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
+      "url": "https://www.zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps/"
+    },
+    {
+      "item_id": "c3331be58626e865cfea1bdda600debbfe9784da",
+      "lede": "Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.",
+      "outlet": "engadget",
+      "published": "2026-12-17T16:00:00Z",
+      "title": "Meta Quest headsets are getting more 3D movies from Peacock",
+      "url": "https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

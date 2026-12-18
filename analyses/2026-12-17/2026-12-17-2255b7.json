@@ -1,0 +1,72 @@
+{
+  "cluster_id": "2026-12-17-2255b7",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Anna's Archive goes offline after an enforcement action",
+  "summary": "The shadow library Anna's Archive went offline after an enforcement action. One outlet attributes the shutdown to rights holders pursuing it over distributing copyrighted works, while another describes the cause as an unidentified 'mystery enforcement action' amid a string of legal actions against the site.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Anna's Archive went offline following an enforcement action.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "060499324e547ab38476e6b50ab5be9f40ca8af9",
+          "quote": "Shadow library search engine Anna's Archive goes offline after an apparent enforcement action"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "0e33f29625c1186a86b836c5fd8f8ce846722588",
+          "quote": "goes offline unexpectedly, servers hit by mystery enforcement action"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Engadget attributes it to rights holders acting over distribution of copyrighted works.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "060499324e547ab38476e6b50ab5be9f40ca8af9",
+          "quote": "Anna's Archive ran afoul of rights holders after distributing copyrighted works."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Tomshardware describes it as the latest in a string of legal actions, with the cause left unclear.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "0e33f29625c1186a86b836c5fd8f8ce846722588",
+          "quote": "Anna's Archive might have been mortally wounded by the latest in a string of legal actions against it."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "attribution",
+      "severity": "low",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "One outlet attributes the shutdown specifically to rights holders over copyright infringement, while the other describes the cause as an unidentified 'mystery enforcement action.'",
+      "quotes": [
+        {
+          "outlet": "engadget",
+          "item_id": "060499324e547ab38476e6b50ab5be9f40ca8af9",
+          "quote": "Anna's Archive ran afoul of rights holders after distributing copyrighted works."
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "0e33f29625c1186a86b836c5fd8f8ce846722588",
+          "quote": "goes offline unexpectedly, servers hit by mystery enforcement action"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

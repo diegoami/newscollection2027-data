@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+  "item_id_b": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9-f9b95e78cb7b4e0ca00c0268740701394f87793b",
+  "reason": "Both report the same viral demonstrations of GPT-6.3 Astra's vision used for surveillance-like feats.",
+  "same_story": true
+}

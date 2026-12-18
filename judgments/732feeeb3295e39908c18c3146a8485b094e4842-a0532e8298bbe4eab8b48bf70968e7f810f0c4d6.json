@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "732feeeb3295e39908c18c3146a8485b094e4842",
+  "item_id_b": "a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "732feeeb3295e39908c18c3146a8485b094e4842-a0532e8298bbe4eab8b48bf70968e7f810f0c4d6",
+  "reason": "Both report the same lawsuit by four state AGs against AI labs over unsafe frontier models.",
+  "same_story": true
+}

@@ -1,0 +1,67 @@
+{
+  "cluster_id": "2026-12-17-8c41ce",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Mistral releases new open-weight AI models aimed at Chinese rivals",
+  "summary": "Mistral released two new open-weight AI models as it seeks to compete with Chinese AI developers. Outlets differ on how the models stack up: one reports they rival Chinese competitors on performance and efficiency, while another says they are less powerful but priced cheaply enough to make up the difference.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Mistral released two new open-weight AI models aimed at competing with Chinese AI models.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+          "quote": "Mistral takes aim at China’s open AI dominance with two new models"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+          "quote": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        },
+        {
+          "outlet": "wired",
+          "item_id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+          "quote": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Wired reports the new models are less powerful than Chinese offerings but cheaper, which Mistral says offsets the gap.",
+      "sources": [
+        {
+          "outlet": "wired",
+          "item_id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+          "quote": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "contradiction",
+      "severity": "high",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "explanation": "One outlet reports the new models match Chinese competitors on performance, while the other says they are less powerful than Chinese offerings and compete mainly on price.",
+      "quotes": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+          "quote": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+        },
+        {
+          "outlet": "wired",
+          "item_id": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+          "quote": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+        }
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

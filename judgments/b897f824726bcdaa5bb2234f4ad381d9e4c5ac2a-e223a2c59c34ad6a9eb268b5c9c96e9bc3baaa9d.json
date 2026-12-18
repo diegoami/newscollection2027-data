@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a",
+  "item_id_b": "e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "b897f824726bcdaa5bb2234f4ad381d9e4c5ac2a-e223a2c59c34ad6a9eb268b5c9c96e9bc3baaa9d",
+  "reason": "Both report quotes and reaction from Lutnick's same fiery Senate hearing on chip smuggling.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+  "item_id_b": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a-c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+  "reason": "Both report the same Claude update adding voice dictation, task triggering, and live translation.",
+  "same_story": true
+}

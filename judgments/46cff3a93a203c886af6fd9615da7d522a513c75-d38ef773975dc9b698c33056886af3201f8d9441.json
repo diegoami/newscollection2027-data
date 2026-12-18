@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "46cff3a93a203c886af6fd9615da7d522a513c75",
+  "item_id_b": "d38ef773975dc9b698c33056886af3201f8d9441",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "46cff3a93a203c886af6fd9615da7d522a513c75-d38ef773975dc9b698c33056886af3201f8d9441",
+  "reason": "One is a boot-failure hotpatch for enterprise devices, the other a separate install-failure fix; different bugs.",
+  "same_story": false
+}

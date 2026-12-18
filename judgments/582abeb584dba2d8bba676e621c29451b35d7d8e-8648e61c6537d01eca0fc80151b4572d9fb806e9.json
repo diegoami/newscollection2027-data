@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "582abeb584dba2d8bba676e621c29451b35d7d8e",
+  "item_id_b": "8648e61c6537d01eca0fc80151b4572d9fb806e9",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "582abeb584dba2d8bba676e621c29451b35d7d8e-8648e61c6537d01eca0fc80151b4572d9fb806e9",
+  "reason": "Both are generic reader-advice explainers on data breaches, not reports of one specific incident.",
+  "same_story": false
+}

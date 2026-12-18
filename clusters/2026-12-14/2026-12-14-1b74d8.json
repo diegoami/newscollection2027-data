@@ -33,8 +33,16 @@
       "published": "2026-12-16T10:54:04Z",
       "title": "Microsoft fixes Windows Hello issues caused by December updates",
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
+    },
+    {
+      "item_id": "d38ef773975dc9b698c33056886af3201f8d9441",
+      "lede": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-17T12:21:42Z",
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
     }
   ],
   "status": "analyzed",
-  "version": 3
+  "version": 4
 }

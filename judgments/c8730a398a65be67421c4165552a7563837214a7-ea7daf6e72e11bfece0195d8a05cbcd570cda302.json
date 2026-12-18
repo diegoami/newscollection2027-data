@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "c8730a398a65be67421c4165552a7563837214a7",
+  "item_id_b": "ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "c8730a398a65be67421c4165552a7563837214a7-ea7daf6e72e11bfece0195d8a05cbcd570cda302",
+  "reason": "One reports Muse's voice model opening to developers, the other Muse rolling out on AI glasses; different launches.",
+  "same_story": false
+}

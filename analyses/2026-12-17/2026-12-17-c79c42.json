@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-17-c79c42",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "LG adds AI assistant software to its new gaming monitors",
+  "summary": "LG announced AI assistant software, called AIbyME, for its new monitors including a 45-inch 5K2K OLED gaming display, letting an area of the screen host a chatbot. One outlet described the addition skeptically, questioning the need for AI tips on a gaming monitor.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "LG announced AI assistant software for its new monitors, including a 45-inch 5K2K OLED gaming monitor.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "bfee1190a2f5236fadde3002b7290a33d0f22048",
+          "quote": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
+          "quote": "LG announces \"AI sidekick\" software for its 2027 monitors"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The software, called AIbyME, dedicates an area of the screen to a chatbot.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
+          "quote": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Engadget frames the feature skeptically, questioning why gamers need AI tips on a monitor.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "bfee1190a2f5236fadde3002b7290a33d0f22048",
+          "quote": "Because gamers really need AI tips on demand."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

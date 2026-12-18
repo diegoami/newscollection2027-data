@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+  "item_id_b": "d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a-d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+  "reason": "Both report the same Claude app update adding quick write dictation and voice/translation features.",
+  "same_story": true
+}

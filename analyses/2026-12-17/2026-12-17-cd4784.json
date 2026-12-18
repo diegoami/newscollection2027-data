@@ -1,0 +1,88 @@
+{
+  "cluster_id": "2026-12-17-cd4784",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Justice Department confirms AI-powered cyberattack exploiting NemesIIS flaw",
+  "summary": "The US Justice Department confirmed a cyberattack exploiting the NemesIIS vulnerability, with researchers reporting possible theft of staff phone numbers and messages after a legacy alert system was taken offline. Outlets describe the affected system differently: one calls it an emergency communications system, others a legacy system already being decommissioned.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The US Justice Department confirmed a cyberattack exploiting the NemesIIS vulnerability.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+          "quote": "US Justice Department confirms cyberattack amid AI hacking wave"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "46822bbb613e5625649db653044c8bf14a6f45c5",
+          "quote": "The Justice Department was targeted in an AI-powered cyberattack"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "46822bbb613e5625649db653044c8bf14a6f45c5",
+          "quote": "The Department of Justice has confirmed that it suffered a breach"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "df60d944f6c081d30126507dcc3d3382065407a7",
+          "quote": "US Justice Department caught up in AI-powered NemesIIS hacking spree"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Researchers reported possible theft of staff phone numbers and messages after a legacy alert system was taken offline.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "df60d944f6c081d30126507dcc3d3382065407a7",
+          "quote": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The attack is described as AI-powered, exploiting the critical NemesIIS vulnerability.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+          "quote": "hackers compromised its emergency communications system"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "46822bbb613e5625649db653044c8bf14a6f45c5",
+          "quote": "The Justice Department was targeted in an AI-powered cyberattack"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "explanation": "One outlet describes the compromised system as an emergency communications system, while others describe it as a legacy alert system that was being decommissioned or taken offline.",
+      "quotes": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+          "quote": "hackers compromised its emergency communications system"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "46822bbb613e5625649db653044c8bf14a6f45c5",
+          "quote": "a 'legacy system that was being decommissioned.'"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

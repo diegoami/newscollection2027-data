@@ -1,0 +1,78 @@
+{
+  "cluster_id": "2026-12-16-8f0497",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "China says Trump and Xi agreed to cooperate on semiconductor exports",
+  "summary": "Chinese state media reported that Trump and Xi agreed to 'cooperate' on semiconductors, with one outlet saying the US president offered to export more chips despite scrutiny over the Nvidia smuggling scandal. Another outlet notes the claim originates from China and that details of any agreement remain unclear.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Chinese state media reported that Trump and Xi agreed to 'cooperate' on chips.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "04eaf1bdfd0b15fdc549b0789eef0186df1c7229",
+          "quote": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "4126d964d1ec45c90237a7c242dd5e3fa814d451",
+          "quote": "Washington and Beijing reportedly agreed to 'cooperate' in the semiconductor sector"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Arstechnica reports Trump offered to export more semiconductors despite scrutiny over the Nvidia scandal.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "04eaf1bdfd0b15fdc549b0789eef0186df1c7229",
+          "quote": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Tomshardware notes the claim originates from Chinese state media and that details remain unclear.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "4126d964d1ec45c90237a7c242dd5e3fa814d451",
+          "quote": "Chinese state media claims Trump is open to expanding chip exports"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "4126d964d1ec45c90237a7c242dd5e3fa814d451",
+          "quote": "but the details remain unclear."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c2",
+        "c3"
+      ],
+      "explanation": "One outlet presents the reported Chinese cooperation claim and Trump's offer matter-of-factly, while the other stresses the claim comes from Chinese state media and that details remain unclear.",
+      "quotes": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "04eaf1bdfd0b15fdc549b0789eef0186df1c7229",
+          "quote": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal."
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "4126d964d1ec45c90237a7c242dd5e3fa814d451",
+          "quote": "but the details remain unclear."
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

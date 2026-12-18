@@ -1,0 +1,83 @@
+{
+  "cluster_id": "2026-12-16-b3f793",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Viral clips show GPT-6.3 Astra guessing passwords and reading documents",
+  "summary": "Viral videos claim OpenAI's GPT-6.3 Astra model can guess smartphone passwords and PINs and reconstruct shredded documents using its vision and audio capabilities, within about a week of its release. One outlet reports the feats as demonstrated, while another frames the viral clips with more skepticism about how reliable the claims are.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Viral demonstrations show GPT-6.3 Astra being used to guess passwords and PINs and reconstruct shredded documents.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+          "quote": "GPT-6.3 Astra model can guess a smartphone password by watching secret video input"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+          "quote": "is guessing passwords and reassembling sensitive shredded documents just one week after its launch."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+          "quote": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The capabilities emerged within about a week of the model's release.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+          "quote": "just one week after its launch."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+          "quote": "Just days after the release"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Theverge frames the claims with skepticism, noting they stem from viral clips rather than confirmed findings.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+          "quote": "Or so an explosion of viral clips would have you believe."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "explanation": "One outlet describes the capabilities as demonstrated fact, while the other frames the same viral claims with skepticism, noting they come from unverified clips.",
+      "quotes": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "f9b95e78cb7b4e0ca00c0268740701394f87793b",
+          "quote": "The GPT-6.3 Astra model is guessing passwords and reassembling sensitive shredded documents just one week after its launch."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "314173d4f39dbf75a8e33d4cde675ae5b43343a9",
+          "quote": "Or so an explosion of viral clips would have you believe."
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

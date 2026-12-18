@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "187221a411efe2fa662f49fa22546c1a4a2e2308",
+  "item_id_b": "edbdef6c795485b1c4b5016df530304140fab43e",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "187221a411efe2fa662f49fa22546c1a4a2e2308-edbdef6c795485b1c4b5016df530304140fab43e",
+  "reason": "Both report the same Apple-Micron deal for American-made memory starting 2028.",
+  "same_story": true
+}

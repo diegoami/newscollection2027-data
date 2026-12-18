@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-17-33e034",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Spotify lets users upload and stream personal audio on other devices",
+  "summary": "Spotify rolled out an update to its Local Files feature letting users upload their own music and podcast files to the cloud and stream them across devices. One outlet notes it also lets users share uploads with up to 10 other people, while another frames the move as Spotify catching up with rivals YouTube Music and Apple Music.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Spotify updated its Local Files feature to let users upload personal audio and stream it on other devices.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "805d32395b3e923db6ca3fae881c7df5642658d9",
+          "quote": "Spotify will let you stream your own uploaded music and podcast files anywhere"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "805d32395b3e923db6ca3fae881c7df5642658d9",
+          "quote": "Spotify is rolling out a local files update on mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "8deb2902dcb79f34f21053dac60739415f533c46",
+          "quote": "Spotify is revamping its Local Files feature"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "8deb2902dcb79f34f21053dac60739415f533c46",
+          "quote": "Spotify will let you stream imported audio files on other devices"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Techcrunch frames the update as Spotify catching up with rivals YouTube Music and Apple Music, which already offer similar uploads.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "0ce3a2b942003cf80fade3284bfa0e2ba2cb4318",
+          "quote": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Engadget reports the update also lets users share uploads with up to 10 other people.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "8deb2902dcb79f34f21053dac60739415f533c46",
+          "quote": "which will let you share uploads with up to 10 other people."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

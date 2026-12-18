@@ -1,0 +1,40 @@
+{
+  "anchor": "20ebba5fda50cfae84ed3b553fb5f426d95621f3",
+  "id": "2026-12-17-cd46c9",
+  "items": [
+    {
+      "item_id": "20ebba5fda50cfae84ed3b553fb5f426d95621f3",
+      "lede": "Does the future of computing include keyboards?",
+      "outlet": "zdnet",
+      "published": "2026-12-17T18:00:00Z",
+      "title": "Claude\u2019s new \u2018quick write\u2019 feature lets you dictate text in almost any app \u2013 how to try it",
+      "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/"
+    },
+    {
+      "item_id": "c2548b031d4fa2009e83dc839de333c4ca9d0c9e",
+      "lede": "Claude can also now live translate a conversation with another person",
+      "outlet": "techcrunch",
+      "published": "2026-12-17T18:00:08Z",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+    },
+    {
+      "item_id": "bd3f7bc849b7ce607b9040ffcbf7514b7921b89a",
+      "lede": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-17T18:12:25Z",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "item_id": "d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+      "lede": "Chat with Claude in more languages or quickly dictate text in this update.",
+      "outlet": "engadget",
+      "published": "2026-12-17T19:05:41Z",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

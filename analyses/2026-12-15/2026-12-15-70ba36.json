@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-15-70ba36",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "Microsoft's Rust-based Xbox PC app speeds up startup and cuts memory use",
+  "summary": "Microsoft rewrote the Xbox PC app in Rust and released it to Xbox Insider testers, with reports of faster startup and lower memory use. One outlet cites a cut to 1.7 seconds, while another's own testing found startup nearly 80 percent faster.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft rewrote the Xbox PC app in Rust, improving startup speed and memory use.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "a1a3da5db3ba62eeab12bb70d4fbfd340148f0fd",
+          "quote": "Microsoft rewrites Xbox PC app in Rust, cutting start-up time to 1.7 seconds and RAM usage by up to 70%"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "5d5df38fbeec6711233865a1ac0bd3bfb30c7b9f",
+          "quote": "Rust-based Xbox app cuts startup times by nearly 80 percent in our tests."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The rewritten app was released to Xbox Insider testers.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "a1a3da5db3ba62eeab12bb70d4fbfd340148f0fd",
+          "quote": "released to Xbox Insider testers"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "medium",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "Outlets cite different figures for the startup-time improvement: one reports a cut to 1.7 seconds, the other measured a nearly 80 percent reduction in its own tests.",
+      "quotes": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "a1a3da5db3ba62eeab12bb70d4fbfd340148f0fd",
+          "quote": "cutting start-up time to 1.7 seconds"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "5d5df38fbeec6711233865a1ac0bd3bfb30c7b9f",
+          "quote": "cuts startup times by nearly 80 percent in our tests."
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

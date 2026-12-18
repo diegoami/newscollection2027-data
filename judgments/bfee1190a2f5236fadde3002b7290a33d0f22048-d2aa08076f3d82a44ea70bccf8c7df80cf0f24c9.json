@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "bfee1190a2f5236fadde3002b7290a33d0f22048",
+  "item_id_b": "d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "bfee1190a2f5236fadde3002b7290a33d0f22048-d2aa08076f3d82a44ea70bccf8c7df80cf0f24c9",
+  "reason": "Both report LG's new AI assistant software announced for its 2027 gaming/OLED monitors.",
+  "same_story": true
+}

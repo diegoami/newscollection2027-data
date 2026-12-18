@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
+  "item_id_b": "c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a-c1ab7ba9798cdafa77bb1ebd057013e7fda38262",
+  "reason": "Both report the arrests and recovery tied to the same $200M stolen Nvidia chip cargo heist.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "9505280bdb75485f3f142eb5ce54077365c86405",
+  "item_id_b": "d38ef773975dc9b698c33056886af3201f8d9441",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "9505280bdb75485f3f142eb5ce54077365c86405-d38ef773975dc9b698c33056886af3201f8d9441",
+  "reason": "Both cover the same Windows 11 update installation failure and Microsoft's fix guidance.",
+  "same_story": true
+}

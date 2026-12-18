@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0f0c0fb8ebca91a44e0f7b0f7d46f0944e14d04c",
+  "item_id_b": "9620e9e43540e5d530d4a14b3c9fd12ff554b572",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0f0c0fb8ebca91a44e0f7b0f7d46f0944e14d04c-9620e9e43540e5d530d4a14b3c9fd12ff554b572",
+  "reason": "Both report the same $1bn FTC-Google settlement letting schools disable Gemini.",
+  "same_story": true
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "20ebba5fda50cfae84ed3b553fb5f426d95621f3",
+  "item_id_b": "d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "20ebba5fda50cfae84ed3b553fb5f426d95621f3-d48b170bf9d304a4b74d8f30f9e307affb5b6058",
+  "reason": "Both report the same Claude update adding quick write dictation and new voice features.",
+  "same_story": true
+}

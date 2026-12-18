@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+  "item_id_b": "25817a02b56c0938c60a2826af2eddff1089355c",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06-25817a02b56c0938c60a2826af2eddff1089355c",
+  "reason": "General NemesIIS exploitation report versus a specific DOJ breach incident; different specific events.",
+  "same_story": false
+}

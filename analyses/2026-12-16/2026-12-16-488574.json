@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-16-488574",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-17T02:20:00Z",
-  "headline": "California police recover $200 million in stolen Nvidia chips",
-  "summary": "California police recovered two stolen tractor-trailer loads of Nvidia chips worth a combined $200 million, with two men arrested and the investigation ongoing. The Register reports a 'sophisticated criminal syndicate' is believed to be behind the theft.",
+  "generated_at": "2026-12-18T02:26:05Z",
+  "headline": "California police recover $200 million in stolen Nvidia chips, arrests made",
+  "summary": "California police recovered two stolen tractor-trailers of Nvidia chips worth more than $200 million taken in a cargo heist, with arrests made in the investigation. Outlets differ in detail: some describe a suspected organized criminal ring behind the theft, while others note the recovery comes amid separate scrutiny of Nvidia's role in a chip-smuggling investigation.",
   "claims": [
     {
       "id": "c1",
-      "statement": "California police recovered two stolen tractor-trailers of Nvidia chips worth over $200 million combined.",
+      "statement": "California police recovered two stolen trailers of Nvidia chips worth more than $200 million.",
       "sources": [
         {
           "outlet": "theverge",
@@ -19,39 +19,55 @@
         {
           "outlet": "tomshardware",
           "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
-          "quote": "Two stolen trailers containing $200 million in Nvidia chips recovered in California"
+          "quote": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing"
         },
         {
-          "outlet": "theregister",
-          "item_id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
-          "quote": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered"
+          "outlet": "theguardian",
+          "item_id": "3292557a0d55b586aab76d52e947ba4901d35740",
+          "quote": "Over $200m worth of stolen Nvidia chips found in two trucks in California"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "4ace2d2bf1037b944af7c1ea45e14154646af5bf",
+          "quote": "Police found $200 million worth of NVIDIA chips in stolen tractor-trailers"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Two men have been arrested, and police say the investigation is ongoing with more arrests possible.",
+      "statement": "Arrests were made in connection with the theft.",
       "sources": [
         {
           "outlet": "tomshardware",
           "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
-          "quote": "Two men have been arrested as part of this investigation, and police suggest that more arrests may come"
+          "quote": "Two men have been arrested as part of this investigation, and police suggest that more arrests may come."
         },
         {
-          "outlet": "tomshardware",
-          "item_id": "9c7036b81d381216c286a93bfe063f9c703ab8e4",
-          "quote": "investigation is ongoing"
+          "outlet": "arstechnica",
+          "item_id": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
+          "quote": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "The Register reports a 'sophisticated criminal syndicate' is believed to be behind the theft.",
+      "statement": "A 'sophisticated criminal syndicate' is believed responsible, which one outlet compares to a video-game plot.",
       "sources": [
         {
           "outlet": "theregister",
           "item_id": "d49ba5ac55636730ea158ca757854071bbd43c2a",
-          "quote": "Sophisticated criminal syndicate"
+          "quote": "Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The theft comes amid separate, intense scrutiny of a US smuggling probe involving Nvidia.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "679925a0c295c4fe4d6e098ebdce8c13c0f6772a",
+          "quote": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny."
         }
       ]
     }

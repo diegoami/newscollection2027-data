@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53",
+  "item_id_b": "93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "76c0668f7fa6f6556e3ad35fb2fab7749aee0d53-93b78f29c8503d40ef2a6a16ff45b9105ad2f66c",
+  "reason": "Both report Mistral's release of two new open-weight models aimed at competing with Chinese models.",
+  "same_story": true
+}

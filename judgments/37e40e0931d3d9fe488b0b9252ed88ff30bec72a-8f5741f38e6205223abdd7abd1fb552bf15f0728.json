@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "37e40e0931d3d9fe488b0b9252ed88ff30bec72a",
+  "item_id_b": "8f5741f38e6205223abdd7abd1fb552bf15f0728",
+  "judged_at": "2026-12-18T02:11:03Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "37e40e0931d3d9fe488b0b9252ed88ff30bec72a-8f5741f38e6205223abdd7abd1fb552bf15f0728",
+  "reason": "Two separate speculative roundups of expected 2027 Apple products from different outlets, not one event.",
+  "same_story": false
+}
