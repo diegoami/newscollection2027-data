@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "01bb0b2416aa754cc3077f4a17e1883136a8315e",
+    "lede": "A quick security tune-up will make sure your system is protected against threats like hacking, malware and prying eyes.",
+    "outlet": "engadget",
+    "published": "2026-12-19T19:15:00Z",
+    "title": "6 Windows security settings you should check immediately",
+    "url": "https://www.engadget.com/2345276/windows-security-settings-you-should-check/"
+  },
+  "b": {
+    "item_id": "cebddd228adceee1e86825aaf8e12b0519e01026",
+    "lede": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-16T08:29:14Z",
+    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
+  },
+  "score": 0.613544
+}
