@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-18-0c8ce5",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "ChatGPT's Dots agents arrive on the Apple Watch",
+  "summary": "Both outlets report OpenAI has brought ChatGPT, including its 'Dots' personal agents able to handle calls, texts, and tasks, to the Apple Watch. ZDNet adds that the feature could pose a competitive threat to Apple's Siri.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI rolled out ChatGPT for the Apple Watch, bringing its \"Dots\" personal agents to the device.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "783a89cf84c9dfdfa07a273974c91a946e128cb9",
+          "quote": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist."
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "41ae4b14e0976cd066b3bb04174b09f8da1958ca",
+          "quote": "ChatGPT Dots to handle calls, texts, and even tasks"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "ZDNet says the feature could pose a competitive threat to Apple's Siri.",
+      "sources": [
+        {
+          "outlet": "zdnet",
+          "item_id": "41ae4b14e0976cd066b3bb04174b09f8da1958ca",
+          "quote": "why they could spell trouble for Siri AI"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

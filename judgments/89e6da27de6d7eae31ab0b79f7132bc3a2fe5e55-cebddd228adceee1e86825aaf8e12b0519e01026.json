@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+  "item_id_b": "cebddd228adceee1e86825aaf8e12b0519e01026",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55-cebddd228adceee1e86825aaf8e12b0519e01026",
+  "reason": "A's State Department shutdown is tied to a Windows flaw while B reports a separate VMware Tools auth-bypass flaw.",
+  "same_story": false
+}

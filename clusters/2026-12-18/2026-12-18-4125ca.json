@@ -1,0 +1,24 @@
+{
+  "anchor": "d188e5713effe4b44cee108c0627d071bfeec69e",
+  "id": "2026-12-18-4125ca",
+  "items": [
+    {
+      "item_id": "d188e5713effe4b44cee108c0627d071bfeec69e",
+      "lede": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-18T08:13:51Z",
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+      "item_id": "73562f1d93a25fb8095f586925234776d18ae591",
+      "lede": "Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "outlet": "theregister",
+      "published": "2026-12-18T14:27:00Z",
+      "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

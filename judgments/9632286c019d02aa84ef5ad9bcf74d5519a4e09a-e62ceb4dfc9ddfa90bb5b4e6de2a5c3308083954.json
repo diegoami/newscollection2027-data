@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a",
+  "item_id_b": "e62ceb4dfc9ddfa90bb5b4e6de2a5c3308083954",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "9632286c019d02aa84ef5ad9bcf74d5519a4e09a-e62ceb4dfc9ddfa90bb5b4e6de2a5c3308083954",
+  "reason": "A reports Huang admitting more affairs; B reports the Nvidia board's contacts with the Trump administration, different events.",
+  "same_story": false
+}

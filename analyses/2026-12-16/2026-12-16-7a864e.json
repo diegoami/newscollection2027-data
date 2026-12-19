@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-16-7a864e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "North Korean hackers stole record $7.4 billion in crypto in 2026",
+  "summary": "Both outlets report that North Korean state-sponsored hackers stole a record $7.4 billion in cryptocurrency during 2026. Tom's Hardware adds that this figure represents 83% of all crypto stolen this year, a 210% increase in losses from 2025.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "North Korean state-sponsored hackers stole a record $7.4 billion in cryptocurrency in 2026.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b718ccfc748d8f8e4f948b36b5054bce30241ed5",
+          "quote": "stole a record $7.4B in cryptocurrency in 2026"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "29432c2cb4a6038868929b7de6aec03a1651209d",
+          "quote": "stole 83% of all crypto taken in 2026, or $7.4 billion"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "2026 was a record year for crypto hack losses, up 210% from 2025.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "29432c2cb4a6038868929b7de6aec03a1651209d",
+          "quote": "a massive 210% increase from 2025"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

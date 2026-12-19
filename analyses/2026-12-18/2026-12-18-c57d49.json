@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-18-c57d49",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "OpenAI brings live video chat to ChatGPT's voice mode",
+  "summary": "Both outlets report OpenAI added live video chat to ChatGPT, letting users show it what's around them through their phone camera to get answers about what they're seeing. Engadget notes the camera won't turn on automatically.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI added live video chat to ChatGPT, letting users show it what's around them via their phone camera.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "2eef5e54d0f9770dd0da74479c6b0f7cea670fb6",
+          "quote": "OpenAI adds live video chat to ChatGPT"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "26dbd34983757a803b320614427272a6c1f748a7",
+          "quote": "ChatGPT's voice mode can see now too"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The camera feature won't turn on automatically.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "26dbd34983757a803b320614427272a6c1f748a7",
+          "quote": "The feature won't automatically turn on your camera."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

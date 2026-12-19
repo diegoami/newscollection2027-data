@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+  "item_id_b": "bded8154ecec102d6cf15cb97e3362303753742f",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55-bded8154ecec102d6cf15cb97e3362303753742f",
+  "reason": "A's State Department shutdown is tied to a Windows flaw while B reports a separate VMware vCenter Server flaw.",
+  "same_story": false
+}

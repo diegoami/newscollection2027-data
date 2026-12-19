@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2",
+  "item_id_b": "dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "837108cf9ff089ce9e0e81f9bd9631ff76c8d4a2-dc4d4192a8d0db79bff3ffe7e5d05996d6c35be5",
+  "reason": "Both report Lutnick's Senate Banking Committee testimony and grilling over the Nvidia chip scandal.",
+  "same_story": true
+}

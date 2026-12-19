@@ -1,0 +1,24 @@
+{
+  "anchor": "1da714473a3309819a24825dd3743096ae6dc817",
+  "id": "2026-12-17-add208",
+  "items": [
+    {
+      "item_id": "1da714473a3309819a24825dd3743096ae6dc817",
+      "lede": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+      "outlet": "engadget",
+      "published": "2026-12-17T22:15:00Z",
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/"
+    },
+    {
+      "item_id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
+      "lede": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-17T23:52:44Z",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon\u2019s third-party deliveries",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

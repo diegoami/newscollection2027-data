@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "14999c5b289b6e26d7d423f9d680a4dadc57b9b9",
+  "item_id_b": "2557b1a50d6deb3eb0b8689b3fe1cb864810c5df",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "14999c5b289b6e26d7d423f9d680a4dadc57b9b9-2557b1a50d6deb3eb0b8689b3fe1cb864810c5df",
+  "reason": "Same developing story: rumors Nvidia was not restarting RTX 3070 Ti production, then confirmation that it has via Gainward sales.",
+  "same_story": true
+}

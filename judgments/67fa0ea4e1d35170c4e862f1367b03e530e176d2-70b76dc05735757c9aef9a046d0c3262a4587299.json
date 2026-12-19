@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "67fa0ea4e1d35170c4e862f1367b03e530e176d2",
+  "item_id_b": "70b76dc05735757c9aef9a046d0c3262a4587299",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "67fa0ea4e1d35170c4e862f1367b03e530e176d2-70b76dc05735757c9aef9a046d0c3262a4587299",
+  "reason": "Both report the same zero-click WeChat spyware exploit tied to Candiru.",
+  "same_story": true
+}

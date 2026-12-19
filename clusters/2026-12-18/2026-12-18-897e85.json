@@ -1,0 +1,24 @@
+{
+  "anchor": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
+  "id": "2026-12-18-897e85",
+  "items": [
+    {
+      "item_id": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
+      "lede": "No wonder revenue grew 366 percent and margins were vast",
+      "outlet": "theregister",
+      "published": "2026-12-18T05:24:13Z",
+      "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it\u2019s sold next year\u2019s HBM already",
+      "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583"
+    },
+    {
+      "item_id": "166268ced393be4bf9f09f33ed4673a80682e7d2",
+      "lede": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
+      "outlet": "tomshardware",
+      "published": "2026-12-18T21:00:00Z",
+      "title": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
+      "url": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

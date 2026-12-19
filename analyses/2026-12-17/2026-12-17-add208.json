@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-17-add208",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "NYC passes law limiting Amazon's control over deliveries",
+  "summary": "New York City's council passed the Delivery Protection Act, limiting Amazon's control over third-party delivery drivers; The Verge reports this makes NYC the first US city to regulate such deliveries. Amazon, which opposed the bill for weeks, says it will raise prices and force it to serve some customers from outside the city.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "New York City passed the Delivery Protection Act, limiting Amazon's control over delivery drivers.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "1da714473a3309819a24825dd3743096ae6dc817",
+          "quote": "NYC passes bill limiting Amazon's control over delivery drivers"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
+          "quote": "The New York City Council approved the Delivery Protection Act on Thursday"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The Verge reports this makes NYC the first US city to regulate Amazon's \"last mile\" deliveries, per the New York Times.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
+          "quote": "makes it the first city in the US to regulate"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Amazon says the law will raise prices and force it to serve customers from outside the city, and has opposed the bill for weeks.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "1da714473a3309819a24825dd3743096ae6dc817",
+          "quote": "the new law will raise prices and force it to serve customers from outside the city"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "378c5fc4fee3707b602ac1bcfc9bc5ce41073592",
+          "quote": "Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

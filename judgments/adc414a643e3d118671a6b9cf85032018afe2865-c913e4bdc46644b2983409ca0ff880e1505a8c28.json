@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "adc414a643e3d118671a6b9cf85032018afe2865",
+  "item_id_b": "c913e4bdc46644b2983409ca0ff880e1505a8c28",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "adc414a643e3d118671a6b9cf85032018afe2865-c913e4bdc46644b2983409ca0ff880e1505a8c28",
+  "reason": "Both are general trend pieces on AI-driven hacking, with no single shared event named.",
+  "same_story": false
+}

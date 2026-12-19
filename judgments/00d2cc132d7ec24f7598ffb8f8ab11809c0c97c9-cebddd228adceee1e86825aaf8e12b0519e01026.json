@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9",
+  "item_id_b": "cebddd228adceee1e86825aaf8e12b0519e01026",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "00d2cc132d7ec24f7598ffb8f8ab11809c0c97c9-cebddd228adceee1e86825aaf8e12b0519e01026",
+  "reason": "Different VMware flaws: A's SVGA VM-escape vulns vs B's VMware Tools auth-bypass flaw exploited by ransomware gangs.",
+  "same_story": false
+}

@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-17-8ff155",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "Senate calls Nvidia board to testify on chip smuggling",
+  "summary": "Both outlets report that the Senate Banking Committee has invited Nvidia board members, including general counsel Tim Teter, to testify publicly about alleged AI chip smuggling to China, after lawmakers said they want more answers about Nvidia's role.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The Senate has called Nvidia board members, including general counsel Tim Teter, to testify publicly about alleged AI chip smuggling to China.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "20d7738e2d905c630f2bd491e92b9550d4e1943e",
+          "quote": "Nvidia’s board told to testify publicly about chip smuggling next year"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "cea58676729f957cb51aaca9810db39f1735a687",
+          "quote": "Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Lawmakers are frustrated and want more answers about Nvidia's alleged role in the chip smuggling.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "20d7738e2d905c630f2bd491e92b9550d4e1943e",
+          "quote": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

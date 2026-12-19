@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-18-165283",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "Nintendo Direct on Zelda movie set for December 22",
+  "summary": "Both outlets report Nintendo has scheduled a Nintendo Direct presentation, focused entirely on the live-action Legend of Zelda movie, for December 22, which The Verge says will feature footage from the film for a first look.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Nintendo announced a Nintendo Direct presentation, scheduled for December 22, focused entirely on the live-action Legend of Zelda movie.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1ad46f1099ea033cc68aabcc64963ea5932065c4",
+          "quote": "it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "23d931a37b1ef7dac44419e8be83d52de918091f",
+          "quote": "There's a Nintendo Direct about the Zelda movie scheduled for December 22"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The presentation will include footage from the film, giving a first look.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "1ad46f1099ea033cc68aabcc64963ea5932065c4",
+          "quote": "will feature footage from the film, giving a first look at the"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

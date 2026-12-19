@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-18-202a81",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "007 First Light sequel is in development, studio confirms",
+  "summary": "Both outlets report that IO Interactive is developing a sequel to 007 First Light, which sold five million copies and was praised as the best Bond game since GoldenEye. The Verge notes few details are available yet, though development is already underway.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "IO Interactive is developing a sequel to its hit game 007 First Light.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "fdc91593f3925427124857435905d01ee66886c3",
+          "quote": "a sequel to 007 First Light is in development"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "64d72d993200754bf4f6315184b5d763b65cab8a",
+          "quote": "007 First Light is getting a sequel"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "007 First Light sold five million copies and was praised as the best Bond game since GoldenEye.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "fdc91593f3925427124857435905d01ee66886c3",
+          "quote": "the best Bond game since GoldenEye and selling five million copies"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Few details about the sequel are available yet, though development is already underway.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "64d72d993200754bf4f6315184b5d763b65cab8a",
+          "quote": "development is currently underway"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

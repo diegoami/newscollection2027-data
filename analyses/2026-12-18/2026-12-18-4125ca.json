@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-18-4125ca",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "1Password breach traced to fake job interview malware",
+  "summary": "1Password said attackers behind its November customer data breach first infected a developer's personal computer with malware delivered through a fake job interview. The Register reports the company's postmortem found holes in endpoint security and software release controls, leading it to ditch corporate Linux devices.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "1Password said attackers who stole customer data in a November breach first infected a developer's personal computer with malware via a fake job interview.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "d188e5713effe4b44cee108c0627d071bfeec69e",
+          "quote": "attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "73562f1d93a25fb8095f586925234776d18ae591",
+          "quote": "1Password to ditch corporate Linux devices after bogus job interview led to breach"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "1Password's postmortem found holes in endpoint security and software release controls.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "73562f1d93a25fb8095f586925234776d18ae591",
+          "quote": "Password manager's postmortem reveals holes in endpoint security and software release controls"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

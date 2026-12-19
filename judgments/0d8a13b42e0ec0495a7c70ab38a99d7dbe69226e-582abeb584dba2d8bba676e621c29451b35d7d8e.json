@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0d8a13b42e0ec0495a7c70ab38a99d7dbe69226e",
+  "item_id_b": "582abeb584dba2d8bba676e621c29451b35d7d8e",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0d8a13b42e0ec0495a7c70ab38a99d7dbe69226e-582abeb584dba2d8bba676e621c29451b35d7d8e",
+  "reason": "B is a password-protection advice explainer, not a report of A's watchdog cyber-attack statistic event.",
+  "same_story": false
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab",
+  "item_id_b": "eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2d5e1291902f1cd0d0e728dc1229daf88c5787ab-eb4d4ec0724b6b389e326bbb6a9e119402ce9468",
+  "reason": "B is an opinion piece asking what Google's school AI-overview reversal means for everyone else, not a new report of the event.",
+  "same_story": false
+}

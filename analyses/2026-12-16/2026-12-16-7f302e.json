@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-16-7f302e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "24-year-old Oracle database flaw allows remote code execution",
+  "summary": "Both outlets report a critical, pre-authentication remote code execution flaw in Oracle Database that went unnoticed for about 24 years, dating to 2002, and allows code execution without credentials. The Register adds that NHS England has warned exploitation is likely.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Oracle Database had a critical pre-authentication remote code execution flaw, dubbed Oracle24Shell, hidden for about 24 years.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "d48dfdfb3e97620cac362bd29cadec86fc01dafb",
+          "quote": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
+          "quote": "critical database bug that's been lurking since 2002"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The flaw allows code execution without credentials.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
+          "quote": "allows code execution without credentials"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "NHS England warned that exploitation of the flaw is likely.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "12db48c0a3aae75ad2a5262d25a5c5a7c197b16a",
+          "quote": "NHS England warns exploitation is likely"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,73 +1,84 @@
 {
   "cluster_id": "2026-12-17-18ca51",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-18T02:26:05Z",
-  "headline": "EU hits TikTok with record fine over addictive design",
-  "summary": "The European Commission fined TikTok under the Digital Services Act for failing to address the addictive impact of features like infinite scroll and autoplay, calling it a record penalty. TikTok says it disagrees and plans to appeal. Outlets report different amounts for the fine: some cite about $1.6 billion from a 1.91 billion euro figure, others round it to $2 billion.",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "EU fines TikTok record €1.9bn over 'addictive design'",
+  "summary": "The European Commission fined TikTok a record €1.91 billion for breaching the Digital Services Act over its \"addictive design,\" citing harm to minors and vulnerable adults from features like infinite scroll and autoplay. TikTok plans to appeal. Outlets convert the euro figure to roughly $2 billion, except The Verge, which reports about $1.6 billion.",
   "claims": [
     {
       "id": "c1",
-      "statement": "The European Commission fined TikTok under the Digital Services Act over its 'addictive design.'",
+      "statement": "The European Commission fined TikTok a record €1.91 billion for \"addictive design\" under the EU's Digital Services Act.",
       "sources": [
         {
-          "outlet": "wired",
-          "item_id": "1cb39447e662d6d8f1e408de3d663cbbe4098cb0",
-          "quote": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults."
+          "outlet": "theguardian",
+          "item_id": "6a383742a38d4db26d106382c65d1b9c0ffd6de4",
+          "quote": "fined TikTok a record €1.91bn (£1.59bn)"
         },
         {
-          "outlet": "techcrunch",
-          "item_id": "68b2281ef8dc9452fd85ccef0db18f152f629579",
-          "quote": "TikTok fined $2B by EU over harmful impact of its"
+          "outlet": "bleepingcomputer",
+          "item_id": "6183de788c54d1c264c27b4bdb4dc15f55c230ef",
+          "quote": "fined TikTok a record €1.91 billion (approximately $2 billion)"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "2ee5b77e099423a334a0d3444334057d55cfc205",
+          "quote": "fined €1.9bn and told to stop 'addictive features'"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "Several outlets describe the fine as a record for addictive-design violations under the DSA.",
+      "statement": "Several outlets report the fine's dollar equivalent as roughly $2 billion.",
       "sources": [
         {
-          "outlet": "theverge",
-          "item_id": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
-          "quote": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design"
+          "outlet": "engadget",
+          "item_id": "f7655a068da30dd48e9b872461fc9bac81120944",
+          "quote": "fined $2 billion by the EU"
         },
         {
-          "outlet": "arstechnica",
-          "item_id": "31d6cf965263295cda1e9c3af1f6921a521c2f04",
-          "quote": "TikTok fined $2 billion"
+          "outlet": "wired",
+          "item_id": "1cb39447e662d6d8f1e408de3d663cbbe4098cb0",
+          "quote": "Record $2 Billion Fine"
         },
         {
-          "outlet": "bleepingcomputer",
-          "item_id": "6183de788c54d1c264c27b4bdb4dc15f55c230ef",
-          "quote": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being."
+          "outlet": "techcrunch",
+          "item_id": "68b2281ef8dc9452fd85ccef0db18f152f629579",
+          "quote": "fined $2B by EU"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Regulators cited features like infinite scroll and autoplay leading to 'excessive and compulsive use.'",
+      "statement": "The fine stems from TikTok's breach of the EU's Digital Services Act, particularly regarding harm to minors and vulnerable adults.",
       "sources": [
         {
-          "outlet": "techcrunch",
-          "item_id": "68b2281ef8dc9452fd85ccef0db18f152f629579",
-          "quote": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday."
-        },
-        {
-          "outlet": "theverge",
-          "item_id": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
-          "quote": "features such as infinite scroll, autoplay, short videos, and personalised feeds"
+          "outlet": "wired",
+          "item_id": "1cb39447e662d6d8f1e408de3d663cbbe4098cb0",
+          "quote": "breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults"
         }
       ]
     },
     {
       "id": "c4",
-      "statement": "TikTok said it strongly disagrees and plans to appeal.",
+      "statement": "Regulators objected to features like infinite scrolling and autoplay that drive excessive and compulsive use.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "68b2281ef8dc9452fd85ccef0db18f152f629579",
+          "quote": "demanding changes to features such as infinite scrolling and autoplay"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "TikTok disagrees with the decision and plans to appeal.",
       "sources": [
         {
           "outlet": "bbc-technology",
           "item_id": "2ee5b77e099423a334a0d3444334057d55cfc205",
-          "quote": "The social media platform said it strongly disagreed with the decision and would be appealing."
+          "quote": "strongly disagreed with the decision and would be appealing"
         },
         {
           "outlet": "arstechnica",
@@ -75,34 +86,52 @@
           "quote": "TikTok plans to appeal the Digital Services Act ruling."
         }
       ]
+    },
+    {
+      "id": "c6",
+      "statement": "Ars Technica says this is the largest fine yet under the EU's tech law.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "31d6cf965263295cda1e9c3af1f6921a521c2f04",
+          "quote": "largest yet under strict EU tech law"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "The Guardian describes TikTok as Chinese-owned and likens its design to a \"slot machine\".",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "6a383742a38d4db26d106382c65d1b9c0ffd6de4",
+          "quote": "impact of ‘slot machine-like’ app"
+        }
+      ]
     }
   ],
   "discrepancies": [
     {
       "kind": "number",
-      "severity": "high",
+      "severity": "medium",
       "claim_ids": [
+        "c1",
         "c2"
       ],
-      "explanation": "Outlets report different amounts for the same EU fine: some convert the euro figure to about $1.6 billion, while others round it to $2 billion.",
+      "explanation": "Outlets disagree on the fine's dollar equivalent: most report roughly $2 billion for the €1.91bn fine, while The Verge reports about $1.6 billion.",
       "quotes": [
-        {
-          "outlet": "theverge",
-          "item_id": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
-          "quote": "TikTok has been fined €1.91 billion (about $1.6 billion)"
-        },
         {
           "outlet": "engadget",
           "item_id": "f7655a068da30dd48e9b872461fc9bac81120944",
-          "quote": "The EU has fined TikTok $2 billion for its addictive design."
+          "quote": "fined $2 billion by the EU"
         },
         {
-          "outlet": "bbc-technology",
-          "item_id": "2ee5b77e099423a334a0d3444334057d55cfc205",
-          "quote": "TikTok fined €1.9bn and told to stop"
+          "outlet": "theverge",
+          "item_id": "08f2e8ddc01e4357b14cb94b5519a16af1e2b751",
+          "quote": "fined €1.91 billion (about $1.6 billion)"
         }
       ]
     }
   ],
-  "agreement": "conflicting"
+  "agreement": "partial"
 }

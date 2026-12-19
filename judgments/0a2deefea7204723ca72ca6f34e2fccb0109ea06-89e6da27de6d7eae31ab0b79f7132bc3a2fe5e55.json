@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+  "item_id_b": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06-89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+  "reason": "A is a research explainer on NemesIIS ransomware attacks on IIS servers; B reports the State Department taking systems offline over a Windows flaw, different incidents.",
+  "same_story": false
+}

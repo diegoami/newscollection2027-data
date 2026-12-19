@@ -1,0 +1,24 @@
+{
+  "anchor": "6b561a800bd7ed78aff3fc19d738cdfce735fd99",
+  "id": "2026-12-17-890681",
+  "items": [
+    {
+      "item_id": "6b561a800bd7ed78aff3fc19d738cdfce735fd99",
+      "lede": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "outlet": "techcrunch",
+      "published": "2026-12-17T21:03:48Z",
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/"
+    },
+    {
+      "item_id": "bd3e74422fd5e28248d6b0fa789494c54e88ca0b",
+      "lede": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "outlet": "engadget",
+      "published": "2026-12-17T23:25:27Z",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

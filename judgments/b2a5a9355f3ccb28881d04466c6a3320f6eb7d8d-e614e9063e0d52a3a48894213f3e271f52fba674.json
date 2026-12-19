@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "b2a5a9355f3ccb28881d04466c6a3320f6eb7d8d",
+  "item_id_b": "e614e9063e0d52a3a48894213f3e271f52fba674",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "b2a5a9355f3ccb28881d04466c6a3320f6eb7d8d-e614e9063e0d52a3a48894213f3e271f52fba674",
+  "reason": "Both are year-end trend/opinion pieces on foldable phone adoption, not a report of one identifiable event.",
+  "same_story": false
+}

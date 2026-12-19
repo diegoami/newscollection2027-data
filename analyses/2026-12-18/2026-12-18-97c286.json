@@ -1,0 +1,72 @@
+{
+  "cluster_id": "2026-12-18-97c286",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "TP-Link Systems renames itself Arqorem in the US",
+  "summary": "TP-Link Systems has renamed itself Arqorem in the US amid a ban on foreign routers, alongside reaffirmed commitments to invest $1 billion in US research and development. The Verge frames the move neutrally as distancing from Chinese origins, while Tom's Hardware calls it a 'desperate effort' to skirt the router ban.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "TP-Link Systems renamed itself Arqorem in the US amid the US ban on foreign routers.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+          "quote": "changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "98353b615ad9db0ebb1a232ab0378b8c468d29d1",
+          "quote": "changes name to Arqorem in desperate effort to skirt US router ban"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "TP-Link said the rename accompanies reaffirmed commitments to invest $1 billion in US research and development.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+          "quote": "reaffirming existing commitments to invest $1 billion into US research and development"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Tom's Hardware frames the rename as the latest effort to appease US regulators.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "98353b615ad9db0ebb1a232ab0378b8c468d29d1",
+          "quote": "gets a rebrand to Arqorem in the latest effort to appease US regulators"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "Tom's Hardware frames the rename as a 'desperate effort' to 'skirt' the router ban, while The Verge describes it more neutrally as an attempt to distance the company from its Chinese origins.",
+      "quotes": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "98353b615ad9db0ebb1a232ab0378b8c468d29d1",
+          "quote": "desperate effort to skirt US router ban"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "c6b4a138bbca7c6d4b13912fbbf8befaab4cab06",
+          "quote": "in an attempt to distance itself from its Chinese origins"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "107786b0f1e0599df36596fb85dcf327731b1cbe",
+  "item_id_b": "cea58676729f957cb51aaca9810db39f1735a687",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "107786b0f1e0599df36596fb85dcf327731b1cbe-cea58676729f957cb51aaca9810db39f1735a687",
+  "reason": "A previews questions for Lutnick's testimony; B reports the Senate inviting Nvidia board members and counsel, different events.",
+  "same_story": false
+}

@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-16-ba7a6a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "Cisco warns of max-severity ASA, FTD firewall flaw under attack",
+  "summary": "Both outlets report Cisco warning of a maximum-severity (10.0-rated) remote code execution flaw in its Secure Firewall ASA and FTD software that is already being actively exploited, potentially letting attackers gain root and take complete control of affected devices.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Cisco warned of a maximum-severity remote code execution flaw in Secure Firewall ASA and FTD software being actively exploited.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b8d645fae3361806bc38f3c1ef4bfa3f36156d31",
+          "quote": "maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
+          "quote": "10.0-rated firewall flaw already under attack"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The flaw, tracked as CVE-2026-131524, could let attackers gain root access.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "e5b5ba882dacf750ab7a022eb0c2c2967e4f10f0",
+          "quote": "get root and run rampant"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Exploitation could let hackers take complete control of affected devices.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "b8d645fae3361806bc38f3c1ef4bfa3f36156d31",
+          "quote": "take complete control of affected devices"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

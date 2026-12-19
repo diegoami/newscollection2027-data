@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "8f368a1d38a4e7c961b57d71921c7f231eef61bb",
+  "item_id_b": "a6358384b6826f9e0896568a0c81d4a3b363b4b7",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "8f368a1d38a4e7c961b57d71921c7f231eef61bb-a6358384b6826f9e0896568a0c81d4a3b363b4b7",
+  "reason": "Same developing story: Gmail's 'Send as' deprecation announcement followed by Google's reversal of that plan.",
+  "same_story": true
+}

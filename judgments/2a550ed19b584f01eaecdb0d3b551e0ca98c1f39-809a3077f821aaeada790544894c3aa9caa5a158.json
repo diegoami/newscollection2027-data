@@ -1,0 +1,10 @@
+{
+  "backend": "claude_code",
+  "item_id_a": "2a550ed19b584f01eaecdb0d3b551e0ca98c1f39",
+  "item_id_b": "809a3077f821aaeada790544894c3aa9caa5a158",
+  "judged_at": "2026-12-19T02:07:36Z",
+  "model": "claude-sonnet-5",
+  "pair_id": "2a550ed19b584f01eaecdb0d3b551e0ca98c1f39-809a3077f821aaeada790544894c3aa9caa5a158",
+  "reason": "A reports Huawei's own bring-your-own-HBM policy; B reports Nvidia's separate decision to pause China shipments, a related but distinct event.",
+  "same_story": false
+}

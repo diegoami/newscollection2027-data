@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-18-897e85",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-19T02:30:00Z",
+  "headline": "Micron reports 366% revenue growth as memory prices surge",
+  "summary": "Both outlets report Micron's revenue grew 366% in its latest results, driven by rising memory prices. The Register notes Micron says DRAM supply will keep worsening and it has already sold out next year's HBM. Tom's Hardware adds the company reached an 86.7% gross margin, which it frames as bad news for AI buyers.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Micron reported 366% revenue growth in its latest financial results.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
+          "quote": "revenue grew 366 percent"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "166268ced393be4bf9f09f33ed4673a80682e7d2",
+          "quote": "revenue jump by 366 percent"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Micron said memory prices will keep rising and DRAM supply will worsen, having already sold out next year's HBM.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "551f0cbf1b113bc03dd9623f09cf5e644ab439f9",
+          "quote": "DRAM supply will get worse, and it’s sold next year’s HBM already"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Tom's Hardware reports Micron hit an 86.7% gross margin after a 621% jump driven by rising memory prices, which it frames as bad news for AI buyers.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "166268ced393be4bf9f09f33ed4673a80682e7d2",
+          "quote": "eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "166268ced393be4bf9f09f33ed4673a80682e7d2",
+          "quote": "it doesn't sound like it's good news for AI buyers"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
