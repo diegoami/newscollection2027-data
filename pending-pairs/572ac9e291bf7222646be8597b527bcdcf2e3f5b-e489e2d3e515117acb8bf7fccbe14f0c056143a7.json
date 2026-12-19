@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "572ac9e291bf7222646be8597b527bcdcf2e3f5b",
+    "lede": "Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.",
+    "outlet": "tomshardware",
+    "published": "2026-12-19T15:50:00Z",
+    "title": "Nvidia\u2019s new rules force AI clouds to track who really rents their AI GPUs",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays"
+  },
+  "b": {
+    "item_id": "e489e2d3e515117acb8bf7fccbe14f0c056143a7",
+    "lede": "Generated Computers\u2019 open-source GCPU runs AI agents, their tools, and their files inside an Nvidia GPU instead of on the CPU.",
+    "outlet": "tomshardware",
+    "published": "2026-12-16T15:00:00Z",
+    "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/developers-build-an-open-source-os-that-runs-ai-agents-inside-an-nvidia-gpu-gcpu-ditches-cpu-round-trips-to-run-bash-git-and-python-in-vram-claims-sandboxes-130x-faster-than-on-a-cpu"
+  },
+  "score": 0.654332
+}
