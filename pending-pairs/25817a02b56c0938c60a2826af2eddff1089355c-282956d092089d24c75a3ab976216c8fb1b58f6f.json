@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "25817a02b56c0938c60a2826af2eddff1089355c",
+    "lede": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T01:34:34Z",
+    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
+  "b": {
+    "item_id": "282956d092089d24c75a3ab976216c8fb1b58f6f",
+    "lede": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks As December rolls on, the arrival each day of the now-familiar \u201cwe are informing you we have been the victim of a cyber-attack and your information",
+    "outlet": "theguardian",
+    "published": "2026-12-20T02:27:23Z",
+    "title": "Australia\u2019s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+    "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"
+  },
+  "score": 0.585533
+}
