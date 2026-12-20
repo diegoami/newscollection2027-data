@@ -1,0 +1,49 @@
+{
+  "cluster_id": "2026-12-16-b440e4",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-20T02:09:02Z",
+  "headline": "LG TV firmware found referencing review site RTINGS's benchmark tests",
+  "summary": "LG's TV firmware was found to contain references to review site RTINGS and its measurement tests. One report says firmware from several manufacturers, including Samsung, Hisense, TCL and LG, contained similar references, while another focuses only on LG. The two texts also differ on whether this reflects deliberate benchmark tuning or an innocuous artifact.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "LG's TV firmware contains references to the review site RTINGS and its measurement tests.",
+      "sources": [
+        {"outlet": "arstechnica", "item_id": "97685013c54ce2b8e3cb8859bad3ba3aa7256963", "quote": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\""},
+        {"outlet": "theverge", "item_id": "38918de659b28a16d6f8503f956c222331e6caa6", "quote": "multiple instances of Rtings' name alongside references to its measurement tests"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Firmware from TV makers other than LG, including Samsung, Hisense and TCL, also contained references to Rtings.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "38918de659b28a16d6f8503f956c222331e6caa6", "quote": "firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "explanation": "One outlet reports the Rtings references appeared in multiple manufacturers' firmware, while the other's text discusses only LG.",
+      "claim_ids": ["c2"],
+      "quotes": [
+        {"outlet": "theverge", "item_id": "38918de659b28a16d6f8503f956c222331e6caa6", "quote": "firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG"},
+        {"outlet": "arstechnica", "item_id": "97685013c54ce2b8e3cb8859bad3ba3aa7256963", "quote": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\""}
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "One outlet frames the firmware references as tuning for the review site rather than real content, the other frames it as apparent cheating.",
+      "claim_ids": ["c1"],
+      "quotes": [
+        {"outlet": "arstechnica", "item_id": "97685013c54ce2b8e3cb8859bad3ba3aa7256963", "quote": "LG TV firmware suggests performance tuned for reviews site, not real-life content"},
+        {"outlet": "theverge", "item_id": "38918de659b28a16d6f8503f956c222331e6caa6", "quote": "It sure looks like LG tried to cheat on TV benchmarks earlier this year"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

@@ -1,0 +1,53 @@
+{
+  "cluster_id": "2026-12-18-513766",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-20T02:09:02Z",
+  "headline": "Soldier gets split verdict in Polymarket Maduro bet case",
+  "summary": "A US Army Special Forces soldier who won more than $400,000 betting on Polymarket about Nicolas Maduro's capture received a split verdict. One outlet reports he was convicted of wire fraud, another that he was acquitted of insider trading charges.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A US Army Special Forces soldier won more than $400,000 betting on Polymarket related to Nicolas Maduro's capture.",
+      "sources": [
+        {"outlet": "wired", "item_id": "c6e2a6e081737f4503c15a03c30fdeabcf1de2d4", "quote": "a special forces soldier who made more than $400,000 betting on Nicol\u00e1s Maduro\u2019s capture"},
+        {"outlet": "engadget", "item_id": "b962ba61e3ee7ac8328b2866dde4cc7a2aed6b27", "quote": "US soldier who won $400,000 on Polymarket from Maduro bet"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The soldier was convicted of wire fraud.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "b962ba61e3ee7ac8328b2866dde4cc7a2aed6b27", "quote": "convicted of wire fraud"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The soldier was acquitted of insider trading charges.",
+      "sources": [
+        {"outlet": "wired", "item_id": "c6e2a6e081737f4503c15a03c30fdeabcf1de2d4", "quote": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The soldier was personally involved in the operation to raid Maduro's home.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "b962ba61e3ee7ac8328b2866dde4cc7a2aed6b27", "quote": "The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicol\u00e1s Maduro."}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "explanation": "One outlet frames the outcome as a conviction for wire fraud, the other as an acquittal on insider trading charges, each naming only one count of the same split verdict.",
+      "claim_ids": ["c2", "c3"],
+      "quotes": [
+        {"outlet": "engadget", "item_id": "b962ba61e3ee7ac8328b2866dde4cc7a2aed6b27", "quote": "convicted of wire fraud"},
+        {"outlet": "wired", "item_id": "c6e2a6e081737f4503c15a03c30fdeabcf1de2d4", "quote": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

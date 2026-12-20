@@ -1,0 +1,24 @@
+{
+  "anchor": "97685013c54ce2b8e3cb8859bad3ba3aa7256963",
+  "id": "2026-12-16-b440e4",
+  "items": [
+    {
+      "item_id": "97685013c54ce2b8e3cb8859bad3ba3aa7256963",
+      "lede": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+      "outlet": "arstechnica",
+      "published": "2026-12-16T19:46:55Z",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/"
+    },
+    {
+      "item_id": "38918de659b28a16d6f8503f956c222331e6caa6",
+      "lede": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-19T14:00:00Z",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
