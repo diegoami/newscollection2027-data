@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
+    "lede": "\u2018Software maintainers\u2019 worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible \u2013 but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing",
+    "outlet": "theguardian",
+    "published": "2026-12-20T14:00:07Z",
+    "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
+  },
+  "b": {
+    "item_id": "89e6da27de6d7eae31ab0b79f7132bc3a2fe5e55",
+    "lede": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+    "outlet": "arstechnica",
+    "published": "2026-12-18T20:48:59Z",
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+  },
+  "score": 0.5703
+}

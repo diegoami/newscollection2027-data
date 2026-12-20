@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0a2deefea7204723ca72ca6f34e2fccb0109ea06",
+    "lede": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-17T15:01:11Z",
+    "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+    "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/"
+  },
+  "b": {
+    "item_id": "58dc13e8be4e789a8b045223e5325ac062ea5b04",
+    "lede": "\u2018Software maintainers\u2019 worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports . These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible \u2013 but, in the end, nonsense. In cybersecurity, maintainers play an important role reviewing",
+    "outlet": "theguardian",
+    "published": "2026-12-20T14:00:07Z",
+    "title": "As AI upends cybersecurity, \u2018bug bounty\u2019 hunters navigate a rapidly changing industry",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
+  },
+  "score": 0.629479
+}
