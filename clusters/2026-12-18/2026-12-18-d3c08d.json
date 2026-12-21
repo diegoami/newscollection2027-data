@@ -1,0 +1,24 @@
+{
+  "anchor": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc",
+  "id": "2026-12-18-d3c08d",
+  "items": [
+    {
+      "item_id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc",
+      "lede": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "outlet": "techcrunch",
+      "published": "2026-12-18T22:19:44Z",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "item_id": "2763a6accb0b97fd5845986c32365bce44cfaa6b",
+      "lede": "Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results. EFF hopes that its browser extension will encourage Google to extend its native opt-out option to all users \u2014 the opt-out option, developed as part of an FTC settlement, can only",
+      "outlet": "tomshardware",
+      "published": "2026-12-20T15:45:00Z",
+      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

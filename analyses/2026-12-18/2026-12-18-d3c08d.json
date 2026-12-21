@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-18-d3c08d",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-21T02:09:00Z",
+  "headline": "EFF launches browser extension removing AI overviews from search",
+  "summary": "The EFF released a free browser extension that strips AI-generated overviews from Google and Bing search results, and is pressing Google to extend its existing opt-out option to all users rather than a limited group.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "EFF released a free browser extension that removes AI-generated overviews from Google and Bing search results.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc", "quote": "launches an AI-removing extension"},
+        {"outlet": "tomshardware", "item_id": "2763a6accb0b97fd5845986c32365bce44cfaa6b", "quote": "EFF blocks Google Search AI overviews"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "EFF wants Google to extend the ability to turn off AI in Search to all users.",
+      "sources": [
+        {"outlet": "techcrunch", "item_id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc", "quote": "EFF calls on Google to let everyone turn off AI in Search"},
+        {"outlet": "tomshardware", "item_id": "2763a6accb0b97fd5845986c32365bce44cfaa6b", "quote": "EFF hopes that its browser extension will encourage Google to extend its native opt-out option to all users"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": ["c2"],
+      "explanation": "Tom's Hardware attributes Google's existing opt-out option to an FTC settlement, a detail TechCrunch's text does not mention.",
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "2763a6accb0b97fd5845986c32365bce44cfaa6b", "quote": "the opt-out option, developed as part of an FTC settlement"},
+        {"outlet": "techcrunch", "item_id": "0c9d9d2aa4c8f6c783da3a8890977e1099702acc", "quote": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}
