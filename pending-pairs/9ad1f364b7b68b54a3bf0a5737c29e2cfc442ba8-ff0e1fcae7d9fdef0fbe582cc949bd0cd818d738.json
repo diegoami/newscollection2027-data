@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9ad1f364b7b68b54a3bf0a5737c29e2cfc442ba8",
+    "lede": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T11:00:00Z",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+  },
+  "b": {
+    "item_id": "ff0e1fcae7d9fdef0fbe582cc949bd0cd818d738",
+    "lede": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-21T14:53:39Z",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
+  },
+  "score": 0.729049
+}

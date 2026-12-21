@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "9ad1f364b7b68b54a3bf0a5737c29e2cfc442ba8",
+    "lede": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T11:00:00Z",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+  },
+  "b": {
+    "item_id": "9ba978cd7e71d5855b35aa5c22cdeb22fc112e15",
+    "lede": "OpenAI\u2019s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+    "outlet": "techcrunch",
+    "published": "2026-12-21T16:42:11Z",
+    "title": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+  },
+  "score": 0.625151
+}

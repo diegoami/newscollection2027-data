@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "7bc36d9fc6b69f9546aa26c3c1d2352344feea55",
+    "lede": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T15:26:55Z",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+  },
+  "b": {
+    "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+    "lede": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T17:22:16Z",
+    "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  },
+  "score": 0.779446
+}

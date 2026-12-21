@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "39d1831bb6f12f2dac40bd5e4d2a98bf32bc2d39",
+    "lede": "New Turntag malware affects industrial operations with internet-exposed controllers without needing passwords or authorization.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T12:50:00Z",
+    "title": "New 'low-sophistication' industrial malware attacks 100 US water utilities",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/new-low-sophistication-industrial-malware-attacks-100-us-water-utilities-nearly-undetectable-turntag-malware-uses-a-total-of-400-lines-of-code-to-attack-industrial-control-systems-exposed-to-the-internet"
+  },
+  "b": {
+    "item_id": "6e2189de4b3e3205e234df9df6250795cae5924f",
+    "lede": "Turntag is the tenth known strain of ICS malware",
+    "outlet": "theregister",
+    "published": "2026-12-19T10:39:00Z",
+    "title": "Never-before-seen cyberweapon used in US water system attacks",
+    "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
+  },
+  "score": 0.587809
+}

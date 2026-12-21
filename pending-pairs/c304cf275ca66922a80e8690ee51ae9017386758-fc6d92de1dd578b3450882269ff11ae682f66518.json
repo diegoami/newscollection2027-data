@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "c304cf275ca66922a80e8690ee51ae9017386758",
+    "lede": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+    "outlet": "techcrunch",
+    "published": "2026-12-21T14:56:40Z",
+    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers\u2019 data",
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+  },
+  "b": {
+    "item_id": "fc6d92de1dd578b3450882269ff11ae682f66518",
+    "lede": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestl\u00e9 stole the email addresses and other personal information of more than 1 million accounts. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T12:56:24Z",
+    "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+  },
+  "score": 0.618733
+}

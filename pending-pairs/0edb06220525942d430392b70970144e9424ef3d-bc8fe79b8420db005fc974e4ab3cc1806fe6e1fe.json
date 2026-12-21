@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0edb06220525942d430392b70970144e9424ef3d",
+    "lede": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
+    "outlet": "theregister",
+    "published": "2026-12-18T09:30:00Z",
+    "title": "Blue Badge holders' personal details exposed in parking supplier breach",
+    "url": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
+  },
+  "b": {
+    "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+    "lede": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T17:22:16Z",
+    "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  },
+  "score": 0.63193
+}

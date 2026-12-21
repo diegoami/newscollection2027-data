@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "09b9481402e6d226d5991fb1e3b0887c79cd37b1",
+    "lede": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
+    "outlet": "tomshardware",
+    "published": "2026-12-20T12:50:00Z",
+    "title": "AMD runs DeepSeek\u2019s 763-billion-parameter AI model on a single 192GB Ryzen chip",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter"
+  },
+  "b": {
+    "item_id": "5dda4e210b35c462479d760d62bfbca4636b2796",
+    "lede": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T15:10:00Z",
+    "title": "Open-source AI engine squeezes DeepSeek\u2019s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
+  },
+  "score": 0.731371
+}

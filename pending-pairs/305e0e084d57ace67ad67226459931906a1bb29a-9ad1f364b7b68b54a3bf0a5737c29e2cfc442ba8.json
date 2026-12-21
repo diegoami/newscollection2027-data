@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "305e0e084d57ace67ad67226459931906a1bb29a",
+    "lede": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T02:03:04Z",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
+  "b": {
+    "item_id": "9ad1f364b7b68b54a3bf0a5737c29e2cfc442ba8",
+    "lede": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T11:00:00Z",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+  },
+  "score": 0.67094
+}

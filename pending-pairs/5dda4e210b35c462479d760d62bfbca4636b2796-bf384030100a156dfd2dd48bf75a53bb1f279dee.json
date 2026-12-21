@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5dda4e210b35c462479d760d62bfbca4636b2796",
+    "lede": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T15:10:00Z",
+    "title": "Open-source AI engine squeezes DeepSeek\u2019s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram"
+  },
+  "b": {
+    "item_id": "bf384030100a156dfd2dd48bf75a53bb1f279dee",
+    "lede": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
+    "outlet": "tomshardware",
+    "published": "2026-12-18T11:30:00Z",
+    "title": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds"
+  },
+  "score": 0.578909
+}

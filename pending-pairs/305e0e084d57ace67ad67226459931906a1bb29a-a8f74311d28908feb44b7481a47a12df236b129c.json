@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "305e0e084d57ace67ad67226459931906a1bb29a",
+    "lede": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T02:03:04Z",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a \u2018daughter\u2019 and wrote poetry",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+  },
+  "b": {
+    "item_id": "a8f74311d28908feb44b7481a47a12df236b129c",
+    "lede": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group \u201cwedding\u201d. The strange communal behaviour by a team of AI agents was spotted on",
+    "outlet": "theguardian",
+    "published": "2026-12-21T12:35:50Z",
+    "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry",
+    "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
+  },
+  "score": 0.640115
+}

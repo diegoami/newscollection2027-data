@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0de9f56f3e2b7b1bd67b9c25cdb00724d546e8d7",
+    "lede": "OpenAI has detailed how AI agents can run complex chains of exploit tests in a single agentic run on its GPT-6 Cyber AI model.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T17:02:09Z",
+    "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further"
+  },
+  "b": {
+    "item_id": "9ad1f364b7b68b54a3bf0a5737c29e2cfc442ba8",
+    "lede": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T11:00:00Z",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+  },
+  "score": 0.622371
+}
