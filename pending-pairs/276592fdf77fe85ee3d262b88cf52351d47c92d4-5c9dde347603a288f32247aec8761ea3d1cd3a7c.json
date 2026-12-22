@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "276592fdf77fe85ee3d262b88cf52351d47c92d4",
+    "lede": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+    "outlet": "theregister",
+    "published": "2026-12-22T11:26:00Z",
+    "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+    "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+  },
+  "b": {
+    "item_id": "5c9dde347603a288f32247aec8761ea3d1cd3a7c",
+    "lede": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-22T11:11:31Z",
+    "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+  },
+  "score": 0.650387
+}

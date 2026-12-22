@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3503e12e8f4141372f7767f6ab4e3f4d415f1be6",
+    "lede": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
+    "outlet": "tomshardware",
+    "published": "2026-12-22T15:40:00Z",
+    "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
+    "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
+  },
+  "b": {
+    "item_id": "a741b67ff93d3c446687fcc58f44fccd78913f97",
+    "lede": "Linus Torvalds has released the new, extra-large Linux 7.4 kernel. Now he wants maintainers to take the holidays off.",
+    "outlet": "zdnet",
+    "published": "2026-12-21T13:35:56Z",
+    "title": "Happy Linux 7.4 release to all who celebrate: What\u2019s inside",
+    "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds/"
+  },
+  "score": 0.603851
+}

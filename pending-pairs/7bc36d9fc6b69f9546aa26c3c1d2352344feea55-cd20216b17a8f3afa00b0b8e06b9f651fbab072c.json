@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "7bc36d9fc6b69f9546aa26c3c1d2352344feea55",
+    "lede": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T15:26:55Z",
+    "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+  },
+  "b": {
+    "item_id": "cd20216b17a8f3afa00b0b8e06b9f651fbab072c",
+    "lede": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-22T15:36:47Z",
+    "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+    "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+  },
+  "score": 0.57419
+}
