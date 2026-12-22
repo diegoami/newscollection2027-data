@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-18-4d7583",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "Google DeepMind researcher resigns over AI pacing concerns",
+  "summary": "Interpretability researcher Neel Nanda resigned from Google DeepMind, warning that the AI industry is advancing too fast and calling for development to slow down, with one report citing a call for government intervention.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Neel Nanda resigned from Google DeepMind.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+          "quote": "I’m resigning from Google DeepMind."
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "26f65af84593b239d620c452678f115ccff9f42b",
+          "quote": "Neel Nanda resigned"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Nanda is calling for a slowdown in frontier AI development over safety concerns.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "1f345144a9e4abed9294fdf9de19c5c843dd4989",
+          "quote": "We must slow AI development – now"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "26f65af84593b239d620c452678f115ccff9f42b",
+          "quote": "calling for government intervention to slow frontier AI development"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

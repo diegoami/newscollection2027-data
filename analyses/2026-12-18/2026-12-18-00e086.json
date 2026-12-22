@@ -1,0 +1,29 @@
+{
+  "cluster_id": "2026-12-18-00e086",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "Payment card skimmer attacks hit over 100 ecommerce sites",
+  "summary": "Reports describe a resurgence of payment card skimming attacks, with more than 100 ecommerce sites compromised in recent weeks. Coverage describes the attacks as stealthier and harder to detect than earlier skimmer campaigns.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "More than 100 ecommerce sites were infected by skimmers in recent weeks.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "e54c613aa544f1952ebea8baabe5bfbca2c9ba4f",
+          "quote": "more than 100 sites have been infected in recent weeks"
+        },
+        {
+          "outlet": "wired",
+          "item_id": "658acd41a98232a75d9e789332b4cab1ba33ad5d",
+          "quote": "more than 100 sites have been infected in recent weeks"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

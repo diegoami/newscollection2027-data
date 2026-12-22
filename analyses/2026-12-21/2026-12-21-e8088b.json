@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-21-e8088b",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "Xbox and Skydance to adapt Halo and Warcraft",
+  "summary": "Xbox and Skydance expanded their partnership to adapt Halo as a feature film and Warcraft as a TV series, with Skydance also known for its Minecraft and Call of Duty film adaptations.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Xbox and Skydance are adapting Halo into a movie and Warcraft into a TV series.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "61df2e8c61f18d3432b57a4eb15ce60c7070be44",
+          "quote": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "ec23082e26ed2bd6fb0f40ab441bf105e611e80b",
+          "quote": "Xbox is making a Halo movie and Warcraft TV show with the help of Skydance"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Skydance previously worked on the Minecraft and Call of Duty films.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "ec23082e26ed2bd6fb0f40ab441bf105e611e80b",
+          "quote": "which is behind the Minecraft and Call of Duty films"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

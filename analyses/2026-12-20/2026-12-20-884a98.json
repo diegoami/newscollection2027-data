@@ -1,0 +1,96 @@
+{
+  "cluster_id": "2026-12-20-884a98",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "US Senate passes bill tightening AI chip export controls",
+  "summary": "The US Senate passed legislation tightening export controls on advanced chips amid concerns about China's access to the technology. Reports differ on what prompted the bill, with one tying it to a scandal involving Nvidia, and on the chamber's margin of passage.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The US Senate passed a bill restricting exports of advanced chips over China concerns.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+          "quote": "US Senate passes new chip export controls"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "fcedd58368ca1f5eb44272e237e933d27d8e0af0",
+          "quote": "The US Senate passed export-control legislation early"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "dfcfb601ec1cb6af666a4af34fcd149151f45cab",
+          "quote": "U.S. Senate passes overnight chip export control package targeting China"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "16674c17cfaf17de0dbaf7e2c5f7a9cb581ddf5b",
+          "quote": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The bill next goes to the House of Representatives.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+          "quote": "The House could take up the bill on Monday."
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "fcedd58368ca1f5eb44272e237e933d27d8e0af0",
+          "quote": "Lawmakers send legislation to House"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "attribution",
+      "severity": "medium",
+      "explanation": "theguardian ties the bill's passage to a scandal engulfing Nvidia and its CEO, a motive the other outlets' texts do not mention.",
+      "claim_ids": [
+        "c1"
+      ],
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "fcedd58368ca1f5eb44272e237e933d27d8e0af0",
+          "quote": "as a scandal engulfs chipmaker Nvidia and its CEO"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "16674c17cfaf17de0dbaf7e2c5f7a9cb581ddf5b",
+          "quote": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA."
+        }
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "engadget describes the vote as unanimous while the other outlets' texts do not characterize the margin.",
+      "claim_ids": [
+        "c1"
+      ],
+      "quotes": [
+        {
+          "outlet": "engadget",
+          "item_id": "16674c17cfaf17de0dbaf7e2c5f7a9cb581ddf5b",
+          "quote": "Senate unanimously passes bill to curb AI chip exports"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "dfcfb601ec1cb6af666a4af34fcd149151f45cab",
+          "quote": "It seems that Congress is taking AI chip export controls in its own hands."
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

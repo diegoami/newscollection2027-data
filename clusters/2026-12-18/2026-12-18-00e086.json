@@ -1,0 +1,24 @@
+{
+  "anchor": "e54c613aa544f1952ebea8baabe5bfbca2c9ba4f",
+  "id": "2026-12-18-00e086",
+  "items": [
+    {
+      "item_id": "e54c613aa544f1952ebea8baabe5bfbca2c9ba4f",
+      "lede": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "outlet": "arstechnica",
+      "published": "2026-12-18T17:23:52Z",
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/"
+    },
+    {
+      "item_id": "658acd41a98232a75d9e789332b4cab1ba33ad5d",
+      "lede": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "outlet": "wired",
+      "published": "2026-12-21T11:00:00Z",
+      "title": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "url": "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

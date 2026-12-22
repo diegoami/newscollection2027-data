@@ -1,0 +1,40 @@
+{
+  "anchor": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+  "id": "2026-12-20-884a98",
+  "items": [
+    {
+      "item_id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+      "lede": "The House could take up the bill on Monday.",
+      "outlet": "techcrunch",
+      "published": "2026-12-20T21:05:06Z",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "item_id": "fcedd58368ca1f5eb44272e237e933d27d8e0af0",
+      "lede": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early \u2060on Sunday after pressure mounted on \u200blawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill \u2013 which is expected to be",
+      "outlet": "theguardian",
+      "published": "2026-12-21T00:19:42Z",
+      "title": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    },
+    {
+      "item_id": "dfcfb601ec1cb6af666a4af34fcd149151f45cab",
+      "lede": "It seems that Congress is taking AI chip export controls in its own hands.",
+      "outlet": "tomshardware",
+      "published": "2026-12-21T11:20:00Z",
+      "title": "U.S. Senate passes overnight chip export control package targeting China",
+      "url": "https://www.tomshardware.com/tech-industry/policy/u-s-senate-passes-overnight-chip-export-control-package-targeting-china-five-act-measure-aims-to-block-nvidia-blackwell-gpus-restrict-chipmaking-tool-servicing-and-add-chip-tracking"
+    },
+    {
+      "item_id": "16674c17cfaf17de0dbaf7e2c5f7a9cb581ddf5b",
+      "lede": "Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.",
+      "outlet": "engadget",
+      "published": "2026-12-21T12:34:08Z",
+      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

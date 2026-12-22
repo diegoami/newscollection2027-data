@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-21-72c36e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "OpenAI launches Voyager partner program for GPT-Ada",
+  "summary": "OpenAI launched a program called Voyager giving select partner companies early access to its unreleased GPT-Ada model, with reported applications spanning chip design, game development and robotics.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI launched a program called Voyager giving select companies access to GPT-Ada.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "ab97bfb2efbc88ff8b334a0b644bdb11c8243bb6",
+          "quote": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada."
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "0709c648c56e5159ff659b212398c169a91edcc8",
+          "quote": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "0e03dd1187b3ee6fe8c1a5aa9d08c8d505764497",
+          "quote": "OpenAI's new Voyager program unlocks the GPT-Ada AI model for select partners"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "GPT-Ada has applications including chip design, game development and robotics.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "0e03dd1187b3ee6fe8c1a5aa9d08c8d505764497",
+          "quote": "which has applications in chip design, game development, robotics, and more"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,24 @@
+{
+  "anchor": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
+  "id": "2026-12-21-257bbc",
+  "items": [
+    {
+      "item_id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
+      "lede": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-21T19:00:00Z",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+    },
+    {
+      "item_id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
+      "lede": "Pricing will remain the same for both models.",
+      "outlet": "techcrunch",
+      "published": "2026-12-21T19:30:00Z",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

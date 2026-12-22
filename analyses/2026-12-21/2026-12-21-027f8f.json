@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-21-027f8f",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "AT&T to pay $59M over two data breaches",
+  "summary": "US state attorneys general secured a settlement from AT&T worth $59 million over two 2024 data breaches that exposed millions of customers' data, resolving allegations the company failed to protect that data.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "AT&T will pay a settlement following two data breaches that exposed customer data.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c304cf275ca66922a80e8690ee51ae9017386758",
+          "quote": "43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "2f234f5e40a3153e05c3601c997d76f6cb2dbd62",
+          "quote": "AT&T will pay out millions of dollars following two massive data breaches"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The settlement amount is $59 million.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "c304cf275ca66922a80e8690ee51ae9017386758",
+          "quote": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The settlement resolves allegations that AT&T failed to protect customer data.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "2f234f5e40a3153e05c3601c997d76f6cb2dbd62",
+          "quote": "This is to settle allegations that the company failed to protect customer data."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

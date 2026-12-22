@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-18-3532fc",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "OpenAI expands Skydive voice control beyond Pro plans",
+  "summary": "OpenAI widened access to its Skydive voice-control feature beyond Pro-tier ChatGPT plans and brought it to the Windows desktop app, with one report noting the expanded free access is limited and set to end in early January.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "OpenAI opened Skydive access to ChatGPT plans below the Pro tier.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "2fe628f83eba969fa66464b849053e1454add39a",
+          "quote": "opening up Skydive access to more affordable ChatGPT plans"
+        },
+        {
+          "outlet": "zdnet",
+          "item_id": "8d10cc760f20d5585cf647c7edaea73628aaddc0",
+          "quote": "ChatGPT Plus and Business Standard users can sample Skydive for free"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Skydive voice control is now available on the ChatGPT desktop app for Windows.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "2fe628f83eba969fa66464b849053e1454add39a",
+          "quote": "it's now available on the ChatGPT desktop app for Windows"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "explanation": "zdnet specifies the free access ends in early January, a detail absent from theverge's account.",
+      "claim_ids": [
+        "c1"
+      ],
+      "quotes": [
+        {
+          "outlet": "zdnet",
+          "item_id": "8d10cc760f20d5585cf647c7edaea73628aaddc0",
+          "quote": "access is limited and ends in early January"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "2fe628f83eba969fa66464b849053e1454add39a",
+          "quote": "at least temporarily"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

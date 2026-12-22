@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-21-f517bf",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-22T02:08:00Z",
+  "headline": "Coinbase customer ID data exposed via vendor breach",
+  "summary": "Coinbase disclosed that attackers who breached identity-verification vendor AU10TIX stole customers' KYC verification data, including names, birth dates and government ID numbers, raising concerns about impersonation and phishing.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Coinbase customers' identity-verification data was exposed through a breach of vendor AU10TIX.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "7bc36d9fc6b69f9546aa26c3c1d2352344feea55",
+          "quote": "attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+          "quote": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The exposed data includes names, birth dates and government ID numbers.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+          "quote": "including names, birth dates, and government ID numbers"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Coinbase warned the data could be used for impersonation or more convincing phishing.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+          "quote": "the exposed data could be used to impersonate customers or send more convincing phishing messages"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
