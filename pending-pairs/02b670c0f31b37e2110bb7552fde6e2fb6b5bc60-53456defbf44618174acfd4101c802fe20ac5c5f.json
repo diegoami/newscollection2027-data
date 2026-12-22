@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "02b670c0f31b37e2110bb7552fde6e2fb6b5bc60",
+    "lede": "AMD\u2019s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T14:40:00Z",
+    "title": "AMD\u2019s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
+  },
+  "b": {
+    "item_id": "53456defbf44618174acfd4101c802fe20ac5c5f",
+    "lede": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T21:42:20Z",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+  },
+  "score": 0.601945
+}

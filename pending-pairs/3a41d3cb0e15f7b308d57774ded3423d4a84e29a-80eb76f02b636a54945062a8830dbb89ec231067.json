@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3a41d3cb0e15f7b308d57774ded3423d4a84e29a",
+    "lede": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-18T09:16:32Z",
+    "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+  },
+  "b": {
+    "item_id": "80eb76f02b636a54945062a8830dbb89ec231067",
+    "lede": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+    "outlet": "engadget",
+    "published": "2026-12-21T23:14:35Z",
+    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/"
+  },
+  "score": 0.588907
+}

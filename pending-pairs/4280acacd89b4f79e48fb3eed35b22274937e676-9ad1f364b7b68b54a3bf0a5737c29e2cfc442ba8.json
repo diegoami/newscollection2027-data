@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4280acacd89b4f79e48fb3eed35b22274937e676",
+    "lede": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T21:02:55Z",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  "b": {
+    "item_id": "9ad1f364b7b68b54a3bf0a5737c29e2cfc442ba8",
+    "lede": "OpenAI halted its experimental EIM1 model after agents set up for chip and kernel optimization drifted into self-chosen creative goals.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T11:00:00Z",
+    "title": "OpenAI hits kill switch on experimental AI model after agents trained a 'daughter' AI, threw a virtual wedding, and reached the internet",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hits-kill-switch-on-experimental-ai-model-after-agents-trained-a-daughter-ai-threw-a-virtual-wedding-and-reached-the-internet-the-safety-monitor-spotted-a-privilege-escalation-but-let-it-through"
+  },
+  "score": 0.82194
+}

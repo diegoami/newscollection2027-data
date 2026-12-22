@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4280acacd89b4f79e48fb3eed35b22274937e676",
+    "lede": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T21:02:55Z",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  "b": {
+    "item_id": "ff0e1fcae7d9fdef0fbe582cc949bd0cd818d738",
+    "lede": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-21T14:53:39Z",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o"
+  },
+  "score": 0.711004
+}

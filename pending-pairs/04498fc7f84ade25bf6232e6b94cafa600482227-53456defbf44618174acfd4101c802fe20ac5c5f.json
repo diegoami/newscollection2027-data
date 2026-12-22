@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "04498fc7f84ade25bf6232e6b94cafa600482227",
+    "lede": "A Valve developer working on AMD drivers has released an update allowing old, low-VRAM GPUs to make better use of their limited resources.",
+    "outlet": "tomshardware",
+    "published": "2026-12-18T21:30:00Z",
+    "title": "15-year-old AMD GPUs get a Vulkan update thanks to a lone Valve developer",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/15-year-old-amd-gpus-get-a-vulkan-update-thanks-to-a-lone-valve-developer-select-radeon-hd-7000-and-rx-200-gpus-make-better-use-of-limited-vram-and-get-a-cache-sync-bug-fix"
+  },
+  "b": {
+    "item_id": "53456defbf44618174acfd4101c802fe20ac5c5f",
+    "lede": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T21:42:20Z",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
+  },
+  "score": 0.608741
+}

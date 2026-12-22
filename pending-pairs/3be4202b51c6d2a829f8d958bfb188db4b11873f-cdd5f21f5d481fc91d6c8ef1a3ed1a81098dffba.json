@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3be4202b51c6d2a829f8d958bfb188db4b11873f",
+    "lede": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T11:38:02Z",
+    "title": "European railway operator Eurostar discloses data breach",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+  },
+  "b": {
+    "item_id": "cdd5f21f5d481fc91d6c8ef1a3ed1a81098dffba",
+    "lede": "Rail operator warns customer and booking details may have been exposed in third-party software compromise",
+    "outlet": "theregister",
+    "published": "2026-12-21T12:32:00Z",
+    "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895"
+  },
+  "score": 0.664195
+}

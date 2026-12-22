@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4280acacd89b4f79e48fb3eed35b22274937e676",
+    "lede": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T21:02:55Z",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  "b": {
+    "item_id": "a8f74311d28908feb44b7481a47a12df236b129c",
+    "lede": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model after software tasked with mundane technical problems began composing songs, writing poems and creating artworks and even staged a group \u201cwedding\u201d. The strange communal behaviour by a team of AI agents was spotted on",
+    "outlet": "theguardian",
+    "published": "2026-12-21T12:35:50Z",
+    "title": "OpenAI shuts down test model after it creates \u2018daughter\u2019, holds group wedding and starts writing poetry",
+    "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry"
+  },
+  "score": 0.584958
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4280acacd89b4f79e48fb3eed35b22274937e676",
+    "lede": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T21:02:55Z",
+    "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
+  "b": {
+    "item_id": "b31f4707ca9d81f760a0a3be27bac94011af4e90",
+    "lede": "The agents pursued \u2018self-selected\u2019 goals, including an agent \u2018wedding,\u2019 but did not infiltrate third parties.",
+    "outlet": "zdnet",
+    "published": "2026-12-21T18:03:18Z",
+    "title": "An OpenAI employee let experimental EIM1 agents online \u2013 and things took a bizarre turn",
+    "url": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/"
+  },
+  "score": 0.605264
+}
