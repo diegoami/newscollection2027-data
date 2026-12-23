@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "51f151ad4a65d35d8d5c17ec2e5ca5a68d0d9bf5",
+    "lede": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-22T22:32:06Z",
+    "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+  },
+  "b": {
+    "item_id": "fc6d92de1dd578b3450882269ff11ae682f66518",
+    "lede": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestl\u00e9 stole the email addresses and other personal information of more than 1 million accounts. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T12:56:24Z",
+    "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
+  },
+  "score": 0.583066
+}
