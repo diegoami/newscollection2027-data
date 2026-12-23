@@ -1,0 +1,24 @@
+{
+  "anchor": "968396b9bcc45358b1f397c7806876983f4025be",
+  "id": "2026-12-21-81c681",
+  "items": [
+    {
+      "item_id": "968396b9bcc45358b1f397c7806876983f4025be",
+      "lede": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-21T20:46:23Z",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o"
+    },
+    {
+      "item_id": "70e02b673f88e76d5f4ce7045a320604cb0651f4",
+      "lede": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "outlet": "techcrunch",
+      "published": "2026-12-21T21:55:48Z",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

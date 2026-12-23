@@ -1,0 +1,24 @@
+{
+  "anchor": "d114c7afae3371163deb7d208e3a98f10fa88733",
+  "id": "2026-12-21-14772e",
+  "items": [
+    {
+      "item_id": "d114c7afae3371163deb7d208e3a98f10fa88733",
+      "lede": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
+      "outlet": "wired",
+      "published": "2026-12-21T16:23:31Z",
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+    },
+    {
+      "item_id": "fd48397f47a51fabf52b65a454d9163d4cc672fa",
+      "lede": "All of those 'we don't hurt people' claims seem a little suspect",
+      "outlet": "theregister",
+      "published": "2026-12-22T00:02:45Z",
+      "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+      "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
