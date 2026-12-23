@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+    "lede": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-23T16:07:21Z",
+    "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+  },
+  "b": {
+    "item_id": "9db8da8ad3c73f319361f7d75bb466e1ed109745",
+    "lede": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-23T12:36:17Z",
+    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+  },
+  "score": 0.697965
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "02b670c0f31b37e2110bb7552fde6e2fb6b5bc60",
+    "lede": "AMD\u2019s Adrenalin 26.12.1 driver reportedly makes hardware-accelerated video stutter and loop on Radeon RX 7000 and some RX 6000 cards.",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T14:40:00Z",
+    "title": "AMD\u2019s latest Radeon driver reportedly breaks video playback on RX 7000 and some RX 6000 GPUs",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/amds-latest-radeon-driver-reportedly-breaks-video-playback-on-rx-7000-and-some-rx-6000-gpus-a-forum-user-found-the-looping-bug-in-a-test-build-days-before-launch"
+  },
+  "b": {
+    "item_id": "c0b95b45fb55beb935ff52bb0a925bc85c89061a",
+    "lede": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X \u2014 SR variant also upgrades FSR upscaling",
+    "outlet": "tomshardware",
+    "published": "2026-12-23T14:30:00Z",
+    "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too"
+  },
+  "score": 0.648221
+}

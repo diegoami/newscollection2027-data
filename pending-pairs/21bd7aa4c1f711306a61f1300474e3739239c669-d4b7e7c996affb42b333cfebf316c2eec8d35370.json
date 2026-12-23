@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "21bd7aa4c1f711306a61f1300474e3739239c669",
+    "lede": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-22T10:05:05Z",
+    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+  },
+  "b": {
+    "item_id": "d4b7e7c996affb42b333cfebf316c2eec8d35370",
+    "lede": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T09:34:17Z",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.678515
+}

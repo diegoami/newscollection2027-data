@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "80eb76f02b636a54945062a8830dbb89ec231067",
+    "lede": "The issue \"may have been exploited in an extremely sophisticated attack against specific targeted individuals.\"",
+    "outlet": "engadget",
+    "published": "2026-12-21T23:14:35Z",
+    "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+    "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/"
+  },
+  "b": {
+    "item_id": "d4b7e7c996affb42b333cfebf316c2eec8d35370",
+    "lede": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T09:34:17Z",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.575232
+}

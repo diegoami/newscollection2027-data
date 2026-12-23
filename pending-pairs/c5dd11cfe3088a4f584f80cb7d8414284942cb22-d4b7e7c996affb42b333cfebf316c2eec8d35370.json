@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "c5dd11cfe3088a4f584f80cb7d8414284942cb22",
+    "lede": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+    "outlet": "techcrunch",
+    "published": "2026-12-23T16:43:29Z",
+    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+  },
+  "b": {
+    "item_id": "d4b7e7c996affb42b333cfebf316c2eec8d35370",
+    "lede": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T09:34:17Z",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.581261
+}

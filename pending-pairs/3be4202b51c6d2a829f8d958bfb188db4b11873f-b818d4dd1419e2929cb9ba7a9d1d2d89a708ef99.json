@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3be4202b51c6d2a829f8d958bfb188db4b11873f",
+    "lede": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T11:38:02Z",
+    "title": "European railway operator Eurostar discloses data breach",
+    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
+  },
+  "b": {
+    "item_id": "b818d4dd1419e2929cb9ba7a9d1d2d89a708ef99",
+    "lede": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T13:54:39Z",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  "score": 0.611192
+}

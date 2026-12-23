@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6a2f2ad436db6b45d54f0d9a9b3be412c3063c70",
+    "lede": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T10:40:05Z",
+    "title": "Financial services giant Voya discloses data breach affecting advisors",
+    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+  },
+  "b": {
+    "item_id": "b818d4dd1419e2929cb9ba7a9d1d2d89a708ef99",
+    "lede": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T13:54:39Z",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  "score": 0.583425
+}

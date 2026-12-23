@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "523a8cea8cecbde74499f56473acb71f4c390001",
+    "lede": "All Apple users should install the latest update to patch a serious security flaw. Here\u2019s why.",
+    "outlet": "zdnet",
+    "published": "2026-12-22T14:59:22Z",
+    "title": "Apple just patched a zero-day flaw tied to targeted attacks \u2013 update ASAP",
+    "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
+  },
+  "b": {
+    "item_id": "d4b7e7c996affb42b333cfebf316c2eec8d35370",
+    "lede": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T09:34:17Z",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.589454
+}

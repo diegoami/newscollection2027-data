@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b818d4dd1419e2929cb9ba7a9d1d2d89a708ef99",
+    "lede": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T13:54:39Z",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  "b": {
+    "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+    "lede": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T17:22:16Z",
+    "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  },
+  "score": 0.64404
+}
