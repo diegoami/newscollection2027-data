@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "c14f20ea4642d6a0d495c734df167463206925ad",
+    "lede": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T18:33:14Z",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  "b": {
+    "item_id": "c304cf275ca66922a80e8690ee51ae9017386758",
+    "lede": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+    "outlet": "techcrunch",
+    "published": "2026-12-21T14:56:40Z",
+    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers\u2019 data",
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+  },
+  "score": 0.586119
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "084bd074643d6daed0ff25cb726be716d259c633",
+    "lede": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-22T21:25:12Z",
+    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+  },
+  "b": {
+    "item_id": "c14f20ea4642d6a0d495c734df167463206925ad",
+    "lede": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T18:33:14Z",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  "score": 0.642597
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "b818d4dd1419e2929cb9ba7a9d1d2d89a708ef99",
+    "lede": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T13:54:39Z",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  "b": {
+    "item_id": "c14f20ea4642d6a0d495c734df167463206925ad",
+    "lede": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T18:33:14Z",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  "score": 0.681313
+}

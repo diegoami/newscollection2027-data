@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "c14f20ea4642d6a0d495c734df167463206925ad",
+    "lede": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T18:33:14Z",
+    "title": "W3C resets all account passwords after hackers breach its systems",
+    "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  "b": {
+    "item_id": "d98fb7b1696184fb940962d13c73557edc156985",
+    "lede": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T15:01:11Z",
+    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+    "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
+  },
+  "score": 0.612223
+}

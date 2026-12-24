@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "213f4ab6d70fa2cad4543360a03e5023b6563ec9",
+    "lede": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T20:56:29Z",
+    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+  },
+  "b": {
+    "item_id": "3b27e6fce4fea9467cfae71b057885779465a8a9",
+    "lede": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T23:00:16Z",
+    "title": "Yazio data breach exposes personal data of 26.5 million users",
+    "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  },
+  "score": 0.570094
+}
