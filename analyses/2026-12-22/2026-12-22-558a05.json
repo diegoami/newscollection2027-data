@@ -1,1 +1,50 @@
-{"cluster_id": "2026-12-22-558a05", "cluster_version": 1, "backend": "claude_code", "model": "claude-sonnet-5", "generated_at": "2026-12-23T02:20:00Z", "headline": "SpaceX catches Super Heavy booster in Starship test flight", "summary": "SpaceX caught the Super Heavy booster during Flight 16 of its Starship test program. Reports differ on the outcome: earlier accounts say only the booster was caught with Starship's catch still pending, while a later report says both the booster and Starship were recovered together for the first time.", "claims": [{"id": "c1", "statement": "SpaceX caught the Super Heavy booster during Flight 16 of its Starship test program.", "sources": [{"outlet": "engadget", "item_id": "ac592b99bb36bdf5b53267e4702881e6214a036d", "quote": "SpaceX has successfully captured Flight 16's Super Heavy booster"}, {"outlet": "theregister", "item_id": "5f1ba9b524921ec06568999cdb7e4287c05eba71", "quote": "SpaceX launches Starship and catches a Super Heavy Booster"}, {"outlet": "techcrunch", "item_id": "972dd767b1092161d949e8da2886bf92091f75b8", "quote": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time"}]}, {"id": "c2", "statement": "This marked the first time SpaceX recovered both the booster and Starship together.", "sources": [{"outlet": "techcrunch", "item_id": "972dd767b1092161d949e8da2886bf92091f75b8", "quote": "SpaceX recovered Starship and its booster together for the first time"}]}], "discrepancies": [{"kind": "contradiction", "severity": "high", "explanation": "Earlier reports say only the booster was caught and Starship's catch was still pending, while a later report says both the booster and Starship were recovered together.", "quotes": [{"outlet": "engadget", "item_id": "ac592b99bb36bdf5b53267e4702881e6214a036d", "quote": "It will try to catch Starship next"}, {"outlet": "techcrunch", "item_id": "972dd767b1092161d949e8da2886bf92091f75b8", "quote": "recover both the heavy booster and the spacecraft itself for the first time"}], "claim_ids": ["c1", "c2"]}], "agreement": "conflicting"}
+{
+  "cluster_id": "2026-12-22-558a05",
+  "cluster_version": 2,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-24T02:25:00Z",
+  "headline": "SpaceX recovers Starship and its booster together for the first time",
+  "summary": "During its 16th Starship flight test, SpaceX recovered the Super Heavy booster and, for the first time, the Starship upper stage as well. Earlier reports covered the booster catch alone; later accounts described the full vehicle, both stages, being recovered together, a milestone SpaceX had not previously achieved in one flight.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "SpaceX recovered the Super Heavy booster during Flight 16.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "ac592b99bb36bdf5b53267e4702881e6214a036d",
+          "quote": "captured Flight 16's Super Heavy booster"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "5f1ba9b524921ec06568999cdb7e4287c05eba71",
+          "quote": "catches a Super Heavy Booster"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The same Flight 16 test also recovered the Starship upper stage, both stages together for the first time.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "972dd767b1092161d949e8da2886bf92091f75b8",
+          "quote": "recover both the heavy booster and the spacecraft itself for the first time"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "3cea5feb23fa492b6f4f517bab6c7a1ca0f9febc",
+          "quote": "first time an entire orbital launch system was recovered"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "1486249af494d8beae7fcbdcdd74cf2cce60adfd",
+          "quote": "full recovery off its Starship list"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

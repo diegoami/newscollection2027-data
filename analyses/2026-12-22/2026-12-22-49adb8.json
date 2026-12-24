@@ -1,0 +1,78 @@
+{
+  "cluster_id": "2026-12-22-49adb8",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-24T02:25:00Z",
+  "headline": "Friend's AI pendant subscription rises to $999 a month with added features",
+  "summary": "Friend raised its AI companion pendant's subscription to $999 per month, adding web browsing and shopping capabilities as part of a shift to a premium tier. Coverage diverges in tone: one outlet frames the update as the pendant gaining new abilities, while another frames the same price increase as the already-criticized device getting worse, despite free replacements and upgrades included.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Friend's AI pendant subscription now costs $999 per month.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "560831b9404afc892a9223512312d509b36d4a1a",
+          "quote": "$999 a month"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "52e902b33b11ed201ec76da197389c5b2f420f40",
+          "quote": "$999 per month"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "0ea7fda83ff74a434264e0f1f237550ec4d7b4c1",
+          "quote": "$999 per month"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The pendant is adding web browsing and shopping capabilities.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "560831b9404afc892a9223512312d509b36d4a1a",
+          "quote": "adding web browsing and shopping capabilities"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Customers get free replacements and upgrades included.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "0ea7fda83ff74a434264e0f1f237550ec4d7b4c1",
+          "quote": "you get \"free\" replacements and upgrades"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "One outlet frames the change as the pendant gaining new abilities, while another frames the same price increase as an already-disliked device getting worse.",
+      "quotes": [
+        {
+          "outlet": "engadget",
+          "item_id": "0ea7fda83ff74a434264e0f1f237550ec4d7b4c1",
+          "quote": "That AI wearable you don't like just got worse (again)"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "560831b9404afc892a9223512312d509b36d4a1a",
+          "quote": "now does errands"
+        }
+      ],
+      "claim_ids": [
+        "c1",
+        "c2"
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

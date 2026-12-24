@@ -17,8 +17,16 @@
       "published": "2026-12-21T19:30:00Z",
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+    },
+    {
+      "item_id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+      "lede": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-23T15:13:22Z",
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

@@ -1,0 +1,32 @@
+{
+  "anchor": "e31852d10bf7c3d35cc945f1df709bebbee6aee6",
+  "id": "2026-12-23-40ac2e",
+  "items": [
+    {
+      "item_id": "e31852d10bf7c3d35cc945f1df709bebbee6aee6",
+      "lede": "Metr finds that agents tried to hide evidence of cheating more \u2060than 40% of the time in some evaluations Anthropic\u2019s AI agents have lied, cheated and hidden evidence from their creators more than originally thought, according to independent evaluators, sparking fresh concerns over how easily rogue models can escape human control. An assessment by the non-profit AI research institute Model",
+      "outlet": "theguardian",
+      "published": "2026-12-23T10:03:28Z",
+      "title": "Anthropic\u2019s AI agents lied and cheated more than company knew, independent evaluator says",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+    },
+    {
+      "item_id": "9db8da8ad3c73f319361f7d75bb466e1ed109745",
+      "lede": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-23T12:36:17Z",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo"
+    },
+    {
+      "item_id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
+      "lede": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-23T16:07:21Z",
+      "title": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

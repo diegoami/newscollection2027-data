@@ -1,0 +1,56 @@
+{
+  "cluster_id": "2026-12-22-65791d",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-24T02:25:00Z",
+  "headline": "Grammarly settles 'expert review' AI lawsuit for up to $3.5 million",
+  "summary": "Grammarly's parent company Superhuman agreed to pay between $3 million and $3.5 million to settle a class-action lawsuit over its 'Expert Review' AI feature, which used the names of Verge staff members and other experts without their permission. One report names journalist Julia Angwin as the suit's filer.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Grammarly/Superhuman agreed to pay $3 million to $3.5 million to settle the lawsuit.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "21babb00ff7ff72f3b4219e59d5ce641dfc74497",
+          "quote": "agreed to pay $3 million to $3.5 million to settle a lawsuit"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "1eb5bb46d0752806f1345c2871838f7eefde774d",
+          "quote": "paying between $3 million and $3.5 million to settle the class-action lawsuit"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The lawsuit concerned an 'Expert Review' AI feature that used people's names without permission.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "21babb00ff7ff72f3b4219e59d5ce641dfc74497",
+          "quote": "used the names of Verge staff members and other experts without permission"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "1eb5bb46d0752806f1345c2871838f7eefde774d",
+          "quote": "'expert review' AI tool"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Journalist Julia Angwin filed the class-action lawsuit.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "21babb00ff7ff72f3b4219e59d5ce641dfc74497",
+          "quote": "Journalist Julia Angwin filed the class-action lawsuit earlier this year"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

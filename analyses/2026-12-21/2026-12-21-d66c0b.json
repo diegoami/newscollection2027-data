@@ -1,0 +1,40 @@
+{
+  "cluster_id": "2026-12-21-d66c0b",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-24T02:25:00Z",
+  "headline": "ESA's BepiColombo spacecraft fails to fully detach its sunshield",
+  "summary": "The BepiColombo mission to Mercury had trouble releasing its sunshield. One report describes an attachment problem, and another says the failure to ditch the shield could limit the mission's scientific return, with both treating it as a complication rather than a mission-ending failure.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "BepiColombo's sunshield failed to detach from the spacecraft as planned.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "f4c491fd6437e44bf198ece510b7497e9760e552",
+          "quote": "sunshield attachment issues"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "c1acc2c1cde9f076bf46e31815ced3632ed7f1b6",
+          "quote": "failure to ditch its sunshield"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The sunshield problem could limit the mission's scientific return.",
+      "sources": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "c1acc2c1cde9f076bf46e31815ced3632ed7f1b6",
+          "quote": "could have limited impacts on scientific return"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

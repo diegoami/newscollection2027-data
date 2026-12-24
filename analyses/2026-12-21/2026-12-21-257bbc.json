@@ -1,70 +1,92 @@
 {
   "cluster_id": "2026-12-21-257bbc",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-22T02:08:00Z",
-  "headline": "Anthropic releases Claude Opus and Sonnet 5.6 models",
-  "summary": "Anthropic introduced new Opus 5.6 and Sonnet 5.6 models. Coverage differs sharply in focus: one outlet highlights added 3D skills and unchanged pricing, while the other centers on new restrictions on AI-research uses that it calls controversial.",
+  "generated_at": "2026-12-24T02:25:00Z",
+  "headline": "Anthropic's new Claude models draw attention for restrictions, not features",
+  "summary": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. Coverage split on what mattered most: one outlet highlighted new 3D capabilities and unchanged pricing, while other reports focused on new restrictions blocking the models from some AI research and math tasks, describing them as safeguards.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Anthropic released new Claude Opus 5.6 and Sonnet 5.6 models on Monday.",
+      "statement": "Anthropic released two new models, Claude Opus 5.6 and Claude Sonnet 5.6.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
-          "quote": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6"
+          "quote": "Claude Opus 5.6 and Claude Sonnet 5.6"
         },
         {
           "outlet": "techcrunch",
           "item_id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
-          "quote": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills"
+          "quote": "new Sonnet and Opus models"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+          "quote": "Claude Opus 5.6 and Claude Sonnet 5.6"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "The new models come with restrictions on helping with more forms of AI research.",
+      "statement": "Anthropic imposed new restrictions blocking its models from helping with some AI research.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
           "quote": "Anthropic is blocking its models from helping with more forms of AI research"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+          "quote": "Anthropic has blocked Claude from helping pretrain new AI models"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Pricing for the new models stays the same.",
+      "statement": "The new models have enhanced 3D skills.",
       "sources": [
         {
           "outlet": "techcrunch",
           "item_id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
-          "quote": "Pricing will remain the same for both models."
+          "quote": "enhanced 3D skills"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Claude now refuses to do a lot of math because of the new safeguards.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
+          "quote": "refusing to do a ton of math"
         }
       ]
     }
   ],
   "discrepancies": [
     {
-      "kind": "omission",
+      "kind": "framing",
       "severity": "medium",
-      "explanation": "theverge reports new restrictions on AI-research uses as the biggest news of the release, a point absent from techcrunch's given text.",
-      "claim_ids": [
-        "c2"
-      ],
+      "explanation": "One outlet frames the release around new 3D capabilities, while others frame it around new restrictions on AI research as the defining feature.",
       "quotes": [
-        {
-          "outlet": "theverge",
-          "item_id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
-          "quote": "controversial restrictions on AI research"
-        },
         {
           "outlet": "techcrunch",
           "item_id": "03f0f5320e88ecd89653d78cefdc498f6f16ab49",
           "quote": "enhanced 3D skills"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "60c0e7ed2f2474ba87cad272b36e66ff8891414c",
+          "quote": "controversial restrictions on AI research"
         }
+      ],
+      "claim_ids": [
+        "c2",
+        "c3"
       ]
     }
   ],
