@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "880d98c082a89ff70595a80cf062a859b214eb2d",
+    "lede": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T09:49:51Z",
+    "title": "MongoDB warns of critical flaw enabling admin password resets",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+  },
+  "b": {
+    "item_id": "922b219737d5c516d6c1bd8f367eb3f746f8515d",
+    "lede": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-21T03:53:54Z",
+    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+  },
+  "score": 0.586867
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+    "lede": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T14:00:43Z",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  "b": {
+    "item_id": "b818d4dd1419e2929cb9ba7a9d1d2d89a708ef99",
+    "lede": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T13:54:39Z",
+    "title": "Game marketplace itch.io discloses data breach affecting early users",
+    "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  "score": 0.632073
+}

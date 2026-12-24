@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "31ae7d911db71720fbc202130f4f5434bf45b95b",
+    "lede": "After introducing a native NVMe driver to Windows Server last year, Microsoft confirms it's working on bringing the driver to Windows 11. In early tests, the driver shows significant improvements in SSD performance and lower CPU usage.",
+    "outlet": "tomshardware",
+    "published": "2026-12-24T16:43:48Z",
+    "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage \u2014 new driver ships alongside improvements for psuedo-SLC drives to Windows Insiders",
+    "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders"
+  },
+  "b": {
+    "item_id": "7b3c72f1f6291fbbd3a029aa713aece35de2dffc",
+    "lede": "PS4-EDK2 installs and runs Windows 10 or 11 directly on PS4 hardware through a custom firmware and driver package. It joins winFour, a similar tool, as the first",
+    "outlet": "tomshardware",
+    "published": "2026-12-21T12:25:00Z",
+    "title": "Windows now runs directly on PS4 hardware thanks to open-source tools, no VM or compatibility layer needed",
+    "url": "https://www.tomshardware.com/video-games/playstation/windows-now-runs-directly-on-ps4-hardware-thanks-to-open-source-tools-no-vm-or-compatibility-layer-needed-gta-iv-muse-dash-and-minecraft-playable-with-unreleased-amd-microcode"
+  },
+  "score": 0.62435
+}

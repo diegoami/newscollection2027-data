@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "a6c398fd22381bf2a42679bd1bf3b07f218d3555",
+    "lede": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T13:02:50Z",
+    "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+  },
+  "b": {
+    "item_id": "d4b7e7c996affb42b333cfebf316c2eec8d35370",
+    "lede": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-23T09:34:17Z",
+    "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
+  "score": 0.574246
+}

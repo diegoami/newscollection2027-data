@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+    "lede": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T14:00:43Z",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  "b": {
+    "item_id": "c304cf275ca66922a80e8690ee51ae9017386758",
+    "lede": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+    "outlet": "techcrunch",
+    "published": "2026-12-21T14:56:40Z",
+    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers\u2019 data",
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/"
+  },
+  "score": 0.591454
+}

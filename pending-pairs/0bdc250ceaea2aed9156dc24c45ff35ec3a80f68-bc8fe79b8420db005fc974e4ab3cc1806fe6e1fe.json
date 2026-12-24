@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+    "lede": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T14:00:43Z",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  "b": {
+    "item_id": "bc8fe79b8420db005fc974e4ab3cc1806fe6e1fe",
+    "lede": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-21T17:22:16Z",
+    "title": "Coinbase customers\u2019 identity verification data was exposed in a data breach",
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+  },
+  "score": 0.616398
+}
