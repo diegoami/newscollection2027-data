@@ -17,8 +17,16 @@
       "published": "2026-12-23T13:30:00Z",
       "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
       "url": "https://www.tomshardware.com/tech-industry/cyber-security/china-aligned-hacking-group-reportedly-deploys-agentic-ai-attacks-against-chipmakers-and-government-agencies-in-the-us-artex-pentesting-tool-exploits-poor-security-policies-to-gain-access-at-a-range-of-institutions"
+    },
+    {
+      "item_id": "f6323eec350de2d538286033742ab08f48b80d11",
+      "lede": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+      "outlet": "theregister",
+      "published": "2026-12-24T19:24:22Z",
+      "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+      "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

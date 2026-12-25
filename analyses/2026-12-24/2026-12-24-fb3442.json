@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-24-fb3442",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "Microsoft warns of unpatched Windows SMB flaw, shares mitigations",
+  "summary": "Microsoft disclosed an unpatched flaw in the SMB file-sharing protocol that could let attackers read, modify, or delete shared files without valid credentials, and published mitigations customers can apply. The flaw has been publicly disclosed but, so far, has no known exploitation.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Microsoft disclosed an unpatched flaw in the SMB protocol that could let attackers read, modify, or delete shared files without valid credentials, and shared mitigations.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "d46863fba7acdc6d55bee96352ce6cc323e36e53",
+          "quote": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The flaw has been publicly disclosed, with no known exploitation so far.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "3d3be45aacca66c9a4a0512691e38b06443f0d61",
+          "quote": "Publicly disclosed, but no known exploitation - yet"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

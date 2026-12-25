@@ -1,67 +1,100 @@
 {
   "cluster_id": "2026-12-23-6a4f76",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-24T02:25:00Z",
-  "headline": "SpaceX defends Starlink restrictions in Ukraine, citing unauthorized drone use",
-  "summary": "Facing congressional inquiries, SpaceX detailed its restrictions on Starlink service in Ukraine, saying they target Ukrainian drone communications. The company said Ukraine had engaged in 'extensive' unauthorized drone activity, and that the U.S. Air Force agreed with the restrictions.",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "SpaceX explains why it throttled Starlink service to Ukraine over drone use",
+  "summary": "SpaceX detailed why it slowed Starlink connectivity in Ukraine in October, saying the US Air Force agreed with restrictions imposed after it says Ukraine engaged in extensive unauthorized drone activity. One outlet notes SpaceX did not clarify whether Elon Musk or Donald Trump personally ordered the change, in some tension with the account crediting the Air Force's agreement.",
   "claims": [
     {
       "id": "c1",
-      "statement": "SpaceX restricted Starlink service in Ukraine over drone use.",
+      "statement": "SpaceX publicly explained why it throttled Starlink service in Ukraine, attributing it to unauthorized drone use.",
       "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "e0d1dccec5b027554f2fe93254e23de84c8683a5",
+          "quote": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use"
+        },
         {
           "outlet": "bbc-technology",
           "item_id": "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
-          "quote": "restricted Starlink in Ukraine over drone use"
-        },
-        {
-          "outlet": "arstechnica",
-          "item_id": "70d1a57d32e96ba198601174f8b559a42872cf3f",
-          "quote": "details its restrictions on Starlink in Ukraine"
+          "quote": "the company justified its decision by claiming Ukraine had engaged in"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "SpaceX says the restrictions target Ukrainian drone communications, citing extensive unauthorized drone activity.",
+      "statement": "SpaceX said the US Air Force agreed with its restrictions on Ukrainian drone communications.",
       "sources": [
-        {
-          "outlet": "bbc-technology",
-          "item_id": "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
-          "quote": "Ukraine had engaged in \"extensive\" unauthorised drone activity"
-        },
         {
           "outlet": "arstechnica",
           "item_id": "70d1a57d32e96ba198601174f8b559a42872cf3f",
-          "quote": "restrictions on Ukrainian drone communications"
+          "quote": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "SpaceX says the US Air Force agreed with its restrictions.",
+      "statement": "The October slowdown limited connections for fast-moving devices and was described by SpaceX as intended to prevent misuse.",
       "sources": [
         {
-          "outlet": "arstechnica",
-          "item_id": "70d1a57d32e96ba198601174f8b559a42872cf3f",
-          "quote": "Air Force agreed with its restrictions on Ukrainian drone communications"
+          "outlet": "theverge",
+          "item_id": "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
+          "quote": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
+          "quote": "SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices"
         }
       ]
     },
     {
       "id": "c4",
-      "statement": "The disclosure comes amid congressional inquiries into SpaceX.",
+      "statement": "The Verge reports SpaceX did not clarify whether Elon Musk or Donald Trump made the call to change how Starlink worked in Ukraine.",
       "sources": [
         {
-          "outlet": "arstechnica",
-          "item_id": "70d1a57d32e96ba198601174f8b559a42872cf3f",
-          "quote": "Facing congressional inquiries"
+          "outlet": "theverge",
+          "item_id": "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
+          "quote": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "SpaceX claimed Ukraine had engaged in 'extensive' unauthorized drone activity.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
+          "quote": "claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
         }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "attribution",
+      "severity": "medium",
+      "claim_ids": [
+        "c2",
+        "c4"
+      ],
+      "explanation": "Ars Technica reports the Air Force agreed with SpaceX's restrictions, while the Verge says SpaceX did not clarify whether Musk or Trump actually ordered the change.",
+      "quotes": [
+        {
+          "outlet": "arstechnica",
+          "item_id": "70d1a57d32e96ba198601174f8b559a42872cf3f",
+          "quote": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
+          "quote": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

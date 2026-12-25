@@ -11,14 +11,30 @@
       "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
     },
     {
+      "item_id": "c777b28070ed5bad54a4bdf4b7d5c0295dacbc3f",
+      "lede": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-23T21:40:44Z",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine \u2018to prevent misuse\u2019",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+    },
+    {
+      "item_id": "e0d1dccec5b027554f2fe93254e23de84c8683a5",
+      "lede": "SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.",
+      "outlet": "engadget",
+      "published": "2026-12-24T07:53:55Z",
+      "title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
+      "url": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/"
+    },
+    {
       "item_id": "23e42147f32dc93174ba4a4b2a2ac40b87a89aaf",
       "lede": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
       "outlet": "bbc-technology",
-      "published": "2026-12-23T23:54:02Z",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "published": "2026-12-24T12:52:12Z",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

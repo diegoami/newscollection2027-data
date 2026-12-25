@@ -33,8 +33,64 @@
       "published": "2026-12-21T12:34:08Z",
       "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
       "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/"
+    },
+    {
+      "item_id": "d4c86bd328573fa3875c23571be7e560532666c4",
+      "lede": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI hardware to China, and prohibit selling of sophisticated lithography tools to China-based entities.",
+      "outlet": "tomshardware",
+      "published": "2026-12-21T16:00:16Z",
+      "title": "China warns of retaliation if Trump signs new export controls into law",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions"
+    },
+    {
+      "item_id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
+      "lede": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-21T23:05:26Z",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+      "item_id": "d67985c77bf889029ad1d1fb5edc1ef8203024ef",
+      "lede": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China\u2019s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into",
+      "outlet": "theguardian",
+      "published": "2026-12-22T03:55:45Z",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports \u2013 and will Trump veto it?",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy"
+    },
+    {
+      "item_id": "a35687d836bf03161e62c0d8031f9c41ba8656fb",
+      "lede": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
+      "outlet": "tomshardware",
+      "published": "2026-12-22T11:25:00Z",
+      "title": "Congress unanimously passes three-bill China AI chip crackdown",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power"
+    },
+    {
+      "item_id": "0212fc8afda17c3082960da8239ab15c8e4e8797",
+      "lede": "Law aimed at blocking China\u2019s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at blocking China\u2019s access to highly sensitive American-manufactured artificial intelligence technology in a move fueled by the backlash to the recent Nvidia scandal. The House of",
+      "outlet": "theguardian",
+      "published": "2026-12-22T14:55:11Z",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+    },
+    {
+      "item_id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
+      "lede": "Congress calls it the \u201cstrongest package of export controls of all time.\u201d China calls it \"coercion.\"",
+      "outlet": "arstechnica",
+      "published": "2026-12-22T17:20:26Z",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+    },
+    {
+      "item_id": "a6231a97974caba9a7d194e113e62f953266d4eb",
+      "lede": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment. The new US restrictions had",
+      "outlet": "theguardian",
+      "published": "2026-12-25T00:33:24Z",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

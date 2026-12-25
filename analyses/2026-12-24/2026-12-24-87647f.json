@@ -1,0 +1,82 @@
+{
+  "cluster_id": "2026-12-24-87647f",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "Dutch court bans sale of Meta's smart glasses over privacy concerns",
+  "summary": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands, finding the built-in cameras lacked sufficient safeguards to protect the privacy of people who could not opt out of being recorded and that this violated GDPR rules. Meta said it disagreed with the ruling, calling it based on an incorrect assessment of its products, and said it would appeal.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands over privacy concerns.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "ee648ce0942bf243fd2296d0a804ed2e52eb19e6",
+          "quote": "Meta ordered to stop selling smart glasses in the Netherlands"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "7b6a2727435335d8773dcebac895240e216a95be",
+          "quote": "The Netherlands bans sales of Meta's smart glasses over privacy concerns"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
+          "quote": "Dutch court bans sale of Meta smart glasses over personal privacy concerns"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The court found Meta's glasses lacked sufficient safeguards to protect people's privacy, violating GDPR.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "ee648ce0942bf243fd2296d0a804ed2e52eb19e6",
+          "quote": "The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras."
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "7b6a2727435335d8773dcebac895240e216a95be",
+          "quote": "claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\""
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The ruling found the smart glasses could lead to large-scale privacy breaches, since people cannot opt out of being recorded.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
+          "quote": "the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "1c454096287dff08033c3cb9fda49edd38bb0315",
+          "quote": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Meta said it disagreed with the ruling and would appeal, calling it based on an incorrect assessment of its products and privacy protections.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
+          "quote": "Meta said it fundamentally disagreed with the findings"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "5c32cc1d2f9b706b9eafe840c6169d414972edfa",
+          "quote": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

@@ -1,0 +1,66 @@
+{
+  "cluster_id": "2026-12-23-044ee2",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "Sam Altman calls for stronger federal government oversight of AI development",
+  "summary": "OpenAI chief Sam Altman called for greater federal government involvement in AI oversight, saying AI models can now outperform humans in some key areas and that safety requires federal attention. One outlet reports he specifically proposed a new federal agency, a detail the other outlet's account of the same remarks omits.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Sam Altman called for greater federal government oversight of AI, which TechCrunch reports includes a proposal for a new federal agency.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "afb5de3acfc74262cff72188e1045d37cbe38d34",
+          "quote": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "c60e22c320a450d4e80c618c3aa87f73ea21a83e",
+          "quote": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Altman said AI models can now outperform humans in some key areas.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "afb5de3acfc74262cff72188e1045d37cbe38d34",
+          "quote": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "c60e22c320a450d4e80c618c3aa87f73ea21a83e",
+          "quote": "writing in a social media post that the technology can now outperform humans in some key areas"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "TechCrunch reports Altman specifically proposed a new federal agency, a detail the Guardian's account of the same remarks does not mention.",
+      "quotes": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "afb5de3acfc74262cff72188e1045d37cbe38d34",
+          "quote": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "c60e22c320a450d4e80c618c3aa87f73ea21a83e",
+          "quote": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

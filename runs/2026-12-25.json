@@ -1,0 +1,60 @@
+{
+  "agent_seconds": 559.819,
+  "counts": {
+    "analyses_total": 1091,
+    "analyses_written": 10,
+    "clusters": 1114,
+    "judgments": 15178,
+    "pending": 0,
+    "rejected": 112,
+    "unjudged_pairs": 0
+  },
+  "date": "2026-12-25",
+  "duration_seconds": 581.943,
+  "finished_at": "2026-12-25T02:16:07Z",
+  "note": "1 pre-existing analysis (2026-12-21-6c5716) rejected because its cluster was superseded by a merge into 2026-12-20-884a98 tonight; the superseding cluster was freshly analyzed and validated.",
+  "started_at": "2026-12-25T02:06:25Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "sync pull",
+      "ok": true,
+      "seconds": 0.426
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 14.851
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 0.705
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 2.939
+    },
+    {
+      "name": "cluster",
+      "ok": true,
+      "seconds": 1.309
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.047
+    },
+    {
+      "name": "validate",
+      "ok": false,
+      "seconds": 0.659
+    },
+    {
+      "name": "build",
+      "ok": true,
+      "seconds": 1.188
+    }
+  ]
+}

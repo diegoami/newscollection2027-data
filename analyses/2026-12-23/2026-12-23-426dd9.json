@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-23-426dd9",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "Nvidia chip export curbs and order cancellations create secondhand AI chip glut",
+  "summary": "Cancelled Nvidia orders and new US export restrictions on AI chips have produced a glut of secondhand GPUs, disrupting resellers and brokers who exported chips to Chinese buyers. One outlet ties the 'supply shock' partly to Nvidia CEO Jensen Huang's admitted affair with an alleged Chinese spy, a detail the other outlet's account of the glut does not mention.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Cancelled orders and new US export restrictions on AI chips have created a glut of Nvidia chips in the secondhand market.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "86f6fc738b06180745a9c32450e41aebd973cf64",
+          "quote": "Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy."
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "8309cc0a99becaa4e552b9c400d0d3ed78656fde",
+          "quote": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The Guardian ties the 'supply shock' partly to Nvidia CEO Jensen Huang's admitted affair with an alleged Chinese spy, which it says followed the export crackdown.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "86f6fc738b06180745a9c32450e41aebd973cf64",
+          "quote": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "low",
+      "claim_ids": [
+        "c2"
+      ],
+      "explanation": "The Guardian links the chip glut partly to Nvidia CEO Jensen Huang's admitted affair with an alleged Chinese spy, a detail Tom's Hardware's account of the glut omits, attributing it solely to the new export restrictions.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "86f6fc738b06180745a9c32450e41aebd973cf64",
+          "quote": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "8309cc0a99becaa4e552b9c400d0d3ed78656fde",
+          "quote": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

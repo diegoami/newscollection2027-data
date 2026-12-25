@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-23-30e2f0",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-24T02:25:00Z",
-  "headline": "Tesla delivers its first steering-wheel-less Cybercab to a private buyer",
-  "summary": "Tesla delivered its first Cybercab, a two-seat robotaxi without a steering wheel or pedals, to a private buyer in Austin, with the vehicle driving itself from the Gigafactory. One report notes this happened despite an ongoing federal investigation into whether the Cybercab meets safety standards, a detail the other account omits.",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "Tesla delivers first Cybercab robotaxi to a private customer in Austin",
+  "summary": "Tesla delivered its first Cybercab, a steering-wheel-less two-seater robotaxi, to a private customer, with the vehicle driving itself from Tesla's Gigafactory to the buyer's home in Austin, Texas, about a month after taking orders. One outlet notes the delivery proceeded despite an ongoing federal investigation into whether the vehicle meets safety standards, a point the other accounts do not mention.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Tesla delivered its first Cybercab, a two-seat, steering-wheel-less robotaxi, to a private customer.",
+      "statement": "Tesla delivered its first Cybercab robotaxi to a private, external customer.",
       "sources": [
         {
           "outlet": "techcrunch",
@@ -20,33 +20,44 @@
           "outlet": "theverge",
           "item_id": "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
           "quote": "Tesla delivers first steering-wheel-less Cybercab to private buyer"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "8921d9d00217f933a4c6a9011b5da5ce3450fdf9",
+          "quote": "Tesla makes its first Cybercab delivery to an external customer"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "There is an ongoing federal investigation into whether the Cybercab meets safety standards.",
+      "statement": "The delivery occurred despite an ongoing federal investigation into whether the vehicle meets safety standards.",
       "sources": [
         {
           "outlet": "techcrunch",
           "item_id": "7d2d7bf04609dba599b05938d2089a879f9bd047",
-          "quote": "an ongoing federal investigation into whether the vehicle meets safety standards"
+          "quote": "despite an ongoing federal investigation into whether the vehicle meets safety standards"
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "The Cybercab drove itself from the Gigafactory to the buyer's home, the second vehicle to deliver itself autonomously.",
+      "statement": "The Cybercab drove itself autonomously from Tesla's Gigafactory to the buyer's home in Austin, Texas.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
-          "quote": "drove itself to real estate agent Matt Holm's home in Austin, Texas today"
-        },
+          "quote": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The delivery came a bit more than a month after Tesla started taking orders for the Cybercab.",
+      "sources": [
         {
-          "outlet": "theverge",
-          "item_id": "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
-          "quote": "the Cybercab is only the second vehicle to deliver itself autonomously"
+          "outlet": "engadget",
+          "item_id": "8921d9d00217f933a4c6a9011b5da5ce3450fdf9",
+          "quote": "a bit more than a month after it started taking orders"
         }
       ]
     }
@@ -54,23 +65,22 @@
   "discrepancies": [
     {
       "kind": "omission",
-      "severity": "medium",
-      "explanation": "TechCrunch notes an ongoing federal safety investigation into the Cybercab that The Verge's account of the delivery does not mention.",
+      "severity": "low",
+      "claim_ids": [
+        "c2"
+      ],
+      "explanation": "TechCrunch notes the delivery occurred amid an ongoing federal safety investigation into the vehicle, a detail absent from the other outlets' accounts.",
       "quotes": [
         {
           "outlet": "techcrunch",
           "item_id": "7d2d7bf04609dba599b05938d2089a879f9bd047",
-          "quote": "an ongoing federal investigation into whether the vehicle meets safety standards"
+          "quote": "despite an ongoing federal investigation into whether the vehicle meets safety standards"
         },
         {
           "outlet": "theverge",
           "item_id": "01bbcf162a1ae631830bd5ec3d1eba7a277c5592",
-          "quote": "the first delivery of a fully driverless vehicle to a private buyer"
+          "quote": "in what the company is calling the first delivery of a fully driverless vehicle to a private buyer"
         }
-      ],
-      "claim_ids": [
-        "c1",
-        "c2"
       ]
     }
   ],

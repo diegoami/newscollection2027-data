@@ -1,0 +1,61 @@
+{
+  "cluster_id": "2026-12-24-c5acc6",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-25T02:15:00Z",
+  "headline": "FCC bans sale of rebranded or white-label DJI drones and cameras",
+  "summary": "The FCC banned sales of Xtra cameras and products from a number of drone companies it considers rebranded or 'white-label' DJI gear, giving the companies and retailers 60 days to comply. Outlets differ on the count, with one reporting nine companies affected and another reporting eight.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The FCC banned sales of Xtra cameras and other companies' drones and cameras it considers rebranded or white-label DJI products.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "cf46db0ee3d6fa351ee71ef2c6da06ecdcdf6384",
+          "quote": "from nine different companies it calls \"DJI white-label entities,\""
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "335301fe5eb32fa703b5cbdff66d67ce10d1605f",
+          "quote": "products from eight drone companies it says are \"rebranded\" DJI gear."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The affected companies and other retailers have 60 days to comply with the ban.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "cf46db0ee3d6fa351ee71ef2c6da06ecdcdf6384",
+          "quote": "The companies, and other retailers, have 60 days to comply."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "high",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "The Verge reports nine companies affected by the ban, while Engadget reports eight drone companies.",
+      "quotes": [
+        {
+          "outlet": "theverge",
+          "item_id": "cf46db0ee3d6fa351ee71ef2c6da06ecdcdf6384",
+          "quote": "from nine different companies it calls \"DJI white-label entities,\""
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "335301fe5eb32fa703b5cbdff66d67ce10d1605f",
+          "quote": "products from eight drone companies it says are \"rebranded\" DJI gear."
+        }
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}
