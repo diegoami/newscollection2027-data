@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3362d6e722ebbfc282b713c4ee7ef0367f7fc6ae",
+    "lede": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+    "outlet": "tomshardware",
+    "published": "2026-12-25T11:44:57Z",
+    "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+  },
+  "b": {
+    "item_id": "3503e12e8f4141372f7767f6ab4e3f4d415f1be6",
+    "lede": "Linux 7.5's new kernel patch addresses a years-long issue where USB 3.0 flash drives mounted with FAT32 could have their write speeds halved. The fix, which provides a window into how AI-assisted workflows are changing Linux development, will be widely available after Linux kernel 7.5's stable release in early 2027.",
+    "outlet": "tomshardware",
+    "published": "2026-12-22T15:40:00Z",
+    "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
+    "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant"
+  },
+  "score": 0.627641
+}

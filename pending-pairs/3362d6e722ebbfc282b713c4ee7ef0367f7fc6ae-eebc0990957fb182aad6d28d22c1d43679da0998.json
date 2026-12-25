@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3362d6e722ebbfc282b713c4ee7ef0367f7fc6ae",
+    "lede": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+    "outlet": "tomshardware",
+    "published": "2026-12-25T11:44:57Z",
+    "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+  },
+  "b": {
+    "item_id": "eebc0990957fb182aad6d28d22c1d43679da0998",
+    "lede": "Developer shares AI-assisted patches for the GCC compiler that can provide an impressive processing performance boost for AMD\u2019s decade+ old Bulldozer family CPUs.",
+    "outlet": "tomshardware",
+    "published": "2026-12-24T13:50:00Z",
+    "title": "AMD\u2019s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
+    "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations"
+  },
+  "score": 0.598008
+}
