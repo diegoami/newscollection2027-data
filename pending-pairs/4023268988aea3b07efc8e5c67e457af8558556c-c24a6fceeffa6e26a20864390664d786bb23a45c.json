@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4023268988aea3b07efc8e5c67e457af8558556c",
+    "lede": "Nova maintainer Alexandre Courbot rejects Open-IOV\u2019s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
+    "outlet": "tomshardware",
+    "published": "2026-12-26T12:15:00Z",
+    "title": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer\u2019s email \u2018nonsensical LLM word salad\u2019",
+    "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project"
+  },
+  "b": {
+    "item_id": "c24a6fceeffa6e26a20864390664d786bb23a45c",
+    "lede": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS on an Nvidia machine is an awkward and not entirely straightforward process.",
+    "outlet": "tomshardware",
+    "published": "2026-12-23T13:18:13Z",
+    "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
+    "url": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process"
+  },
+  "score": 0.581955
+}
