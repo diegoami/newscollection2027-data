@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-20-884a98",
-  "cluster_version": 2,
+  "cluster_version": 3,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-25T02:15:00Z",
-  "headline": "Congress passes chip export curbs on China; Trump signals he will sign them into law",
-  "summary": "The US Senate and House passed export-control legislation restricting China's access to advanced AI chips amid a Nvidia security scandal, sending a three-bill package to President Trump's desk. China's government condemned the move and warned of retaliation. Trump later said he would approve the crackdown and sign the restrictions into law, though outlets differ on whether the unanimous House vote is characterized as a rebuke to Trump or as a response driven by the Nvidia scandal.",
+  "generated_at": "2026-12-26T02:10:04Z",
+  "headline": "Congress passes chip export controls targeting China; Trump signs despite warning of economic harm",
+  "summary": "Congress passed a package of chip export-control bills aimed at restricting Chinese access to advanced US semiconductor technology, following a security scandal at Nvidia. The Senate and House each passed the legislation, with some outlets describing it as a rebuke of President Trump. China objected, warning of retaliation. Trump said he would approve and sign the bill, acknowledging it could hurt the US economy, while one outlet quoted him warning the law could cause a large-scale trade war.",
   "claims": [
     {
       "id": "c1",
-      "statement": "The US Senate passed chip export-control legislation restricting China's access to advanced semiconductors amid the Nvidia scandal.",
+      "statement": "The US Senate passed a bill imposing new export controls on chips sold to China.",
       "sources": [
         {
           "outlet": "techcrunch",
@@ -35,12 +35,22 @@
     },
     {
       "id": "c2",
-      "statement": "The House also passed its export-control bill, voting 331-0 to send a package of bills to President Trump's desk.",
+      "statement": "The full Congress, including the House, passed the legislation and sent it to President Trump.",
       "sources": [
         {
           "outlet": "theverge",
           "item_id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
-          "quote": "The House voted 331-0 on Monday to send a package"
+          "quote": "Congress has sent three chip export control bills to President Donald Trump's desk"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "d67985c77bf889029ad1d1fb5edc1ef8203024ef",
+          "quote": "Export controls bill passed through Congress with overwhelming support in the House"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "a35687d836bf03161e62c0d8031f9c41ba8656fb",
+          "quote": "Congress unanimously passes three-bill China AI chip crackdown"
         },
         {
           "outlet": "theguardian",
@@ -51,34 +61,60 @@
     },
     {
       "id": "c3",
-      "statement": "Congress passed a final three-bill package unanimously, putting Trump in a difficult position amid trade talks with China.",
-      "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "a35687d836bf03161e62c0d8031f9c41ba8656fb",
-          "quote": "Congress unanimously passes three-bill China AI chip crackdown"
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "statement": "China's government condemned the legislation and warned of retaliation if Trump signs it into law.",
+      "statement": "China objected to the legislation, with one outlet reporting a warning of retaliation and another quoting Beijing calling it coercion.",
       "sources": [
         {
           "outlet": "tomshardware",
           "item_id": "d4c86bd328573fa3875c23571be7e560532666c4",
           "quote": "China warns of retaliation if Trump signs new export controls into law"
+        },
+        {
+          "outlet": "arstechnica",
+          "item_id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
+          "quote": "China calls it \"coercion.\""
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "President Trump said he would approve the legislation rather than veto it, and sign it into law.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "a6231a97974caba9a7d194e113e62f953266d4eb",
+          "quote": "he would approve a crackdown on Chinese access to sensitive American chip technology"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
+          "quote": "Trump to sign sweeping AI chip and tool export bill despite economic warnings"
         }
       ]
     },
     {
       "id": "c5",
-      "statement": "President Trump said he would approve the crackdown and sign the new export restrictions into law.",
+      "statement": "Trump acknowledged the bill carries economic costs, variously described as hurting the US economy or risking a large-scale trade war.",
       "sources": [
         {
-          "outlet": "theguardian",
-          "item_id": "a6231a97974caba9a7d194e113e62f953266d4eb",
-          "quote": "Trump says he will approve crackdown on Chinese access to advanced AI chips"
+          "outlet": "tomshardware",
+          "item_id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
+          "quote": "the bill would hurt the U.S. economy"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "6b2f25790700802d1f3150514ec03031e21bcec4",
+          "quote": "likely cause a large-scale trade war, and worse"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "China warned the law could cause broader global economic disruption.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "6b2f25790700802d1f3150514ec03031e21bcec4",
+          "quote": "China warns of global economic chaos over US chip law"
         }
       ]
     }
@@ -86,11 +122,11 @@
   "discrepancies": [
     {
       "kind": "framing",
-      "severity": "low",
+      "severity": "medium",
       "claim_ids": [
         "c2"
       ],
-      "explanation": "Outlets differ on whether the House's unanimous vote is framed as a rebuke to Trump or as a reaction to the Nvidia scandal.",
+      "explanation": "Some outlets frame the vote as a direct rebuke of or setback for Trump, while others report the same legislative action neutrally.",
       "quotes": [
         {
           "outlet": "theguardian",
@@ -98,9 +134,34 @@
           "quote": "US House unanimously passes export-control bill in emphatic rebuke to Trump"
         },
         {
-          "outlet": "theverge",
-          "item_id": "73718ec6f837737c5af2cafe9289e8d3a233f35b",
-          "quote": "Nvidia scandal propels Congress to crack down on chip exports"
+          "outlet": "arstechnica",
+          "item_id": "e910a601dff810ae23f32b6deac90b08c5fc944b",
+          "quote": "Congress just made it a lot harder for Trump to keep his trade truce with China"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "b58f6db9e0471ae6ef407dbe97ec87023e66a792",
+          "quote": "US Senate passes new chip export controls"
+        }
+      ]
+    },
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": [
+        "c5"
+      ],
+      "explanation": "Outlets differ in how severe they describe Trump's own warning about the bill's economic cost, from general harm to a large-scale trade war.",
+      "quotes": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
+          "quote": "the bill would hurt the U.S. economy"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "6b2f25790700802d1f3150514ec03031e21bcec4",
+          "quote": "likely cause a large-scale trade war, and worse"
         }
       ]
     }

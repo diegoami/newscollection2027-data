@@ -89,8 +89,24 @@
       "published": "2026-12-25T00:33:24Z",
       "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
       "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+    },
+    {
+      "item_id": "54b5490e5ea22f6052dc24959b9244578b8f9c02",
+      "lede": "President Trump said that the bill would hurt the U.S. economy.",
+      "outlet": "tomshardware",
+      "published": "2026-12-25T12:37:27Z",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures"
+    },
+    {
+      "item_id": "6b2f25790700802d1f3150514ec03031e21bcec4",
+      "lede": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "outlet": "bbc-technology",
+      "published": "2026-12-25T14:01:20Z",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
     }
   ],
   "status": "analyzed",
-  "version": 2
+  "version": 3
 }
