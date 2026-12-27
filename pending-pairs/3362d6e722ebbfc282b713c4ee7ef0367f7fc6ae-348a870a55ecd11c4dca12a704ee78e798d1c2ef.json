@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3362d6e722ebbfc282b713c4ee7ef0367f7fc6ae",
+    "lede": "Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.",
+    "outlet": "tomshardware",
+    "published": "2026-12-25T11:44:57Z",
+    "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+    "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added"
+  },
+  "b": {
+    "item_id": "348a870a55ecd11c4dca12a704ee78e798d1c2ef",
+    "lede": "WinPOPBit 1.1 patches Windows 11 to boot on AMD\u2019s Athlon 64 and Intel\u2019s Core 2 Duo by emulating CPU instructions they lack.",
+    "outlet": "tomshardware",
+    "published": "2026-12-27T12:20:00Z",
+    "title": "Modders break Windows 11\u2019s \u2018unbreakable\u2019 CPU requirement \u2014 now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+    "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus"
+  },
+  "score": 0.605972
+}
