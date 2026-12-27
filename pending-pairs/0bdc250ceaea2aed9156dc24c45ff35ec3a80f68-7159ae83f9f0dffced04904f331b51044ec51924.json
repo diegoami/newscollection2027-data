@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+    "lede": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T14:00:43Z",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  "b": {
+    "item_id": "7159ae83f9f0dffced04904f331b51044ec51924",
+    "lede": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-27T16:40:59Z",
+    "title": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+  },
+  "score": 0.656975
+}

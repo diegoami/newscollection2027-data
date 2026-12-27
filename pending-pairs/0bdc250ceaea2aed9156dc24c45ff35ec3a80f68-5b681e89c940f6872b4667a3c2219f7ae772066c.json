@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "0bdc250ceaea2aed9156dc24c45ff35ec3a80f68",
+    "lede": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-24T14:00:43Z",
+    "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  "b": {
+    "item_id": "5b681e89c940f6872b4667a3c2219f7ae772066c",
+    "lede": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-27T15:37:46Z",
+    "title": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+  },
+  "score": 0.619181
+}
