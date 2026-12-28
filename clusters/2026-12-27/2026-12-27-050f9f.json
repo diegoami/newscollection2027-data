@@ -1,0 +1,24 @@
+{
+  "anchor": "7159ae83f9f0dffced04904f331b51044ec51924",
+  "id": "2026-12-27-050f9f",
+  "items": [
+    {
+      "item_id": "7159ae83f9f0dffced04904f331b51044ec51924",
+      "lede": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "outlet": "bleepingcomputer",
+      "published": "2026-12-27T16:40:59Z",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+      "item_id": "740459231b1672dc82864985f305046725dc9957",
+      "lede": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised \u201climited information about some customers.\"",
+      "outlet": "techcrunch",
+      "published": "2026-12-27T17:18:49Z",
+      "title": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}
