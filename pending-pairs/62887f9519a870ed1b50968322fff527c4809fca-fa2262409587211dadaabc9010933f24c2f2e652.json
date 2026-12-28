@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "62887f9519a870ed1b50968322fff527c4809fca",
+    "lede": "A duo of open-source tools, called Project Malum and Pectin, can install and run macOS 27.2.1 directly on a Raspberry Pi 5, Compute Module 5 (IO Board), or Pi 500+ through kernelcache translation and a custom Metal graphics driver.",
+    "outlet": "tomshardware",
+    "published": "2026-12-26T14:30:00Z",
+    "title": "macOS 27 runs natively on a Raspberry Pi 5 with a single command",
+    "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required"
+  },
+  "b": {
+    "item_id": "fa2262409587211dadaabc9010933f24c2f2e652",
+    "lede": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video series outlines the process, including modifications to the original motherboard, a keyboard deep-clean, and sparky power bank mishaps.",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T11:00:00Z",
+    "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank"
+  },
+  "score": 0.571655
+}

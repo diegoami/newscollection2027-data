@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a",
+    "lede": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T15:23:54Z",
+    "title": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+  },
+  "b": {
+    "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+    "lede": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a test to catch account farms and resellers, but the company hasn't clarified what data was",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T15:05:00Z",
+    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+  },
+  "score": 0.673336
+}
