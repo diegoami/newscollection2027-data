@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "272320653900d377bdc8f83c53a33da90b0f56ab",
+    "lede": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T11:00:00Z",
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU \u2014 experimental gpucc hits 61x in SQLite, with major performance catches",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+  },
+  "b": {
+    "item_id": "4b43e2d3a50e6f2e20774b90946c919bb92731eb",
+    "lede": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T13:00:00Z",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash \u2014 RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  "score": 0.583377
+}

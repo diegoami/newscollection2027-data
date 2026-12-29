@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "524da6f3b0aaf58d73d892e1a858085f588693c0",
+    "lede": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T08:14:58Z",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  "b": {
+    "item_id": "9f189192657b580a2db94a08f5070826fabea4c8",
+    "lede": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T15:45:22Z",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  },
+  "score": 0.665159
+}

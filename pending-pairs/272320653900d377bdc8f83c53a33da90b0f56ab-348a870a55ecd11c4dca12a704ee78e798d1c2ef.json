@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "272320653900d377bdc8f83c53a33da90b0f56ab",
+    "lede": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T11:00:00Z",
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU \u2014 experimental gpucc hits 61x in SQLite, with major performance catches",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+  },
+  "b": {
+    "item_id": "348a870a55ecd11c4dca12a704ee78e798d1c2ef",
+    "lede": "WinPOPBit 1.1 patches Windows 11 to boot on AMD\u2019s Athlon 64 and Intel\u2019s Core 2 Duo by emulating CPU instructions they lack.",
+    "outlet": "tomshardware",
+    "published": "2026-12-27T12:20:00Z",
+    "title": "Modders break Windows 11\u2019s \u2018unbreakable\u2019 CPU requirement \u2014 now boots on Core 2 Duo, Athlon 64, and 64-bit Pentium 4 CPUs",
+    "url": "https://www.tomshardware.com/software/windows/modders-break-windows-11s-unbreakable-cpu-requirement-now-boots-on-core-2-duo-athlon-64-and-64-bit-pentium-4-cpus"
+  },
+  "score": 0.585622
+}
