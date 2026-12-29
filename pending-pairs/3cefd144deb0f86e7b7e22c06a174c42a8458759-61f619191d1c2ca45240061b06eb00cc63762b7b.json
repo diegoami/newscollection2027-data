@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+    "lede": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T15:00:16Z",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  "b": {
+    "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+    "lede": "It's unclear exactly what the attacker obtained.",
+    "outlet": "engadget",
+    "published": "2026-12-29T16:10:24Z",
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+  },
+  "score": 0.799003
+}

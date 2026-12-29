@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+    "lede": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T15:00:16Z",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  "b": {
+    "item_id": "524da6f3b0aaf58d73d892e1a858085f588693c0",
+    "lede": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T08:14:58Z",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  "score": 0.588362
+}

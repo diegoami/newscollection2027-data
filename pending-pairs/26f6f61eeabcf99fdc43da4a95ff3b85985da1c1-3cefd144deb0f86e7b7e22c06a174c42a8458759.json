@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "26f6f61eeabcf99fdc43da4a95ff3b85985da1c1",
+    "lede": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T19:17:32Z",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+  },
+  "b": {
+    "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+    "lede": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T15:00:16Z",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  "score": 0.606437
+}

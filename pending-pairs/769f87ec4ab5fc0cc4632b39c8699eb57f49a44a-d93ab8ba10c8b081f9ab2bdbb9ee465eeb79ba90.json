@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "769f87ec4ab5fc0cc4632b39c8699eb57f49a44a",
+    "lede": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T19:59:35Z",
+    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+  },
+  "b": {
+    "item_id": "d93ab8ba10c8b081f9ab2bdbb9ee465eeb79ba90",
+    "lede": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T20:36:45Z",
+    "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+  },
+  "score": 0.594259
+}

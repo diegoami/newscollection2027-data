@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+    "lede": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T15:00:16Z",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  "b": {
+    "item_id": "9f189192657b580a2db94a08f5070826fabea4c8",
+    "lede": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T15:45:22Z",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  },
+  "score": 0.625346
+}

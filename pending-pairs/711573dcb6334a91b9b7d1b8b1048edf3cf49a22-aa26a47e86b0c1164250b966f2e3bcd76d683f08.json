@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+    "lede": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-29T11:11:29Z",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  "b": {
+    "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08",
+    "lede": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T14:43:10Z",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+  },
+  "score": 0.674108
+}
