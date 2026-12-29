@@ -1,0 +1,40 @@
+{
+  "anchor": "01a804c278f9d42442c5431a1ff32dfb1444e009",
+  "id": "2026-12-28-a11069",
+  "items": [
+    {
+      "item_id": "01a804c278f9d42442c5431a1ff32dfb1444e009",
+      "lede": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-28T03:37:58Z",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+    },
+    {
+      "item_id": "6888ba84126b37b2075da084486153835c63a4fb",
+      "lede": "Megaspeed scrutinised after revelations \u200bNvidia CEO Jensen Huang had an \u200baffair with alleged Chinese spy Alice Huang Singapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping smuggle advanced Nvidia AI chips to China. The spotlight has turned on Megaspeed after revelations former executive Alice Huang \u2013 who is alleged to be a",
+      "outlet": "theguardian",
+      "published": "2026-12-28T06:00:34Z",
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+    },
+    {
+      "item_id": "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
+      "lede": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "outlet": "tomshardware",
+      "published": "2026-12-28T13:28:14Z",
+      "title": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "url": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds"
+    },
+    {
+      "item_id": "4aeca8392534d160790779007fa8e7397a88142c",
+      "lede": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "outlet": "techcrunch",
+      "published": "2026-12-28T21:24:37Z",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,103 @@
+{
+  "cluster_id": "2026-12-28-a11069",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Singapore charges Megaspeed over alleged illegal AI server transfer",
+  "summary": "Singapore has charged Megaspeed, a former Nvidia customer, over an alleged conspiracy to illegally transfer AI servers worth about $162 million. The charges follow revelations that former executive Alice Huang, alleged to be a Chinese spy, had an affair with Nvidia CEO Jensen Huang. TechCrunch reports the case is separate from the U.S. export investigation, while the Guardian links it to Nvidia chip smuggling.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Singapore has brought criminal charges against Megaspeed over an alleged illegal transfer of AI servers linked to Nvidia.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "01a804c278f9d42442c5431a1ff32dfb1444e009",
+          "quote": "first country to charge Megaspeed"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "6888ba84126b37b2075da084486153835c63a4fb",
+          "quote": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
+          "quote": "charged by Singapore over claimed $162 million in AI server movements"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "4aeca8392534d160790779007fa8e7397a88142c",
+          "quote": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The case concerns an alleged conspiracy to illegally transfer AI servers worth about $162 million.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "3844db188f1acb3758c5862a8d14b8b5b34a9d19",
+          "quote": "an alleged conspiracy to transfer 576 AI servers worth $161.84 million"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "4aeca8392534d160790779007fa8e7397a88142c",
+          "quote": "the alleged illegal transfer of about $162 million in servers containing Nvidia chips"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The charges follow revelations that a former Megaspeed executive, alleged Chinese spy Alice Huang, had an affair with Nvidia CEO Jensen Huang.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "01a804c278f9d42442c5431a1ff32dfb1444e009",
+          "quote": "an ex-executive's affair with Jensen Huang"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "6888ba84126b37b2075da084486153835c63a4fb",
+          "quote": "Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spy Alice Huang"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Megaspeed is due back in court in late February, separate from the U.S. export investigation.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "4aeca8392534d160790779007fa8e7397a88142c",
+          "quote": "The case is separate from the U.S. export investigation, and the company is due back in court in late February."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "The Guardian frames the Singapore case as linked to Nvidia chip smuggling, while TechCrunch says the Singapore case is separate from the ongoing U.S. export investigation into the company.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "6888ba84126b37b2075da084486153835c63a4fb",
+          "quote": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "4aeca8392534d160790779007fa8e7397a88142c",
+          "quote": "The case is separate from the U.S. export investigation"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

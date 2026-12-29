@@ -1,0 +1,82 @@
+{
+  "cluster_id": "2026-12-28-d8c947",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Trump won't sign new AI chip export bill but won't veto it",
+  "summary": "Trump said he will not sign new legislation tightening export controls on AI chips to China, but will also not veto it, letting the bill become law. He called the legislation misguided and warned it would seriously damage relations with China. Tom's Hardware reports the bundled legislation includes the AI Overwatch Act, the Chip Security Act, and the MATCH Act.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Trump says he will not sign the new legislation tightening controls on AI chip exports to China.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "be0c899e3043db53e1029f9d93e4fd6daa315384",
+          "quote": "he will not sign new chip export control legislation"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "15b7a4e9afcab762f290d1a57dcb7122a87e0dc6",
+          "quote": "refuses to sign tougher AI export control bill"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
+          "quote": "he won’t sign or veto new AI chip restrictions on China"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The legislation will become law regardless, because Trump will not veto it.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "be0c899e3043db53e1029f9d93e4fd6daa315384",
+          "quote": "allowing the measure to become law"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "15b7a4e9afcab762f290d1a57dcb7122a87e0dc6",
+          "quote": "will let it become law"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
+          "quote": "it’s set to become law anyway"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The bundled legislation includes the AI Overwatch Act, the Chip Security Act, and the MATCH Act.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dd9b5dbc23d232eb3ff6d1a2450a2c00efcab1f",
+          "quote": "AI Overwatch Act, the Chip Security Act, and the MATCH Act"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Trump calls the legislation misguided and warns it would seriously damage relations with China.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "be0c899e3043db53e1029f9d93e4fd6daa315384",
+          "quote": "misguided legislation"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "15b7a4e9afcab762f290d1a57dcb7122a87e0dc6",
+          "quote": "will do \"serious damage to our relationship with China.\""
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

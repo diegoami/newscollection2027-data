@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-28-0cd1dd",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Samsung preps 1,100Hz QD-OLED panel for CES 2027",
+  "summary": "Tom's Hardware reports Samsung is preparing a QD-OLED panel supporting both 600Hz and 1,100Hz modes for CES 2027, alongside a 5K display and new anti-reflection technology for office monitors. Engadget confirms the 1,100Hz refresh rate but gives no further technical detail.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Samsung is preparing a QD-OLED panel with a 1,100Hz refresh rate, shown ahead of CES 2027.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "388fd33d94db47eae1ca74815cc69554e26e5104",
+          "quote": "Samsung preps first 1,100 Hz QD-OLED panel for CES 2027"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "6bbbf4edf17b6dd074791139968bb1784bffcf65",
+          "quote": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The panel also supports a lower 600Hz mode alongside the 1,100Hz mode.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "388fd33d94db47eae1ca74815cc69554e26e5104",
+          "quote": "The upcoming QD-OLED panel supports both 600Hz and 1,100Hz modes"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "388fd33d94db47eae1ca74815cc69554e26e5104",
+          "quote": "Samsung's expanded lineup also includes a 5K display and new anti-reflection technology for office monitors"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

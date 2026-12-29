@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-28-24f6ee",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Anthropic disables hidden Claude Desktop data-collection component",
+  "summary": "Anthropic disabled Umber Finch, a hidden component in Claude Desktop for Windows and macOS, after privacy backlash. Bleeping Computer describes it as a device-fingerprinting mechanism, while Tom's Hardware reports it could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and keyboard and mouse input, and that Anthropic's Addy Osmani called it a test to catch account farms and resellers.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Anthropic disabled Umber Finch, a hidden data-collection component in Claude Desktop, after privacy backlash.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+          "quote": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a",
+          "quote": "an extensive data-collection module called Umber Finch"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The component could generate a 136-field report covering hardware identifiers, TPM/Secure Boot status, proxy/port data, and keyboard/mouse input counts.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+          "quote": "could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Anthropic's Addy Osmani said the component was a test meant to catch account farms and resellers.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+          "quote": "Addy Osmani says it was a test to catch account farms and resellers"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

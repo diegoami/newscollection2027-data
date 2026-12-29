@@ -1,51 +1,76 @@
 {
   "cluster_id": "2026-12-27-050f9f",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-28T02:11:49Z",
-  "headline": "Vodafone confirms customer data breach; outlets differ on how serious it was",
-  "summary": "Vodafone confirmed a cyberattack, which it described as compromising only limited information about some customers. BleepingComputer reported the breach exposed personal information, bank account details, and partial payment card data for fewer than 25,000 UK customers, a more serious characterization than Vodafone's own description reported by TechCrunch.",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Vodafone discloses December cyberattack affecting some UK customers",
+  "summary": "Vodafone confirmed a 22 December cyberattack that it says compromised limited information about fewer than 25,000 UK customers. Bleeping Computer reports the breach potentially exposed personal information, bank account details, and partial payment card data, while the Guardian and TechCrunch cite Vodafone's own description of the breach as limited.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Vodafone confirmed a cyberattack or data breach affecting some customers.",
+      "statement": "Vodafone disclosed a cyberattack that it says compromised only limited information about some customers.",
       "sources": [
-        {"outlet": "bleepingcomputer", "item_id": "7159ae83f9f0dffced04904f331b51044ec51924", "quote": "Vodafone data breach exposes banking details of some UK customers"},
-        {"outlet": "techcrunch", "item_id": "740459231b1672dc82864985f305046725dc9957", "quote": "Vodafone says cyberattack affected \u2018limited information about some customers\u2019"}
+        {
+          "outlet": "theguardian",
+          "item_id": "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
+          "quote": "limited information about some customers"
+        },
+        {
+          "outlet": "techcrunch",
+          "item_id": "740459231b1672dc82864985f305046725dc9957",
+          "quote": "limited information about some customers"
+        }
       ]
     },
     {
       "id": "c2",
-      "statement": "The breach potentially exposed banking and partial payment card details.",
+      "statement": "Vodafone says fewer than 25,000 UK customers were affected by the 22 December breach.",
       "sources": [
-        {"outlet": "bleepingcomputer", "item_id": "7159ae83f9f0dffced04904f331b51044ec51924", "quote": "bank account details, and partial payment card information"}
+        {
+          "outlet": "theguardian",
+          "item_id": "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
+          "quote": "fewer than 25,000 customers affected by 22 December breach"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "7159ae83f9f0dffced04904f331b51044ec51924",
+          "quote": "affecting fewer than 25,000 UK customers"
+        }
       ]
     },
     {
       "id": "c3",
-      "statement": "The underlying cyberattack occurred on December 22.",
+      "statement": "The breach potentially exposed personal information, bank account details, and partial payment card information.",
       "sources": [
-        {"outlet": "techcrunch", "item_id": "740459231b1672dc82864985f305046725dc9957", "quote": "a cyberattack on December 22"}
-      ]
-    },
-    {
-      "id": "c4",
-      "statement": "Fewer than 25,000 UK customers were affected.",
-      "sources": [
-        {"outlet": "bleepingcomputer", "item_id": "7159ae83f9f0dffced04904f331b51044ec51924", "quote": "affecting fewer than 25,000 UK customers"}
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "7159ae83f9f0dffced04904f331b51044ec51924",
+          "quote": "potentially exposing personal information, bank account details, and partial payment card information"
+        }
       ]
     }
   ],
   "discrepancies": [
     {
       "kind": "framing",
-      "severity": "medium",
-      "claim_ids": ["c1", "c2"],
-      "explanation": "BleepingComputer highlights exposure of banking and payment card details, while TechCrunch reports Vodafone's own, more minimizing description of the breach.",
+      "severity": "low",
+      "claim_ids": [
+        "c1",
+        "c3"
+      ],
+      "explanation": "Bleeping Computer specifies bank account and payment card details were exposed, while the Guardian and TechCrunch report only Vodafone's own, vaguer description of the breach.",
       "quotes": [
-        {"outlet": "bleepingcomputer", "item_id": "7159ae83f9f0dffced04904f331b51044ec51924", "quote": "bank account details, and partial payment card information"},
-        {"outlet": "techcrunch", "item_id": "740459231b1672dc82864985f305046725dc9957", "quote": "limited information about some customers"}
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "7159ae83f9f0dffced04904f331b51044ec51924",
+          "quote": "potentially exposing personal information, bank account details, and partial payment card information"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "eef8fcc4be880d4c169e1d53287467fc7d8bc261",
+          "quote": "limited information about some customers"
+        }
       ]
     }
   ],

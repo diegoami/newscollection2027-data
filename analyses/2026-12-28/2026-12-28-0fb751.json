@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-28-0fb751",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-29T02:12:14Z",
+  "headline": "Springer Nature takes systems offline after Christmas Eve cyberattack",
+  "summary": "Springer Nature detected a cyberattack around 24 December and took some systems and digital platforms offline while investigating, Bleeping Computer reports. The Verge reports that Nature, BioMed Central, and other Springer Nature websites have been unavailable for three days, and that the publisher described the suspension as proactive.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Springer Nature detected a cyberattack around 24 December and took some systems offline while investigating.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "c16969f7c5b6dd55e6b0c135dbf4cdd0d9fa1e37",
+          "quote": "Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "64c11c067fd039bc16bbe0d0ba29de471f38e1f3",
+          "quote": "the publisher detected a cyberattack on December 24th"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Nature, BioMed Central, and other Springer Nature websites have been unavailable for three days as a result.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "64c11c067fd039bc16bbe0d0ba29de471f38e1f3",
+          "quote": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Springer Nature said it had proactively suspended some systems while investigating the incident.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "64c11c067fd039bc16bbe0d0ba29de471f38e1f3",
+          "quote": "proactively suspended some systems"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
