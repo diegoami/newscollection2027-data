@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+    "lede": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-30T14:28:47Z",
+    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  "b": {
+    "item_id": "ed22300eca76331cce377be952b331701cf13608",
+    "lede": "The FBI is reportedly on the case",
+    "outlet": "theregister",
+    "published": "2026-12-29T23:24:30Z",
+    "title": "Google cries thief as attacker steals code from two AI models",
+    "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+  },
+  "score": 0.611416
+}

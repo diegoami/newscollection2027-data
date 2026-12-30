@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27f49003ddfe24d735b7620cf5d7b4dba1516997",
+    "lede": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T13:58:29Z",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  "b": {
+    "item_id": "d98d15f21a0a9bb85919abad62fd3894f0577857",
+    "lede": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T22:51:08Z",
+    "title": "Japan suspends some online services after My Number Portal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  },
+  "score": 0.66962
+}

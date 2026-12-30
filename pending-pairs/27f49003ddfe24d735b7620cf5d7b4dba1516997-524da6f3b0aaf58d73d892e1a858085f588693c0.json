@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27f49003ddfe24d735b7620cf5d7b4dba1516997",
+    "lede": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T13:58:29Z",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  "b": {
+    "item_id": "524da6f3b0aaf58d73d892e1a858085f588693c0",
+    "lede": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T08:14:58Z",
+    "title": "Citrix discloses breach, urges customers to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  "score": 0.620051
+}

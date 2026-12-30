@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+    "lede": "Google is responding to the government's warnings around AI and cybersecurity.",
+    "outlet": "engadget",
+    "published": "2026-12-29T10:06:37Z",
+    "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+    "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+  },
+  "b": {
+    "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+    "lede": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-30T14:28:47Z",
+    "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+    "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+  },
+  "score": 0.601436
+}

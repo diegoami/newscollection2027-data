@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27f49003ddfe24d735b7620cf5d7b4dba1516997",
+    "lede": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T13:58:29Z",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  "b": {
+    "item_id": "9f189192657b580a2db94a08f5070826fabea4c8",
+    "lede": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T15:45:22Z",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  },
+  "score": 0.585392
+}
