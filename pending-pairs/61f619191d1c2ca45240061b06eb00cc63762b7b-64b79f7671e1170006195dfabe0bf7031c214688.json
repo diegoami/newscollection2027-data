@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+    "lede": "It's unclear exactly what the attacker obtained.",
+    "outlet": "engadget",
+    "published": "2026-12-29T16:10:24Z",
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+  },
+  "b": {
+    "item_id": "64b79f7671e1170006195dfabe0bf7031c214688",
+    "lede": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+    "outlet": "tomshardware",
+    "published": "2026-12-30T11:00:00Z",
+    "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+  },
+  "score": 0.665067
+}

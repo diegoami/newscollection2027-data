@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "17a9de14ad22c3380b10688cfbed48977be2a5dc",
+    "lede": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-26T15:32:34Z",
+    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+  },
+  "b": {
+    "item_id": "b31abb41083e3eaa05a1d40870ce8cae39c2c871",
+    "lede": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T09:16:32Z",
+    "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+  },
+  "score": 0.85149
+}

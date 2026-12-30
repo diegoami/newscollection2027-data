@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b43e2d3a50e6f2e20774b90946c919bb92731eb",
+    "lede": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T13:00:00Z",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash \u2014 RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  "b": {
+    "item_id": "d5da642a6a9ebc05bc75cc1441ac6d5df8f08b4c",
+    "lede": "Scorpion\u2019s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+    "outlet": "tomshardware",
+    "published": "2026-12-30T13:00:00Z",
+    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did \u2014 RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks"
+  },
+  "score": 0.712194
+}
