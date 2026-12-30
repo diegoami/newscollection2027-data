@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+    "lede": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users\u2019 computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from",
+    "outlet": "theguardian",
+    "published": "2026-12-29T21:57:03Z",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  "b": {
+    "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+    "lede": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-29T11:11:29Z",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  "score": 0.697872
+}

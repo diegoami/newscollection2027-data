@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "26f6f61eeabcf99fdc43da4a95ff3b85985da1c1",
+    "lede": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T19:17:32Z",
+    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+  },
+  "b": {
+    "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+    "lede": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-30T03:43:45Z",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+  },
+  "score": 0.608102
+}

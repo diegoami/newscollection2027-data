@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+    "lede": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users\u2019 computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from",
+    "outlet": "theguardian",
+    "published": "2026-12-29T21:57:03Z",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  "b": {
+    "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+    "lede": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a test to catch account farms and resellers, but the company hasn't clarified what data was",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T15:05:00Z",
+    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+  },
+  "score": 0.657096
+}

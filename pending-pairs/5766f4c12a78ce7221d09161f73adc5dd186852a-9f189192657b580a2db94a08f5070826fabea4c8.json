@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+    "lede": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-30T03:43:45Z",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+  },
+  "b": {
+    "item_id": "9f189192657b580a2db94a08f5070826fabea4c8",
+    "lede": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-28T15:45:22Z",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+  },
+  "score": 0.578455
+}
