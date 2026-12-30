@@ -1,51 +1,77 @@
 {
   "cluster_id": "2026-12-28-24f6ee",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-29T02:12:14Z",
-  "headline": "Anthropic disables hidden Claude Desktop data-collection component",
-  "summary": "Anthropic disabled Umber Finch, a hidden component in Claude Desktop for Windows and macOS, after privacy backlash. Bleeping Computer describes it as a device-fingerprinting mechanism, while Tom's Hardware reports it could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and keyboard and mouse input, and that Anthropic's Addy Osmani called it a test to catch account farms and resellers.",
+  "generated_at": "2026-12-30T02:09:36Z",
+  "headline": "Anthropic removes hidden device-scanning module from Claude Desktop",
+  "summary": "Anthropic disabled a hidden telemetry module, Umber Finch, in Claude Desktop after backlash calling it spyware. Outlets say it could profile device hardware and was found by a researcher; Anthropic says under 10% of personal-plan users were enrolled and it is deleting the collected data.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Anthropic disabled Umber Finch, a hidden data-collection component in Claude Desktop, after privacy backlash.",
+      "statement": "Anthropic removed a hidden device-scanning module called Umber Finch from Claude Desktop after backlash describing it as spyware.",
       "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
-          "quote": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop"
-        },
-        {
-          "outlet": "bleepingcomputer",
-          "item_id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a",
-          "quote": "an extensive data-collection module called Umber Finch"
-        }
+        {"outlet": "tomshardware", "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4", "quote": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"},
+        {"outlet": "bleepingcomputer", "item_id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a", "quote": "Anthropic removes Claude app system scanner after privacy backlash"},
+        {"outlet": "theverge", "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22", "quote": "Anthropic removes Claude feature that silently scanned your devices"},
+        {"outlet": "engadget", "item_id": "27632e2a75872a1e93905290e9107d0ddcd442e4", "quote": "Anthropic removes device fingerprinting code from Claude apps following public backlash"}
       ]
     },
     {
       "id": "c2",
-      "statement": "The component could generate a 136-field report covering hardware identifiers, TPM/Secure Boot status, proxy/port data, and keyboard/mouse input counts.",
+      "statement": "The module could compile a report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and keyboard and mouse input counts.",
       "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
-          "quote": "could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input"
-        }
+        {"outlet": "tomshardware", "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4", "quote": "a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input"}
       ]
     },
     {
       "id": "c3",
-      "statement": "Anthropic's Addy Osmani said the component was a test meant to catch account farms and resellers.",
+      "statement": "A researcher found the module performed 153 native system queries about his PC.",
       "sources": [
-        {
-          "outlet": "tomshardware",
-          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
-          "quote": "Addy Osmani says it was a test to catch account farms and resellers"
-        }
+        {"outlet": "theverge", "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22", "quote": "it performed 153 native system queries about his PC"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08", "quote": "Hidden Claude Code data collector used on less than 10% of users"},
+        {"outlet": "engadget", "item_id": "27632e2a75872a1e93905290e9107d0ddcd442e4", "quote": "fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Anthropic is deleting all data collected during the test.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08", "quote": "is deleting all data collected during the test"}
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Addy Osmani said the module was a test meant to catch account farms and resellers.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4", "quote": "Addy Osmani says it was a test to catch account farms and resellers"}
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "The module was uncovered by developer WildVariable.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22", "quote": "The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable"}
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "medium",
+      "claim_ids": ["c1", "c4"],
+      "explanation": "One headline names the removed feature a Claude Code data collector while other outlets, including the same outlet's own lede, describe it as part of Claude Desktop.",
+      "quotes": [
+        {"outlet": "bleepingcomputer", "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08", "quote": "Hidden Claude Code data collector used on less than 10% of users"},
+        {"outlet": "tomshardware", "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4", "quote": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations"}
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

@@ -1,0 +1,35 @@
+{
+  "cluster_id": "2026-12-28-baf560",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-30T02:09:36Z",
+  "headline": "Pentagon removes Chinese memory maker CXMT from military blacklist",
+  "summary": "The US Department of Defense removed Chinese memory chip maker CXMT from its list of companies tied to the Chinese military, a move reported to open the door to more DRAM reaching federal contractors, with Apple reportedly interested in using CXMT's chips.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The US Department of Defense removed Chinese memory maker CXMT from its list of Chinese military-linked companies.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "f4e6240feef52f8c126fed0aab3a3ee181937579", "quote": "removing Chinese memory maker ChangXin Memory Technologies, or CXMT, from a list of Chinese military companies"},
+        {"outlet": "engadget", "item_id": "94dfed69dacdf5af38f811d4d6350470a9ecda0b", "quote": "removed CXMT from the list of companies with ties to the Chinese military"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The move is expected to allow more DRAM to flow to federal contractors.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "f4e6240feef52f8c126fed0aab3a3ee181937579", "quote": "to allow more DRAM to flow to federal contractors"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Apple is reportedly looking to use CXMT's memory chips.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "94dfed69dacdf5af38f811d4d6350470a9ecda0b", "quote": "Apple is reportedly looking to use its memory chips"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

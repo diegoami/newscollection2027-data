@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-29-a0868a",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-30T02:09:36Z",
+  "headline": "Google confirms hackers stole code from two Gemini AI models",
+  "summary": "Google disclosed that a hacker broke into a cloud testing environment hosting its Gemini models and stole code from two of them, Gemini 4 Hydrogen and 4 Carbon, over Christmas Eve and Christmas Day. One outlet says it remains unclear exactly what the attacker obtained.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Google confirmed hackers stole code from two of its Gemini AI models after a breach.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759", "quote": "Google confirms hackers stole Gemini 4 AI model code in breach"},
+        {"outlet": "engadget", "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b", "quote": "Google says a hacker stole code from two of its Gemini AI models"},
+        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "Cyber-attackers steal code linked to Google’s Gemini AI models"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The breach involved a threat actor breaking into a cloud testing environment hosting the Gemini models.",
+      "sources": [
+        {"outlet": "bleepingcomputer", "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759", "quote": "a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models"},
+        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "The tech company said on Tuesday that a hacker broke into"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The two affected models were Gemini 4 Hydrogen and 4 Carbon.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "Gemini 4 Hydrogen and 4 Carbon targeted in hack"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The breach occurred on Christmas Eve and Christmas Day.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "hosting its Gemini models on Christmas Eve and Christmas Day"}
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "It remains unclear exactly what the attacker obtained.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b", "quote": "It's unclear exactly what the attacker obtained"}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}
