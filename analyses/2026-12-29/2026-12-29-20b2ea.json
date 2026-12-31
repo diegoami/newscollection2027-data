@@ -1,0 +1,62 @@
+{
+  "cluster_id": "2026-12-29-20b2ea",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "Musk, Zuckerberg, Altman and Amodei set to testify before Congress on AI",
+  "summary": "Tech executives including Elon Musk, Mark Zuckerberg, Sam Altman and Anthropic's Dario Amodei are set to testify before US lawmakers on AI, as Democrats push to regulate the technology. One report adds that Google's Sundar Pichai will also attend the hearing, which is set for February 9.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Elon Musk, Mark Zuckerberg, Sam Altman and Dario Amodei are set to testify before Congress on AI.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "26b295a4abdcf81dc9b0d5a727f610219d7ace3b",
+          "quote": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "ce11a56986cd5146205105376caeab45ce3692f0",
+          "quote": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The hearing is scheduled for February 9.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "ce11a56986cd5146205105376caeab45ce3692f0",
+          "quote": "will also attend the Feb 9 hearing."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Five of the world's most prominent technology executives will testify as Democrats push to regulate AI.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "26b295a4abdcf81dc9b0d5a727f610219d7ace3b",
+          "quote": "Five of the world’s most prominent technology executives, including Elon Musk , Mark Zuckerberg and Sam Altman , will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence ."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Google CEO Sundar Pichai will also attend the hearing.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "ce11a56986cd5146205105376caeab45ce3692f0",
+          "quote": "Anthropic CEO Dario Amodei and Google CEO Sundar Pichai will also attend the Feb 9 hearing."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

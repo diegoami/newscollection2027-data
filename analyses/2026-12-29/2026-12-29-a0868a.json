@@ -1,51 +1,145 @@
 {
   "cluster_id": "2026-12-29-a0868a",
-  "cluster_version": 1,
+  "cluster_version": 2,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-30T02:09:36Z",
-  "headline": "Google confirms hackers stole code from two Gemini AI models",
-  "summary": "Google disclosed that a hacker broke into a cloud testing environment hosting its Gemini models and stole code from two of them, Gemini 4 Hydrogen and 4 Carbon, over Christmas Eve and Christmas Day. One outlet says it remains unclear exactly what the attacker obtained.",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "Hackers steal Gemini 4 model code from Google; FBI reportedly probing",
+  "summary": "Google confirmed that an attacker breached a cloud testing environment using an employee credential and stole code related to its Gemini 4 Hydrogen and Carbon AI models. Google has not said whether the models' weights were taken, and the full extent of the theft remains unclear. The FBI is reportedly investigating, and the incident is described as part of a wider wave of AI-linked cyberattacks.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Google confirmed hackers stole code from two of its Gemini AI models after a breach.",
+      "statement": "Google confirmed hackers stole code from two of its Gemini AI models after breaching a cloud testing environment.",
       "sources": [
-        {"outlet": "bleepingcomputer", "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759", "quote": "Google confirms hackers stole Gemini 4 AI model code in breach"},
-        {"outlet": "engadget", "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b", "quote": "Google says a hacker stole code from two of its Gemini AI models"},
-        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "Cyber-attackers steal code linked to Google’s Gemini AI models"}
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+          "quote": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+          "quote": "Google says a hacker stole code from two of its Gemini AI models"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "ed22300eca76331cce377be952b331701cf13608",
+          "quote": "Google cries thief as attacker steals code from two AI models"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+          "quote": "Google says cutting-edge AI code stolen in Christmas hack"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+          "quote": "the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models"
+        }
       ]
     },
     {
       "id": "c2",
-      "statement": "The breach involved a threat actor breaking into a cloud testing environment hosting the Gemini models.",
+      "statement": "The stolen code related to the Gemini 4 Hydrogen and Gemini 4 Carbon models.",
       "sources": [
-        {"outlet": "bleepingcomputer", "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759", "quote": "a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models"},
-        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "The tech company said on Tuesday that a hacker broke into"}
+        {
+          "outlet": "tomshardware",
+          "item_id": "64b79f7671e1170006195dfabe0bf7031c214688",
+          "quote": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
+          "quote": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says"
+        }
       ]
     },
     {
       "id": "c3",
-      "statement": "The two affected models were Gemini 4 Hydrogen and 4 Carbon.",
+      "statement": "The attacker breached a Google cloud testing environment using an employee credential.",
       "sources": [
-        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "Gemini 4 Hydrogen and 4 Carbon targeted in hack"}
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+          "quote": "a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "64b79f7671e1170006195dfabe0bf7031c214688",
+          "quote": "from a test environment using an employee credential"
+        }
       ]
     },
     {
       "id": "c4",
-      "statement": "The breach occurred on Christmas Eve and Christmas Day.",
+      "statement": "Google stopped short of confirming the models' weights were accessed, and outlets say the extent of the theft is unclear.",
       "sources": [
-        {"outlet": "theguardian", "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef", "quote": "hosting its Gemini models on Christmas Eve and Christmas Day"}
+        {
+          "outlet": "tomshardware",
+          "item_id": "64b79f7671e1170006195dfabe0bf7031c214688",
+          "quote": "it stopped short of saying that the weights of those models were accessed"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+          "quote": "It's unclear exactly what the attacker obtained."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+          "quote": "though the extent of what was stolen from the Gemini 4"
+        }
       ]
     },
     {
       "id": "c5",
-      "statement": "It remains unclear exactly what the attacker obtained.",
+      "statement": "The FBI is investigating the breach.",
       "sources": [
-        {"outlet": "engadget", "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b", "quote": "It's unclear exactly what the attacker obtained"}
+        {
+          "outlet": "theregister",
+          "item_id": "ed22300eca76331cce377be952b331701cf13608",
+          "quote": "The FBI is reportedly on the case"
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+          "quote": "Google’s Gemini AI code breach is being investigated by the FBI"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "The breach is described as part of a broader wave of cyberattacks linked to advanced AI systems.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+          "quote": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems."
+        }
       ]
     }
   ],
-  "discrepancies": [],
-  "agreement": "full"
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c1"
+      ],
+      "explanation": "The Register's headline casts the breach with skeptical framing ('cries thief'), while other outlets report it as Google-confirmed fact.",
+      "quotes": [
+        {
+          "outlet": "theregister",
+          "item_id": "ed22300eca76331cce377be952b331701cf13608",
+          "quote": "Google cries thief as attacker steals code from two AI models"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+          "quote": "Google confirms hackers stole Gemini 4 AI model code in breach"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
 }

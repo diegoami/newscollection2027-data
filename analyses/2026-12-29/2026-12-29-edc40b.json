@@ -1,0 +1,120 @@
+{
+  "cluster_id": "2026-12-29-edc40b",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "Meta AI chief apologizes after leaked audio showed him calling humans 'stupid'",
+  "summary": "Leaked audio revealed Meta AI chief Alexandr Wang telling startup founders that humans are 'stupid', using a slur and predicting AI would outrun human capability and replace workers. The recording, reported by The New York Times, contrasted with Meta's public messaging about AI, according to one outlet. Wang later apologized for his language, saying his comments had been taken out of context.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Leaked audio captured Meta AI chief Alexandr Wang calling humans 'stupid' and using a slur.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+          "quote": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "b0262e27c2224b6dea5dc042c8042bf0fbc26097",
+          "quote": "Meta AI chief says 'humans are so stupid' in leaked comments"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "cdf7ddde83f1a5239e24ba1119da15e357f3edad",
+          "quote": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
+          "quote": "called humans “stupid” and “retards”."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Wang made the remarks to a room of startup founders at a private event.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+          "quote": "told a room of startup founders at a private event this year"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
+          "quote": "who was speaking at a private event last summer"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The recording was obtained and reported by The New York Times.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+          "quote": "reports The New York Times."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Wang also described the company's previous AI work as a \"s**t show.\"",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "b0262e27c2224b6dea5dc042c8042bf0fbc26097",
+          "quote": "described the company's previous AI work as a \"s**t show.\""
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "statement": "Wang apologized for his language, saying the comments had been taken out of context.",
+      "sources": [
+        {
+          "outlet": "bbc-technology",
+          "item_id": "cdf7ddde83f1a5239e24ba1119da15e357f3edad",
+          "quote": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\"."
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
+          "quote": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "statement": "Wang suggested AI could replace human workers and reshape society, framing humans as inferior to it.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "e05ecd6830d4f0858c0f835f062dc7a65300e58c",
+          "quote": "apologized on Tuesday for saying that AI is superior to people and will replace human workers and damage society."
+        },
+        {
+          "outlet": "theverge",
+          "item_id": "f8c877cc7fa48dc06fd9a0c100d6aa5587533912",
+          "quote": "predicted a post-AI society where humans don’t work"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "statement": "TechCrunch described the leak as contrasting with Meta's public messaging about AI.",
+      "sources": [
+        {
+          "outlet": "techcrunch",
+          "item_id": "fe00794231f42202b251740cd0a688854f95c2d9",
+          "quote": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

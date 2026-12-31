@@ -1,0 +1,103 @@
+{
+  "cluster_id": "2026-12-30-f72b28",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "Snap reaches child-safety settlement with US states over teen use",
+  "summary": "Snap has agreed to settle lawsuits with US states and territories over underage social media use, adding features such as daily or 90-minute time limits, screen-time controls, and a seven-day chat retention period for teens. Outlets differ on the settlement's cost: Verge and Engadget report a $350 million payment, while BBC reports a figure of up to $500 million.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Snap/Snapchat agreed to a child safety settlement with US states over underage social media use.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "41f4a66d4985f9c0da19a6e092876780f16a4ca9",
+          "quote": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "14f4ded11d3c1a6cfef818f1355fe1519f627232",
+          "quote": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "dd701e58f1a0b86559c6b02f1d3ec8887c7f8d96",
+          "quote": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The settlement includes new time-limit and screen-time controls for teen users.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "41f4a66d4985f9c0da19a6e092876780f16a4ca9",
+          "quote": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "dd701e58f1a0b86559c6b02f1d3ec8887c7f8d96",
+          "quote": "it would introduce features such as daily screen-time limits to teens in some US states."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The settlement also adds a default seven-day chat retention period for teens, according to one outlet.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "14f4ded11d3c1a6cfef818f1355fe1519f627232",
+          "quote": "like a default seven-day chat retention period for teens."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Snap will pay a settlement amount to US states and territories.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "41f4a66d4985f9c0da19a6e092876780f16a4ca9",
+          "quote": "it will pay $350 million to the 39 states and territories"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "14f4ded11d3c1a6cfef818f1355fe1519f627232",
+          "quote": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "dd701e58f1a0b86559c6b02f1d3ec8887c7f8d96",
+          "quote": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "number",
+      "severity": "high",
+      "claim_ids": [
+        "c4"
+      ],
+      "explanation": "Verge and Engadget report a $350 million settlement, while BBC reports a settlement of up to $500 million.",
+      "quotes": [
+        {
+          "outlet": "theverge",
+          "item_id": "41f4a66d4985f9c0da19a6e092876780f16a4ca9",
+          "quote": "it will pay $350 million to the 39 states and territories"
+        },
+        {
+          "outlet": "bbc-technology",
+          "item_id": "dd701e58f1a0b86559c6b02f1d3ec8887c7f8d96",
+          "quote": "Snapchat owner agrees to pay up to $500m in US child safety settlement"
+        }
+      ]
+    }
+  ],
+  "agreement": "conflicting"
+}

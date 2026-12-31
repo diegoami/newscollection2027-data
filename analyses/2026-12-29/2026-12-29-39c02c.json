@@ -1,0 +1,73 @@
+{
+  "cluster_id": "2026-12-29-39c02c",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "UK recruitment firm reports steep drop in graduate jobs amid AI shift",
+  "summary": "Reed, the UK's biggest recruitment firm, says graduate job postings on its website have fallen by nearly 80% over four years. Its chief executive linked the decline to AI reshaping the labour market, and one outlet reported that programming roles were among the hardest hit.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Reed, the UK's biggest recruitment firm, reported a near 80% drop in graduate jobs advertised on its website over four years.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
+          "quote": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dff8df7b10a35e47e0569e7c9cb271d76262cbd",
+          "quote": "UK's biggest recruitment firm Reed says that the number of graduate jobs advertised on its website dropped drastically."
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Reed's boss said AI is upending the UK labour market, 'devouring' jobs.",
+      "sources": [
+        {
+          "outlet": "theguardian",
+          "item_id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
+          "quote": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "Programming roles are among those most affected by the decline, according to one report.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dff8df7b10a35e47e0569e7c9cb271d76262cbd",
+          "quote": "and programming roles are among the most impacted"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "claim_ids": [
+        "c1",
+        "c2"
+      ],
+      "explanation": "The Guardian attributes the 'devoured' characterization to Reed's boss as a quote, while Tom's Hardware states the job-market decline as its own assertion.",
+      "quotes": [
+        {
+          "outlet": "theguardian",
+          "item_id": "24ef65fa53ee87f477999ab7405afa01c17e66a6",
+          "quote": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "6dff8df7b10a35e47e0569e7c9cb271d76262cbd",
+          "quote": "AI is destroying the UK job market"
+        }
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

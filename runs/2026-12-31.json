@@ -1,0 +1,65 @@
+{
+  "agent_seconds": 369.948,
+  "counts": {
+    "analyses_total": 1104,
+    "analyses_written": 7,
+    "clusters": 1127,
+    "judgments": 15504,
+    "pending": 0,
+    "rejected": 112,
+    "unjudged_pairs": 0
+  },
+  "date": "2026-12-31",
+  "duration_seconds": 393.297,
+  "finished_at": "2026-12-31T02:13:01Z",
+  "note": "",
+  "started_at": "2026-12-31T02:06:28Z",
+  "status": "ok",
+  "steps": [
+    {
+      "name": "sync pull",
+      "ok": true,
+      "seconds": 0.392
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 16.569
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 0.905
+    },
+    {
+      "name": "judge",
+      "ok": true,
+      "seconds": 2.014
+    },
+    {
+      "name": "cluster",
+      "ok": true,
+      "seconds": 1.241
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.036
+    },
+    {
+      "name": "validate",
+      "ok": true,
+      "seconds": 1.038
+    },
+    {
+      "name": "pending",
+      "ok": true,
+      "seconds": 0.036
+    },
+    {
+      "name": "build",
+      "ok": true,
+      "seconds": 1.118
+    }
+  ]
+}

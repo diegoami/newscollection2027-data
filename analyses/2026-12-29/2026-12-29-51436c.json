@@ -1,0 +1,45 @@
+{
+  "cluster_id": "2026-12-29-51436c",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2026-12-31T02:11:22Z",
+  "headline": "NSA warns AI discoveries threaten encryption; Google pledges a fix",
+  "summary": "The NSA warned that AI-driven mathematical discoveries put widely used encryption algorithms, including elliptic curve cryptography, at risk. Google responded by pledging to address ways its Gemini models could break commonly used cryptography.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "The NSA confirmed weaknesses in ECC, DSA, and Diffie-Hellman cryptography tied to AI-driven mathematical discoveries.",
+      "sources": [
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "22494c23da082e3bc98c846c07217603217e9130",
+          "quote": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+        },
+        {
+          "outlet": "bleepingcomputer",
+          "item_id": "22494c23da082e3bc98c846c07217603217e9130",
+          "quote": "mathematical discoveries made by AI labs put some widely used encryption algorithms at risk"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Google pledged to stop its Gemini models from breaking widely used cryptography, responding to government warnings.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+          "quote": "Google finally pledges to stop Gemini breaking widely used cryptography"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+          "quote": "Google is responding to the government's warnings around AI and cybersecurity."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

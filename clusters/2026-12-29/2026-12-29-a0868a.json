@@ -25,8 +25,40 @@
       "published": "2026-12-29T17:50:11Z",
       "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
       "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+    },
+    {
+      "item_id": "ed22300eca76331cce377be952b331701cf13608",
+      "lede": "The FBI is reportedly on the case",
+      "outlet": "theregister",
+      "published": "2026-12-29T23:24:30Z",
+      "title": "Google cries thief as attacker steals code from two AI models",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    },
+    {
+      "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+      "lede": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "outlet": "bbc-technology",
+      "published": "2026-12-30T03:43:45Z",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    },
+    {
+      "item_id": "64b79f7671e1170006195dfabe0bf7031c214688",
+      "lede": "Google says that hackers have stolen \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a test environment using an employee credential, but it stopped short of saying that the weights of those models were accessed.",
+      "outlet": "tomshardware",
+      "published": "2026-12-30T11:00:00Z",
+      "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen"
+    },
+    {
+      "item_id": "cbb9f8e25f6fdb7460ad4ffe46984812cc6367ef",
+      "lede": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [\u2026]",
+      "outlet": "theverge",
+      "published": "2026-12-30T14:28:47Z",
+      "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }
