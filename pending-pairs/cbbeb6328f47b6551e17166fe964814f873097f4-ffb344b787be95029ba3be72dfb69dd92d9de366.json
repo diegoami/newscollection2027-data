@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
+    "lede": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop that could generate a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input. Addy Osmani says it was a test to catch account farms and resellers, but the company hasn't clarified what data was",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T15:05:00Z",
+    "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse"
+  },
+  "b": {
+    "item_id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
+    "lede": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T17:32:23Z",
+    "title": "Claude users sue Anthropic over hidden \u2018Umber Finch\u2019 scanning software that functioned as spyware \u2014 proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+  },
+  "score": 0.620505
+}

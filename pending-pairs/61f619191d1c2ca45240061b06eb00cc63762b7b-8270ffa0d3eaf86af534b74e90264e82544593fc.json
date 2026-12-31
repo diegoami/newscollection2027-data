@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "61f619191d1c2ca45240061b06eb00cc63762b7b",
+    "lede": "It's unclear exactly what the attacker obtained.",
+    "outlet": "engadget",
+    "published": "2026-12-29T16:10:24Z",
+    "title": "Google says a hacker stole code from two of its Gemini AI models",
+    "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+  },
+  "b": {
+    "item_id": "8270ffa0d3eaf86af534b74e90264e82544593fc",
+    "lede": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-31T16:14:11Z",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  },
+  "score": 0.625215
+}

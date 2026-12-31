@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b43e2d3a50e6f2e20774b90946c919bb92731eb",
+    "lede": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T13:00:00Z",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash \u2014 RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  "b": {
+    "item_id": "6e0c63db2964205285e7651b7868c18ae1a7e5ea",
+    "lede": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:00:00Z",
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+  },
+  "score": 0.807161
+}

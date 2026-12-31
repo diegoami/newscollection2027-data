@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "3cefd144deb0f86e7b7e22c06a174c42a8458759",
+    "lede": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T15:00:16Z",
+    "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+  },
+  "b": {
+    "item_id": "59d1c9ef5fba9ffaf72d8ac3a9dea7fa0adb3ba8",
+    "lede": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-31T14:45:30Z",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+  },
+  "score": 0.617701
+}

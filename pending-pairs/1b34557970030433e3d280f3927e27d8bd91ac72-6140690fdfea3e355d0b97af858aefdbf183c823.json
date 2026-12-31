@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "1b34557970030433e3d280f3927e27d8bd91ac72",
+    "lede": "A software engineer used AI tools to patch a Baseus USB-C hub\u2019s firmware so it works as a Nintendo Switch 2 dock with 4K HDR.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T12:20:00Z",
+    "title": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon",
+    "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock"
+  },
+  "b": {
+    "item_id": "6140690fdfea3e355d0b97af858aefdbf183c823",
+    "lede": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T16:47:27Z",
+    "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+  },
+  "score": 0.587537
+}

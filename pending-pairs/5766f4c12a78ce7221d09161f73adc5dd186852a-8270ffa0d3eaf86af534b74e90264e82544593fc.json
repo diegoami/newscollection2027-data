@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "5766f4c12a78ce7221d09161f73adc5dd186852a",
+    "lede": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "outlet": "bbc-technology",
+    "published": "2026-12-30T03:43:45Z",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+  },
+  "b": {
+    "item_id": "8270ffa0d3eaf86af534b74e90264e82544593fc",
+    "lede": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-31T16:14:11Z",
+    "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+  },
+  "score": 0.626393
+}

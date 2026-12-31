@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6e0c63db2964205285e7651b7868c18ae1a7e5ea",
+    "lede": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:00:00Z",
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+  },
+  "b": {
+    "item_id": "d5da642a6a9ebc05bc75cc1441ac6d5df8f08b4c",
+    "lede": "Scorpion\u2019s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+    "outlet": "tomshardware",
+    "published": "2026-12-30T13:00:00Z",
+    "title": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did \u2014 RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks"
+  },
+  "score": 0.650698
+}

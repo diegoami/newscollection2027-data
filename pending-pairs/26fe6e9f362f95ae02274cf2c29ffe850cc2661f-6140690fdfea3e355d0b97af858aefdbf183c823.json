@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "26fe6e9f362f95ae02274cf2c29ffe850cc2661f",
+    "lede": "Ounce86 is an upcoming homebrew for the Switch 2, making PC games playable using Linux and Windows compatibility layers.",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T15:35:12Z",
+    "title": "Unreleased Nintendo Switch 2 homebrew said to put PC games on the console",
+    "url": "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly"
+  },
+  "b": {
+    "item_id": "6140690fdfea3e355d0b97af858aefdbf183c823",
+    "lede": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T16:47:27Z",
+    "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+  },
+  "score": 0.595176
+}

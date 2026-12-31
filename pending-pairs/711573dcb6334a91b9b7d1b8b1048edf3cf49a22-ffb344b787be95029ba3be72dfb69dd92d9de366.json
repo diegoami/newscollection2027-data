@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
+    "lede": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [\u2026]",
+    "outlet": "theverge",
+    "published": "2026-12-29T11:11:29Z",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+  },
+  "b": {
+    "item_id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
+    "lede": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T17:32:23Z",
+    "title": "Claude users sue Anthropic over hidden \u2018Umber Finch\u2019 scanning software that functioned as spyware \u2014 proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
+  },
+  "score": 0.601695
+}

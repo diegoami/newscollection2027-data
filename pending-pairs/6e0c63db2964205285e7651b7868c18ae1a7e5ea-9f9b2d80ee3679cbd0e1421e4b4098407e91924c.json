@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6e0c63db2964205285e7651b7868c18ae1a7e5ea",
+    "lede": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:00:00Z",
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+  },
+  "b": {
+    "item_id": "9f9b2d80ee3679cbd0e1421e4b4098407e91924c",
+    "lede": "Chinese GPU and AI accelerator company Moore Threads has unveiled its S180 GPU, a new high-end graphics card that promises RTX 5080-class gaming and compute performance alongside a large 96GB memory pool for local AI models.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T19:59:46Z",
+    "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM \u2014 new high-end Chinese GPU promises to do it all for gaming and local AI",
+    "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+  },
+  "score": 0.591614
+}

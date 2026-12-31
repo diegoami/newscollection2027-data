@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+    "lede": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users\u2019 computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from",
+    "outlet": "theguardian",
+    "published": "2026-12-29T21:57:03Z",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  "b": {
+    "item_id": "f276823a4d4fb4f1e772960e282e252b7fd71274",
+    "lede": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:57:20Z",
+    "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+  },
+  "score": 0.577407
+}

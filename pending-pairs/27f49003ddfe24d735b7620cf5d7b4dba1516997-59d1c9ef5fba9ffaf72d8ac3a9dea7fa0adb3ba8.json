@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "27f49003ddfe24d735b7620cf5d7b4dba1516997",
+    "lede": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T13:58:29Z",
+    "title": "Apache Software Foundation discloses breach, resets credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  "b": {
+    "item_id": "59d1c9ef5fba9ffaf72d8ac3a9dea7fa0adb3ba8",
+    "lede": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-31T14:45:30Z",
+    "title": "Zoho confirms data breach after hackers compromise employee accounts",
+    "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+  },
+  "score": 0.643817
+}

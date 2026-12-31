@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08",
+    "lede": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-29T14:43:10Z",
+    "title": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+  },
+  "b": {
+    "item_id": "f276823a4d4fb4f1e772960e282e252b7fd71274",
+    "lede": "A researcher found that Claude Desktop shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift through a cloaked anthropic.com subdomain. Anthropic's frontend quietly blocked the title-sharing in a recent update, but the cloaked tracker has contributed to scrutiny over Anthropic's hidden telemetry and approach to user privacy.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:57:20Z",
+    "title": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
+    "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+  },
+  "score": 0.617067
+}

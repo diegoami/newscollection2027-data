@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2aa7200c45012f5561a2ed187e6ed3bad74bbca3",
+    "lede": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography. Could do the same with dry ArF scanners, says analyst.",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T14:30:00Z",
+    "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large"
+  },
+  "b": {
+    "item_id": "2fbf9bad80643e6f9f5a470a065b071d8be5bda9",
+    "lede": "Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T17:00:00Z",
+    "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
+  },
+  "score": 0.610492
+}

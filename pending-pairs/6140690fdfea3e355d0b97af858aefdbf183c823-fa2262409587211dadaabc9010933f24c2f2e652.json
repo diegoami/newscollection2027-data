@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "6140690fdfea3e355d0b97af858aefdbf183c823",
+    "lede": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T16:47:27Z",
+    "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+  },
+  "b": {
+    "item_id": "fa2262409587211dadaabc9010933f24c2f2e652",
+    "lede": "Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video series outlines the process, including modifications to the original motherboard, a keyboard deep-clean, and sparky power bank mishaps.",
+    "outlet": "tomshardware",
+    "published": "2026-12-28T11:00:00Z",
+    "title": "Portable Commodore 64 \"laptop\" returns with genuine 40-year-old hardware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank"
+  },
+  "score": 0.605229
+}

@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "272320653900d377bdc8f83c53a33da90b0f56ab",
+    "lede": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T11:00:00Z",
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU \u2014 experimental gpucc hits 61x in SQLite, with major performance catches",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+  },
+  "b": {
+    "item_id": "6e0c63db2964205285e7651b7868c18ae1a7e5ea",
+    "lede": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:00:00Z",
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+  },
+  "score": 0.58997
+}
