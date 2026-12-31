@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "22494c23da082e3bc98c846c07217603217e9130",
+    "lede": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2026-12-30T22:47:28Z",
+    "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+  },
+  "b": {
+    "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+    "lede": "Google is responding to the government's warnings around AI and cybersecurity.",
+    "outlet": "engadget",
+    "published": "2026-12-29T10:06:37Z",
+    "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+    "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/"
+  },
+  "score": 0.584727
+}
