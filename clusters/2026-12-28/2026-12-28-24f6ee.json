@@ -49,8 +49,16 @@
       "published": "2026-12-29T21:57:03Z",
       "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+    },
+    {
+      "item_id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
+      "lede": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"fraud",
+      "outlet": "tomshardware",
+      "published": "2026-12-31T17:32:23Z",
+      "title": "Claude users sue Anthropic over hidden \u2018Umber Finch\u2019 scanning software that functioned as spyware \u2014 proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27"
     }
   ],
   "status": "analyzed",
-  "version": 3
+  "version": 4
 }

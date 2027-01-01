@@ -1,0 +1,51 @@
+{
+  "cluster_id": "2026-12-30-59cb9e",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2027-01-01T02:09:04Z",
+  "headline": "Trump signs Death Bets Act banning prediction-market wagers on war and death",
+  "summary": "President Trump signed legislation, called the Death Bets Act, widening bans on what CFTC-registered prediction markets such as Kalshi and Polymarket can offer, specifically barring wagers on war and death. The White House announced the signing on Tuesday night.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Trump signed legislation, the Death Bets Act, banning prediction-market wagers on war and death.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bc25b8d465142e14910cfd429cce9c237e0705d7",
+          "quote": "Trump signs ban on prediction market gambling involving war and death"
+        },
+        {
+          "outlet": "engadget",
+          "item_id": "48f3c7af93f9dbd4b815ec30944477b446410361",
+          "quote": "Trump signs Death Bets Act banning prediction market wagers on wars and death"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The law widens bans on what CFTC-registered prediction markets such as Kalshi and Polymarket can offer.",
+      "sources": [
+        {
+          "outlet": "theverge",
+          "item_id": "bc25b8d465142e14910cfd429cce9c237e0705d7",
+          "quote": "widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The legislation, the Death Bets Act, has been signed into law.",
+      "sources": [
+        {
+          "outlet": "engadget",
+          "item_id": "48f3c7af93f9dbd4b815ec30944477b446410361",
+          "quote": "The The Death Bets Act has been signed into law."
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

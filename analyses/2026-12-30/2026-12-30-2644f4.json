@@ -1,0 +1,67 @@
+{
+  "cluster_id": "2026-12-30-2644f4",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2027-01-01T02:09:04Z",
+  "headline": "SpaceX unveils Lunarlink satellite constellation plans to bring internet to the Moon",
+  "summary": "SpaceX revealed plans for a 605-satellite Lunarlink constellation intended to bring high-speed internet to the Moon, supporting lunar missions and eventually the lunar surface. One outlet frames the plan as an extension of the company's existing Earth-orbit Starlink satellites.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "SpaceX unveiled plans for a satellite constellation aimed at the Moon.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "8b5dde8eb76e1aab89ac388f72b3aee27b0912a9",
+          "quote": "SpaceX unveils plans to sling satellites at the Moon"
+        },
+        {
+          "outlet": "theregister",
+          "item_id": "c7bf3d2c76f99986717c6da20a392f190b50c9fa",
+          "quote": "SpaceX unveils plans to sling satellites at the the Moon"
+        },
+        {
+          "outlet": "tomshardware",
+          "item_id": "c34c64f69028e0e879979d9311f2192246c7da71",
+          "quote": "SpaceX reveals 605-satellite Lunarlink constellation to bring high-speed internet to the Moon"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The constellation, named Lunarlink, totals 605 satellites and aims to bring high-speed internet to the Moon.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "c34c64f69028e0e879979d9311f2192246c7da71",
+          "quote": "605-satellite Lunarlink constellation to bring high-speed internet to the Moon"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The satellites will support lunar missions and, eventually, the lunar surface.",
+      "sources": [
+        {
+          "outlet": "tomshardware",
+          "item_id": "c34c64f69028e0e879979d9311f2192246c7da71",
+          "quote": "These satellites will support lunar missions and, eventually, the lunar surface, too."
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The Moon plan follows SpaceX's existing Starlink satellites in Earth orbit.",
+      "sources": [
+        {
+          "outlet": "theregister",
+          "item_id": "8b5dde8eb76e1aab89ac388f72b3aee27b0912a9",
+          "quote": "Not content with filling Earth orbit with Starlinks, Musk's rocketeers want to have a go at the Moon"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

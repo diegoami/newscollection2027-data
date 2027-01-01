@@ -17,8 +17,16 @@
       "published": "2026-12-30T22:47:28Z",
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+      "item_id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+      "lede": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates,",
+      "outlet": "tomshardware",
+      "published": "2026-12-31T19:52:04Z",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography \u2014 US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
     }
   ],
   "status": "analyzed",
-  "version": 1
+  "version": 2
 }

@@ -1,15 +1,15 @@
 {
   "cluster_id": "2026-12-28-24f6ee",
-  "cluster_version": 3,
+  "cluster_version": 4,
   "backend": "claude_code",
   "model": "claude-sonnet-5",
-  "generated_at": "2026-12-31T02:11:22Z",
-  "headline": "Anthropic disables Umber Finch device-scanning module in Claude Desktop after backlash",
-  "summary": "Anthropic disabled the hidden Umber Finch module in Claude Desktop, which could collect extensive device data, after researchers flagged it as spyware-like and it drew public backlash. The company said fewer than 10% of personal-plan users were enrolled and that it is deleting the collected data, while saying the test aimed to catch fraud such as account farms and resellers.",
+  "generated_at": "2027-01-01T02:09:04Z",
+  "headline": "Anthropic disables Umber Finch device-scanning tool in Claude Desktop",
+  "summary": "Anthropic disabled Umber Finch, a hidden device-scanning component in Claude Desktop, after backlash over undisclosed data collection. The company said fewer than 10% of users were enrolled in the test and is deleting the collected data. Outlets differ on who first uncovered the module. Two subscribers later filed a proposed class-action lawsuit alleging the tool functioned as spyware and inspected users' computers without consent.",
   "claims": [
     {
       "id": "c1",
-      "statement": "Anthropic disabled the Umber Finch module in Claude Desktop after backlash calling it spyware-like.",
+      "statement": "Anthropic disabled the Umber Finch module in Claude Desktop after backlash.",
       "sources": [
         {
           "outlet": "tomshardware",
@@ -27,41 +27,41 @@
           "quote": "Anthropic removes Claude feature that silently scanned your devices"
         },
         {
-          "outlet": "theguardian",
-          "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
-          "quote": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
-        },
-        {
           "outlet": "engadget",
           "item_id": "27632e2a75872a1e93905290e9107d0ddcd442e4",
           "quote": "Anthropic removes device fingerprinting code from Claude apps following public backlash"
+        },
+        {
+          "outlet": "theguardian",
+          "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+          "quote": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
         }
       ]
     },
     {
       "id": "c2",
-      "statement": "The module could collect extensive device data, including hardware identifiers and dozens of system queries, without disclosure.",
+      "statement": "Umber Finch was a hidden module that collected device and system data without disclosure.",
       "sources": [
         {
           "outlet": "tomshardware",
           "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
-          "quote": "a 136-field report covering hardware identifiers, TPM and Secure Boot status, proxy and port data, and a tally of keyboard and mouse input"
+          "quote": "Anthropic has disabled Umber Finch, a hidden telemetry component bundled in Claude Desktop"
         },
         {
-          "outlet": "theverge",
-          "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-          "quote": "it performed 153 native system queries about his PC"
+          "outlet": "bleepingcomputer",
+          "item_id": "90f9ffd6b6044ea2a91b6c48c38af61e4303f02a",
+          "quote": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch."
         }
       ]
     },
     {
       "id": "c3",
-      "statement": "Anthropic said fewer than 10 percent of personal-plan Claude Desktop users were enrolled in the test.",
+      "statement": "Fewer than 10% of users were enrolled in the test.",
       "sources": [
         {
           "outlet": "engadget",
           "item_id": "27632e2a75872a1e93905290e9107d0ddcd442e4",
-          "quote": "fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test."
+          "quote": "The company says fewer than 10 percent of Claude Desktop users on personal plans were enrolled in the test."
         },
         {
           "outlet": "bleepingcomputer",
@@ -72,39 +72,12 @@
     },
     {
       "id": "c4",
-      "statement": "Anthropic is deleting all data collected during the test.",
-      "sources": [
-        {
-          "outlet": "bleepingcomputer",
-          "item_id": "aa26a47e86b0c1164250b966f2e3bcd76d683f08",
-          "quote": "is deleting all data collected during the test."
-        }
-      ]
-    },
-    {
-      "id": "c5",
-      "statement": "The test was meant to catch fraud such as account farms and resellers, according to Addy Osmani.",
+      "statement": "Two Claude subscribers filed a proposed class-action lawsuit against Anthropic over Umber Finch.",
       "sources": [
         {
           "outlet": "tomshardware",
-          "item_id": "cbbeb6328f47b6551e17166fe964814f873097f4",
-          "quote": "Addy Osmani says it was a test to catch account farms and resellers"
-        }
-      ]
-    },
-    {
-      "id": "c6",
-      "statement": "The module's covert data collection was uncovered by outside investigators before Anthropic disabled it.",
-      "sources": [
-        {
-          "outlet": "theverge",
-          "item_id": "711573dcb6334a91b9b7d1b8b1048edf3cf49a22",
-          "quote": "The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable"
-        },
-        {
-          "outlet": "theguardian",
-          "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
-          "quote": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts"
+          "item_id": "ffb344b787be95029ba3be72dfb69dd92d9de366",
+          "quote": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California"
         }
       ]
     }
@@ -112,11 +85,11 @@
   "discrepancies": [
     {
       "kind": "attribution",
-      "severity": "low",
+      "severity": "medium",
       "claim_ids": [
-        "c6"
+        "c1"
       ],
-      "explanation": "Outlets differ on whether a single named developer or researchers generally uncovered the module.",
+      "explanation": "Outlets differ on who first uncovered Umber Finch: one names a specific researcher, another says only \"independent researchers.\"",
       "quotes": [
         {
           "outlet": "theverge",

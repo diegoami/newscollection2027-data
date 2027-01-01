@@ -1,0 +1,97 @@
+{
+  "analysis": {
+    "agreement": "partial",
+    "backend": "claude_code",
+    "claims": [
+      {
+        "id": "c1",
+        "sources": [
+          {
+            "item_id": "22494c23da082e3bc98c846c07217603217e9130",
+            "outlet": "bleepingcomputer",
+            "quote": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins."
+          },
+          {
+            "item_id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+            "outlet": "tomshardware",
+            "quote": "five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk"
+          },
+          {
+            "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+            "outlet": "engadget",
+            "quote": "Google is responding to the government's warnings around AI and cybersecurity."
+          }
+        ],
+        "statement": "The US government confirmed AI-aided mathematical discoveries weaken widely used public-key cryptography algorithms."
+      },
+      {
+        "id": "c2",
+        "sources": [
+          {
+            "item_id": "3e2677a0129258c957108c55bc26d75a5e500c29",
+            "outlet": "engadget",
+            "quote": "Google finally pledges to stop Gemini breaking widely used cryptography"
+          }
+        ],
+        "statement": "Google pledged to stop its Gemini AI from breaking widely used cryptography."
+      },
+      {
+        "id": "c3",
+        "sources": [
+          {
+            "item_id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+            "outlet": "tomshardware",
+            "quote": "Chrome and Firefox prepare to drop P-256 certificates by March 2027"
+          }
+        ],
+        "statement": "Chrome and Firefox plan to drop P-256 certificates by March 2027."
+      },
+      {
+        "id": "c4",
+        "sources": [
+          {
+            "item_id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+            "outlet": "tomshardware",
+            "quote": "In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates,"
+          }
+        ],
+        "statement": "The confirmation was a follow-up to a December 2 joint statement by five US federal agencies."
+      }
+    ],
+    "cluster_id": "2026-12-29-51436c",
+    "cluster_version": 2,
+    "discrepancies": [
+      {
+        "claim_ids": [
+          "c1"
+        ],
+        "explanation": "One outlet describes the crypto risk broadly as weaknesses in ECC, while another specifies that two named elliptic curves remain unaffected.",
+        "kind": "framing",
+        "quotes": [
+          {
+            "item_id": "22494c23da082e3bc98c846c07217603217e9130",
+            "outlet": "bleepingcomputer",
+            "quote": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography"
+          },
+          {
+            "item_id": "d3a9620f6ec9847367c6167800b2dd5eb47481ec",
+            "outlet": "tomshardware",
+            "quote": "prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates,"
+          }
+        ],
+        "severity": "medium"
+      }
+    ],
+    "generated_at": "2027-01-01T02:09:04Z",
+    "headline": "NSA and partners confirm AI-discovered cryptography risks as Google pledges a fix",
+    "model": "claude-sonnet-5",
+    "summary": "US agencies NSA, CISA and NIST confirmed that AI-aided discoveries weaken several public-key cryptography algorithms, urging rapid mitigation and a shift to post-quantum cryptography as browsers prepare to drop some certificates. One outlet frames the risk broadly across elliptic curve cryptography, while another specifies that two elliptic curve standards remain unaffected. Separately, Google said it would stop its Gemini AI from breaking widely used cryptography, responding to the government's warnings."
+  },
+  "cluster_id": "2026-12-29-51436c",
+  "problems": [
+    "schema: 'In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures most web TLS certificates,' is too long (at claims/3/sources/0/quote)",
+    "model: claims.3.sources.0.quote: String should have at most 400 characters",
+    "model: claims.3.sources: Tuple should have at least 1 item after validation, not 0"
+  ],
+  "rejected_at": "2027-01-01T02:15:04Z"
+}
