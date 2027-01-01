@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2a2d76c7ce7942681f5a080dd198ed1672fdcb6d",
+    "lede": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+    "outlet": "tomshardware",
+    "published": "2027-01-01T13:00:00Z",
+    "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+    "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says"
+  },
+  "b": {
+    "item_id": "4b43e2d3a50e6f2e20774b90946c919bb92731eb",
+    "lede": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T13:00:00Z",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash \u2014 RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  "score": 0.747085
+}

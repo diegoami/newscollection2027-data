@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "2a2d76c7ce7942681f5a080dd198ed1672fdcb6d",
+    "lede": "A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.",
+    "outlet": "tomshardware",
+    "published": "2027-01-01T13:00:00Z",
+    "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti",
+    "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says"
+  },
+  "b": {
+    "item_id": "6e0c63db2964205285e7651b7868c18ae1a7e5ea",
+    "lede": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T13:00:00Z",
+    "title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+    "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores"
+  },
+  "score": 0.721788
+}

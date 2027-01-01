@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "272320653900d377bdc8f83c53a33da90b0f56ab",
+    "lede": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T11:00:00Z",
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU \u2014 experimental gpucc hits 61x in SQLite, with major performance catches",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+  },
+  "b": {
+    "item_id": "e35e4758d83981a5ec936e56780ed837f47f6678",
+    "lede": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+    "outlet": "tomshardware",
+    "published": "2027-01-01T12:00:00Z",
+    "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+    "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
+  },
+  "score": 0.641796
+}

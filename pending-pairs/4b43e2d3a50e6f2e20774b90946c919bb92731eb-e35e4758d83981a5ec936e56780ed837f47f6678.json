@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b43e2d3a50e6f2e20774b90946c919bb92731eb",
+    "lede": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T13:00:00Z",
+    "title": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash \u2014 RTX 4080 hits RTX 4080 Super core count while RTX 4050 laptop gains 20% more cores",
+    "url": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores"
+  },
+  "b": {
+    "item_id": "e35e4758d83981a5ec936e56780ed837f47f6678",
+    "lede": "The copper VC2300 DT-S PC case cools an Intel Core Ultra 7 265K CPU and Nvidia GeForce RTX 5060 GPU without fans for about $2,100.",
+    "outlet": "tomshardware",
+    "published": "2027-01-01T12:00:00Z",
+    "title": "$2,100 copper PC case weighs 52 pounds, cools an RTX 5060 and Core Ultra 7 265K without fans",
+    "url": "https://www.tomshardware.com/pc-components/pc-cases/usd2-100-copper-pc-case-weighs-52-pounds-cools-an-rtx-5060-and-core-ultra-7-265k-without-fans-usd420-aluminum-version-is-superior-once-a-fan-is-added"
+  },
+  "score": 0.664798
+}

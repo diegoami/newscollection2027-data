@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "272320653900d377bdc8f83c53a33da90b0f56ab",
+    "lede": "The new gpucc, a CUDA-based C compiler, can tear through compilation up to 61x faster than an AMD Epyc 7H12 CPU, though the resulting binary runs up to 7.2x slower than expected right now.",
+    "outlet": "tomshardware",
+    "published": "2026-12-29T11:00:00Z",
+    "title": "RTX 3090 compiles 1.46 million lines of Linux kernel code 49x faster than an AMD EPYC CPU \u2014 experimental gpucc hits 61x in SQLite, with major performance catches",
+    "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries"
+  },
+  "b": {
+    "item_id": "f41bdc3a29b955308dc578c4116249c927cce9c8",
+    "lede": "Asus\u2019 ROG Strix XG27UCMG is a 27-inch 4K IPS gaming monitor with refresh rates from 240 to 488 Hz, Adaptive-Sync, ELMB Sync, DisplayHDR 400, and wide gamut color. It can adapt to a huge variety of gaming systems and situations.",
+    "outlet": "tomshardware",
+    "published": "2027-01-01T17:36:33Z",
+    "title": "Asus ROG Strix XG27UCMG 27-inch 4K triple-mode gaming monitor review: A true chameleon delivering up to 488 Hz at FHD",
+    "url": "https://www.tomshardware.com/monitors/gaming-monitors/asus-rog-strix-xg27ucmg-27-inch-4k-triple-mode-gaming-monitor-review"
+  },
+  "score": 0.57962
+}
