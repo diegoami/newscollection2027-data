@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "4b2aa1a9842195458120de3e18c4ed2ea6482d3b",
+    "lede": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Desktop product that had scanned data on some users\u2019 computers, the AI company stated this week. The tool, called Umber Finch, had caused controversy on social media after independent researchers found it was quietly collecting information from",
+    "outlet": "theguardian",
+    "published": "2026-12-29T21:57:03Z",
+    "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+  },
+  "b": {
+    "item_id": "8dcd0101424e2e5828425b92b156d33898960b42",
+    "lede": "Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.",
+    "outlet": "engadget",
+    "published": "2027-01-01T22:36:00Z",
+    "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+    "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/"
+  },
+  "score": 0.589856
+}
