@@ -1,0 +1,24 @@
+{
+  "anchor": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6",
+  "id": "2027-01-01-bde02f",
+  "items": [
+    {
+      "item_id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6",
+      "lede": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures",
+      "outlet": "theguardian",
+      "published": "2027-01-01T14:11:33Z",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+    },
+    {
+      "item_id": "78b05d725922e1872cb825d872a7cbbe0ab86acf",
+      "lede": "The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.",
+      "outlet": "tomshardware",
+      "published": "2027-01-01T18:02:37Z",
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions \u2014 proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers"
+    }
+  ],
+  "status": "analyzed",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "cluster_id": "2027-01-01-f23235",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2027-01-02T02:07:22Z",
+  "headline": "Plaud discloses data breach exposing user voice recordings",
+  "summary": "Plaud disclosed a data breach in which a hacker accessed users' recordings, transcriptions and AI summaries. One outlet says the breach was discovered on December 15; both outlets agree a hacker actually accessed the data.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A hacker accessed Plaud users' recordings, transcriptions and/or AI summaries in a data breach.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "bcf10d82564d9d4678c4ce7adbe12d295eb5e092", "quote": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach"},
+        {"outlet": "theverge", "item_id": "51d23a277cd237a07dc680e15b729b508d929124", "quote": "Plaud just announced a data breach, one where a hacker actually accessed the data."}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The breach was discovered on December 15.",
+      "sources": [
+        {"outlet": "engadget", "item_id": "bcf10d82564d9d4678c4ce7adbe12d295eb5e092", "quote": "The breach was discovered on December 15."}
+      ]
+    }
+  ],
+  "discrepancies": [],
+  "agreement": "full"
+}

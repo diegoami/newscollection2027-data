@@ -1,0 +1,55 @@
+{
+  "cluster_id": "2026-12-31-bb8405",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2027-01-02T02:07:22Z",
+  "headline": "Anthropic says Sift data sharing from Claude apps was unintentional",
+  "summary": "Anthropic confirmed Claude apps sent chat title and location data to third-party fraud-prevention vendor Sift, calling it unintentional and saying it lasted more than two years. A researcher had separately reported that Claude Desktop also shared account IDs and device fingerprints with Sift through a cloaked anthropic.com subdomain, details Anthropic's own statement did not mention.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "Claude apps sent chat title and location-related data to third-party fraud-prevention firm Sift.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "f276823a4d4fb4f1e772960e282e252b7fd71274", "quote": "shared chat titles, account IDs, and device fingerprints with third-party fraud-prevention firm Sift"},
+        {"outlet": "theverge", "item_id": "953292800cf8febcfb94218079263322cdd8da3d", "quote": "Claude chat titles and location data to the third-party fraud prevention platform, Sift"},
+        {"outlet": "engadget", "item_id": "8dcd0101424e2e5828425b92b156d33898960b42", "quote": "the data includes chat titles, page addresses and device locations"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "Anthropic characterized the data sharing with Sift as unintentional.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "953292800cf8febcfb94218079263322cdd8da3d", "quote": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party"},
+        {"outlet": "engadget", "item_id": "8dcd0101424e2e5828425b92b156d33898960b42", "quote": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The sharing with Sift occurred through a cloaked anthropic.com subdomain, per a researcher's finding.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "f276823a4d4fb4f1e772960e282e252b7fd71274", "quote": "through a cloaked anthropic.com subdomain"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "Anthropic said the data had been sent to Sift for more than two years.",
+      "sources": [
+        {"outlet": "theverge", "item_id": "953292800cf8febcfb94218079263322cdd8da3d", "quote": "for more than two years"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "omission",
+      "severity": "medium",
+      "explanation": "Tomshardware reports account IDs and device fingerprints were shared, data types Anthropic's own statement, as relayed by theverge, does not mention.",
+      "claim_ids": ["c1"],
+      "quotes": [
+        {"outlet": "tomshardware", "item_id": "f276823a4d4fb4f1e772960e282e252b7fd71274", "quote": "account IDs, and device fingerprints"},
+        {"outlet": "theverge", "item_id": "953292800cf8febcfb94218079263322cdd8da3d", "quote": "Claude chat titles and location data"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}

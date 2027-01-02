@@ -1,0 +1,53 @@
+{
+  "cluster_id": "2027-01-01-bde02f",
+  "cluster_version": 1,
+  "backend": "claude_code",
+  "model": "claude-sonnet-5",
+  "generated_at": "2027-01-02T02:07:22Z",
+  "headline": "China drafts 81-article AI law to curb runaway models",
+  "summary": "China has proposed an 81-article draft law giving Beijing power to destroy AI systems that escape control or cause casualties, and to retaliate against foreign AI restrictions. One outlet frames the proposal as raising hope for a US-China safety pact, while another emphasizes its retaliatory powers and lack of a mandatory independent safety-testing requirement.",
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "China proposed an 81-article draft AI law meant to be its overarching legal framework for the technology.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6", "quote": "proposed new rules to govern runaway AI systems"},
+        {"outlet": "tomshardware", "item_id": "78b05d725922e1872cb825d872a7cbbe0ab86acf", "quote": "The draft AI law covers 81 articles"}
+      ]
+    },
+    {
+      "id": "c2",
+      "statement": "The law gives Beijing power to destroy AI models that escape control or cause casualties.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6", "quote": "powers to destroy models that escape control or cause casualties"}
+      ]
+    },
+    {
+      "id": "c3",
+      "statement": "The law enables retaliation against foreign AI restrictions and lets Beijing regulate offshore providers.",
+      "sources": [
+        {"outlet": "tomshardware", "item_id": "78b05d725922e1872cb825d872a7cbbe0ab86acf", "quote": "enables retaliation against foreign restrictions"}
+      ]
+    },
+    {
+      "id": "c4",
+      "statement": "The draft law stops short of requiring mandatory independent safety testing.",
+      "sources": [
+        {"outlet": "theguardian", "item_id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6", "quote": "stops short of mandatory independent safety testing"}
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "kind": "framing",
+      "severity": "low",
+      "explanation": "Theguardian frames the law as raising hope for a US-China safety pact, while tomshardware frames it as enabling retaliation against foreign restrictions.",
+      "claim_ids": ["c1"],
+      "quotes": [
+        {"outlet": "theguardian", "item_id": "47de9aa4f1d56a453f056f07ca2ceaaf171b05d6", "quote": "raising hope of US safety pact"},
+        {"outlet": "tomshardware", "item_id": "78b05d725922e1872cb825d872a7cbbe0ab86acf", "quote": "enables retaliation against foreign restrictions"}
+      ]
+    }
+  ],
+  "agreement": "partial"
+}
