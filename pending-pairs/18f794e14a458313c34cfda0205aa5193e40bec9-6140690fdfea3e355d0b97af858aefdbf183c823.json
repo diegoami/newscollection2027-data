@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "18f794e14a458313c34cfda0205aa5193e40bec9",
+    "lede": "Linux kernel dev cleans up bit-rot in Motorola 68000 CPU support so his Sun 3 workstation lives again \u2014 many 1980s machines gets a new lease on life thanks to Claude's AI assistance",
+    "outlet": "tomshardware",
+    "published": "2027-01-02T11:00:00Z",
+    "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code",
+    "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support"
+  },
+  "b": {
+    "item_id": "6140690fdfea3e355d0b97af858aefdbf183c823",
+    "lede": "A developer released open-source firmware that boots stock Windows NT 4.0 Workstation on a PlayStation 2, emulating the instructions the console's MIPS R5900 CPU lacks and faking the R4000 hardware NT expects. USB keyboard and mouse control, networking, sound, and 'DOOM' all work, though some parts of the operating system do not.",
+    "outlet": "tomshardware",
+    "published": "2026-12-31T16:47:27Z",
+    "title": "Windows NT 4.0 runs natively on PlayStation 2 with open-source ps2nt firmware",
+    "url": "https://www.tomshardware.com/video-games/retro-gaming/windows-nt-4-0-runs-natively-on-playstation-2-with-open-source-ps2nt-firmware-shareware-titles-like-doom-work-after-rebuilding-their-source-code-for-mips-emotionengine-cpu"
+  },
+  "score": 0.588962
+}

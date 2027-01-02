@@ -1,0 +1,19 @@
+{
+  "a": {
+    "item_id": "872e5292b458dd674020671e49c7d291810cc395",
+    "lede": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+    "outlet": "bleepingcomputer",
+    "published": "2027-01-02T16:04:44Z",
+    "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+    "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/"
+  },
+  "b": {
+    "item_id": "a7a72a43f57240a61edfdff20e172f7b7674e4ef",
+    "lede": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving \u2018employee credential\u2019, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its Gemini AI models after a cyber-attack. The tech company said on Tuesday that a hacker broke into \u2060a testing environment hosting its Gemini models on Christmas Eve and Christmas Day. The hacker",
+    "outlet": "theguardian",
+    "published": "2026-12-29T17:50:11Z",
+    "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas"
+  },
+  "score": 0.579916
+}
